@@ -135,24 +135,104 @@ reference and never redistributed; the viewer links to sources instead of embedd
 [`shared/search-policy.md`](shared/search-policy.md). Downloaded files are never committed (`runs/` is
 git-ignored).
 
-## Related work
+## How it compares
 
-Nothing found on GitHub does the same thing end to end. The output format (an offline three.js page you
-can take apart) is well covered; grounding it in the product's own documents and a CAD kernel is the
-part that is different here.
+Nothing found on GitHub does the same thing end to end. Two neighbouring ideas are well covered: agent
+skills that build a take-apart three.js page, and agents that write parametric CAD. teardown3d sits
+between them and adds the part neither has: it works from **the product's own documents**.
 
-| Project | What it does | How this differs |
-|---|---|---|
-| [elvarofficial/teardown](https://github.com/elvarofficial/teardown) | Claude Code skill that builds a machine as an offline three.js page you can take apart | Parts there are hand-coded three.js geometry. Here they come from a harvested parts list and are CAD solids with STEP export |
-| [frozenheart123/teardown-3d-page](https://github.com/frozenheart123/teardown-3d-page) | One picture → single-file exploded three.js page | No identification, manuals, part numbers or CAD |
-| [YUI-TIEN/img2cad](https://github.com/YUI-TIEN/img2cad) | Staged agent workflow: image → build123d → STEP/GLB | Closest on method. No document harvest, parts list or exploded viewer |
-| [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) | Agent plugin for designing parts and assemblies in build123d, with viewer and renders | Designs new products from text. This reconstructs an existing one from its documents |
-| [amagine-ai/Amagine3D](https://github.com/amagine-ai/Amagine3D) | Requirements and reference images → editable build123d assemblies | Forward design, not teardown |
-| [pzfreo/build123d-mcp](https://github.com/pzfreo/build123d-mcp) | MCP server giving agents a build/measure/render loop over build123d | A building block for stage 05 |
-| [bernhard-42/three-cad-viewer](https://github.com/bernhard-42/three-cad-viewer) | three.js viewer component for build123d/CadQuery output | A component. Stage 07 is one offline file with part cards and order links |
-| [afifshowfeer/OpenTeardown](https://github.com/afifshowfeer/OpenTeardown) | Teardown explorer with hand-authored model packs (`data.json` + `model.glb`) | Models are authored by hand |
-| [tegos/parts-diagram-ocr](https://github.com/tegos/parts-diagram-ocr) | Detects callout numbers on exploded spare-parts diagrams | Overlaps stage 04, stops at 2D callouts |
-| [wgsxm/PartCrafter](https://github.com/wgsxm/PartCrafter), [microsoft/TRELLIS](https://github.com/microsoft/TRELLIS) | Image → 3D meshes (PartCrafter: separate parts) | Generative meshes guessed from pixels: no real part names, numbers or parametric solids. Listed in `shared/tools-catalog.md` as a fallback for parts with no documents |
+### What is unique here
+
+- **An evidence chain.** The object is identified as a real make and model, its public service
+  manuals and parts diagrams are found and downloaded, and the parts list is extracted from them. Every
+  part in the viewer links back to the document it came from.
+- **Real part numbers and order links.** Part numbers are read from the manufacturer's tables (text
+  or OCR), never invented, and order links are checked before they are shown.
+- **Honest dimensions.** Each size is marked *documented*, *scaled* or *estimated*, and the part card
+  shows which.
+- **CAD solids, not screen geometry.** Each part is a build123d solid with measured bounding box and
+  volume, exported as STEP as well as glTF, and the assembly opens in FreeCAD.
+- **A checked explode plan.** Stage 06 detects overlapping parts and parts whose way out is blocked.
+- **Replayable.** Each product is recorded as data (`products/<slug>/`), each stage has a file
+  contract and tests, and any stage can be re-run alone.
+- **Phone to result.** A photo taken in the Android app becomes a queued job that runs all nine stages.
+
+### Side by side with the closest projects
+
+As described in each project's README on 2026-12-16. "–" means not offered or not mentioned.
+
+| | teardown3d | [teardown](https://github.com/elvarofficial/teardown) | [teardown-3d-page](https://github.com/frozenheart123/teardown-3d-page) | [img2cad](https://github.com/YUI-TIEN/img2cad) | [text-to-cad](https://github.com/earthtojake/text-to-cad) |
+|---|---|---|---|---|---|
+| Starts from | a photo | a text prompt | a photo | a photo, sketch or drawing | a text prompt |
+| Identifies the real make and model | ✓ | – | – | – | – |
+| Finds the product's manuals and parts diagrams | ✓ | – | – | – | – |
+| Real part numbers and order links | ✓ | – | – | – | – |
+| Geometry | build123d CAD solids | three.js code | three.js primitives | build123d CAD solids | build123d CAD solids |
+| STEP export | ✓ | – | – | ✓ | ✓ |
+| Single offline HTML page | ✓ | ✓ | ✓ | – | – |
+| Exploded view with labelled parts | ✓ | ✓ | ✓ | – | – |
+| X-ray, section and drawing modes | ✓ | – | x-ray | section in drawings | – |
+| Machine animates and runs | – | ✓ | ✓ | – | – |
+| Geometry fitted to the photo | – | – | – | ✓ | – |
+| Engineering drawings, print/CNC checks | – | – | – | ✓ | ✓ |
+| Blender renders | ✓ | – | – | – | ✓ |
+| Phone app | ✓ | – | – | – | – |
+
+### Project by project
+
+**Take-apart pages**
+
+- [elvarofficial/teardown](https://github.com/elvarofficial/teardown) is a Claude Code skill that
+  builds a machine as one offline HTML "simulator" and can record a film of it. *Same:* agent-driven,
+  single offline three.js page, parts that come apart. *Different:* its machines are written directly
+  as three.js code from the agent's knowledge, and they move and run. teardown3d models a specific
+  real product from its documents, as static CAD solids with part numbers.
+- [frozenheart123/teardown-3d-page](https://github.com/frozenheart123/teardown-3d-page) turns one
+  picture into a single-file exploded page with an inspector, x-ray and live instrument panels.
+  *Same:* photo in, exploded HTML out, phone layout. *Different:* parts are rebuilt from the picture as
+  primitives, with names, materials and masses supplied by the model. teardown3d takes names and
+  numbers from the manufacturer's parts list.
+- [afifshowfeer/OpenTeardown](https://github.com/afifshowfeer/OpenTeardown) is a teardown explorer fed
+  by model packs (`data.json` + `model.glb`). *Same:* a viewer driven by a parts file plus a glTF.
+  *Different:* the packs are authored by hand; here stages 01–06 generate them.
+
+**Agents that write CAD**
+
+- [YUI-TIEN/img2cad](https://github.com/YUI-TIEN/img2cad) is the closest on method: a staged, gated
+  workflow from image to build123d to STEP/GLB. *Same:* photo in, build123d solids out, checks between
+  stages. *Different:* it reconstructs the outer shape from the image, fitting a camera for real
+  dimensions. teardown3d reconstructs the *inside* from the parts list, and has the exploded viewer.
+- [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) is an agent plugin for
+  designing parts and assemblies in build123d, with a viewer, drawings, stress checks and Blender
+  renders. *Same:* build123d, STEP, Blender. *Different:* it designs new products from a description;
+  teardown3d documents an existing one.
+- [amagine-ai/Amagine3D](https://github.com/amagine-ai/Amagine3D) goes from hardware requirements and
+  reference images to editable build123d assemblies. *Different:* forward design, not teardown.
+- [pzfreo/build123d-mcp](https://github.com/pzfreo/build123d-mcp) gives agents a build, measure and
+  render loop over build123d through MCP. It is a building block that fits stage 05, not a pipeline.
+
+**Pieces of the pipeline**
+
+- [bernhard-42/three-cad-viewer](https://github.com/bernhard-42/three-cad-viewer) is the three.js
+  viewer component used across the build123d and CadQuery ecosystem. Stage 07 is narrower: one offline
+  file with part cards, sources and order links.
+- [tegos/parts-diagram-ocr](https://github.com/tegos/parts-diagram-ocr) detects callout numbers on
+  exploded spare-parts diagrams. It overlaps stage 04 and stops at the 2D diagram.
+- [wgsxm/PartCrafter](https://github.com/wgsxm/PartCrafter) and
+  [microsoft/TRELLIS](https://github.com/microsoft/TRELLIS) generate 3D meshes from one image
+  (PartCrafter as separate parts). The parts are plausible guesses from pixels, without real names,
+  numbers or parametric solids. `shared/tools-catalog.md` lists them as a fallback for parts that have
+  no documents.
+
+### Where the others are stronger
+
+- **Motion.** teardown and teardown-3d-page show the machine working; this viewer is static.
+- **Shape accuracy.** img2cad fits geometry to the photo. Parts here are simple solids sized from
+  documents or estimates.
+- **Manufacturing.** img2cad and text-to-cad produce engineering drawings and print/CNC checks; this
+  project does not aim to.
+- **No documents, no teardown.** If nothing public exists for a product, the document route has
+  little to work with, where the picture-only projects still produce a page.
 
 ## Credits and licences
 

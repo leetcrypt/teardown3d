@@ -1,0 +1,3 @@
+{"schema": "teardown3d.identity/1", "category": "bicycle rear derailleur", "brand": "Shimano", "model": "RD-M360",
+ "model_candidates": ["RD-M360-SGS", "RD-M360-L", "RD-M390", "RD-M3000", "RDM360", "RD-M36O"],
+ "visible_text": ["SHIMANO", "Acera"], "confidence": 0.75, "confirmed": true, "photo": "photo.jpg"}

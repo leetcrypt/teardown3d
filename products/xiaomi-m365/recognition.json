@@ -1,0 +1,15 @@
+{
+ "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Xiaomi_M365.jpg/1280px-Xiaomi_M365.jpg",
+ "photo_credit": "Baldesteinemanuel326, CC BY-SA 4.0, Wikimedia Commons (File:Xiaomi M365.jpg)",
+ "category": "electric kick scooter",
+ "brand": "Xiaomi",
+ "model": "M365",
+ "model_candidates": ["Mi Electric Scooter", "Mijia M365", "1S", "Essential"],
+ "visible_text": [],
+ "languages": ["de", "fr"],
+ "electrical": true,
+ "radio": true,
+ "confidence": 0.7,
+ "confirmed": true,
+ "notes": "From the photo (right-side profile, black): stand-up electric kick scooter with a single tall black stem, folding latch with a red-tipped hook just above the head tube, black frame, flat deck with a grip-tape-like moulded mat, small pneumatic front tyre (about 8.5 in) with red reflector strips on both fork legs, front hub motor (smooth closed hub, no spokes), rear wheel with a disc brake rotor + caliper, rear mudguard with a red reflector/light strip, a red cable running from the left brake lever down the stem, a short kickstand under the deck, a round bell and a small dark dashboard/headlight block at the stem top, black foam-free rubber grips. No text is legible at this resolution, so the brand/model are read from the silhouette: this exact look (red accent strips on fork and rear fender, red brake cable, black stem with front hub motor and rear disc) is the Xiaomi Mi Electric Scooter M365 family. M365 vs 1S vs Essential cannot be told apart from this view (1S has an LCD dashboard, Essential has a smaller battery, Pro has a longer deck and a display); the black colour and the 4-LED-style dashboard area suggest an M365 or 1S. Confidence 0.7 on the exact model; confirmed as M365 by the user's task hint (brief names the M365). German and French queries added: big EU spare-parts trade."
+}

@@ -1,0 +1,23 @@
+[
+ {
+  "sid": "S1",
+  "url": "https://www.pololu.com/file/0J685/SY42STH47-1206A.pdf",
+  "title": "SY42STH47-1206A NEMA 17 stepper datasheet with drawing",
+  "intent": "datasheet",
+  "query_id": "Q005"
+ },
+ {
+  "sid": "S2",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1280px-Nema_17_Stepper_Motor.jpg",
+  "title": "NEMA 17 photo",
+  "intent": "teardown",
+  "query_id": "Q007"
+ },
+ {
+  "sid": "S9",
+  "url": "https://www.mouser.com/datasheet/3/229/1/HT17_271_RevG.PDF",
+  "title": "Mouser HT17 NEMA 17 datasheet (blocks automated access)",
+  "intent": "datasheet",
+  "query_id": "Q005"
+ }
+]

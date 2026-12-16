@@ -1,0 +1,38 @@
+[
+ {
+  "sid": "S1",
+  "url": "https://commons.wikimedia.org/wiki/File:1902_meat_grinder_number_10_by_Husqvarna_Vapenfabriks_AB_Sweden.jpg",
+  "title": "Commons file page: Husqvarna No. 10 grinder, uploader gives ca 34x32x12 cm, 4 kg, dated 1902",
+  "intent": "datasheet",
+  "query_id": "Q005",
+  "as": "page"
+ },
+ {
+  "sid": "S2",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/1902_meat_grinder_number_10_by_Husqvarna_Vapenfabriks_AB_Sweden.jpg/1280px-1902_meat_grinder_number_10_by_Husqvarna_Vapenfabriks_AB_Sweden.jpg",
+  "title": "Husqvarna No. 10 photo used for scaling (R. Henrik Nilsson, CC BY 4.0)",
+  "intent": "teardown",
+  "query_id": "Q008"
+ },
+ {
+  "sid": "S3",
+  "url": "https://images.orgill.com/weblarge/10028/Whedon_36_2201_W_Catalog.pdf",
+  "title": "Weston #8/#10/#22/#32 manual grinder instructions + component list (generic analogue, not Husqvarna)",
+  "intent": "parts_diagram",
+  "query_id": "Q002"
+ },
+ {
+  "sid": "S4",
+  "url": "https://cdn.restaurantsupply.com/pdf/M/G/1/MG-10_MANUAL.pdf",
+  "title": "Winco MG-10 #10 cast-iron hand grinder manual + parts list (generic analogue, not Husqvarna)",
+  "intent": "service_manual",
+  "query_id": "Q001"
+ },
+ {
+  "sid": "S5",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Fleischwolf-zerlegt.jpg/960px-Fleischwolf-zerlegt.jpg",
+  "title": "Disassembled old cast-iron mincer, all parts laid out (Kku / Rainer Zenz, CC BY-SA 3.0)",
+  "intent": "teardown",
+  "query_id": "Q008"
+ }
+]

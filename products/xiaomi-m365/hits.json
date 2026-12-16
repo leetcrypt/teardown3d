@@ -1,0 +1,221 @@
+[
+ {
+  "sid": "S1",
+  "url": "https://alsgp0.fds.api.xiaomi.com/xiaomi-b2c-i18n-upload/user-guides/10bc30d1a5386b8858b104055096122f.pdf",
+  "title": "Xiaomi/Ninebot: Mi Electric Scooter (M365) user manual, EN, 23 pp (product overview, specifications, FCC ID 2ALS8-NS9633)",
+  "intent": "service_manual",
+  "query_id": "Q001",
+  "as": "pdf"
+ },
+ {
+  "sid": "S2",
+  "url": "https://asset.conrad.com/media10/add/160267/c1/-/gl/002101962ML01/manual-2101962-xiaomi-m365-e-scooter-white-lithium-36-v-77-ah.pdf",
+  "title": "Conrad: Xiaomi M365 user manual, 9 languages, V1.2 2018 (92 pp)",
+  "intent": "service_manual",
+  "query_id": "Q005",
+  "as": "pdf",
+  "query_text": "\"Xiaomi\" \"M365\" (Bedienungsanleitung OR Betriebsanleitung)"
+ },
+ {
+  "sid": "S3",
+  "url": "https://cdn.shopify.com/s/files/1/0556/1997/7395/files/User_manual_m365_xiaomi_f277bfce-0be7-4fe8-ae97-42b0109f6a96.pdf",
+  "title": "Mi Electric Scooter user manual (ES) for model M365, retailer copy",
+  "intent": "service_manual",
+  "query_id": "Q001",
+  "as": "pdf"
+ },
+ {
+  "sid": "S4",
+  "url": "https://www.mi.com/uk/mi-electric-scooter/specs/",
+  "title": "mi.com UK: Mi Electric Scooter specs (dimensions, weight, tyres)",
+  "intent": "datasheet",
+  "query_id": "Q011",
+  "as": "page",
+  "query_text": "Xiaomi Mi Electric Scooter M365 specifications dimensions"
+ },
+ {
+  "sid": "S5",
+  "url": "https://fccid.io/2ALS8-NS9633",
+  "title": "fccid.io: FCC ID 2ALS8-NS9633 (Ninebot, M365 BLE dashboard) exhibits list",
+  "intent": "fcc",
+  "query_id": "Q022",
+  "as": "page"
+ },
+ {
+  "sid": "S6",
+  "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+  "title": "ElectricScooterParts.com: Xiaomi Mi M365 parts (retailer item numbers)",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S7",
+  "url": "https://www.pbtech.co.nz/product/SEVMIX0053/Xiaomi-Original-Mi-Electric-Scooter-852-Inner-Tyre",
+  "title": "PB Tech (authorised Mi service centre): Xiaomi original 8.5x2 inner tube, PN C002370000700",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Xiaomi original Mi Electric Scooter spare part inner tube part number"
+ },
+ {
+  "sid": "S8",
+  "url": "https://www.pbtech.com/au/product/SEVMIX0107/Xiaomi-Original-Mi-Electric-Scooter-Outer-Tyre-For",
+  "title": "PB Tech: Xiaomi original Mi Electric Scooter outer tyre",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Xiaomi original Mi Electric Scooter spare part outer tyre"
+ },
+ {
+  "sid": "S9",
+  "url": "https://www.e-craft.at/en/produkt/xiaomi-m365-brake-disc/xiaomi-bremsscheibe9180",
+  "title": "e-craft.at: Xiaomi M365 brake disc (110 mm M365 / 120 mm Pro)",
+  "intent": "parts_diagram",
+  "query_id": "Q008",
+  "as": "page",
+  "query_text": "Xiaomi M365 brake disc rotor 110mm"
+ },
+ {
+  "sid": "S10",
+  "url": "https://en.50factory.com/pieces-neuves/137124-disque-de-frein-trottinette-xiaomi-m365-o110-mm.html",
+  "title": "50factory: Xiaomi M365 brake disc \u00d8110 mm, 5 holes",
+  "intent": "parts_diagram",
+  "query_id": "Q009",
+  "as": "page",
+  "query_text": "Xiaomi M365 brake disc rotor 110mm"
+ },
+ {
+  "sid": "S11",
+  "url": "https://www.scooterworks.com/products/universal-parts-36v-7-8ah-battery-for-xiaomi-m365-183-1",
+  "title": "Scooterworks: 36V 7.8Ah battery for Xiaomi M365 (pack dimensions)",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page",
+  "query_text": "Xiaomi M365 battery pack dimensions mm"
+ },
+ {
+  "sid": "S12",
+  "url": "https://www.newegg.com/cameron-sino-ds-cs-xmm365sl-home-electronics-battery/p/0ZK-026J-00198",
+  "title": "Newegg: Cameron Sino M365 battery (replaces NE1003-H), dimensions",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page",
+  "query_text": "Xiaomi M365 battery pack dimensions mm"
+ },
+ {
+  "sid": "S13",
+  "url": "https://www.digitec.ch/en/s1/product/xiaomi-scooter-m365-battery-10inr1966-3-7650mah-36v-e-mobility-accessories-50485531",
+  "title": "digitec: Xiaomi scooter M365 battery 10INR19/66-3 7650 mAh 36 V",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page",
+  "query_text": "Xiaomi M365 battery replacement"
+ },
+ {
+  "sid": "S14",
+  "url": "https://monsterscooterparts.com/products/folding-handlebar-stem-for-the-xiaomi-mi-m365",
+  "title": "Monster Scooter Parts: folding handlebar stem for the Xiaomi Mi M365 (SKU M19-0002)",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page",
+  "query_text": "monsterscooterparts Xiaomi M365 folding stem"
+ },
+ {
+  "sid": "S15",
+  "url": "https://monsterscooterparts.com/products/rear-fender-hook-for-the-xiaomi-mi-m365",
+  "title": "Monster Scooter Parts: rear fender hook for the Xiaomi Mi M365",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page",
+  "query_text": "monsterscooterparts Xiaomi M365 fender hook"
+ },
+ {
+  "sid": "S16",
+  "url": "https://monsterscooterparts.com/products/250-watt-hub-motor-front-wheel-assembly-for-the-xiaomi-mi-m365-scooter",
+  "title": "Monster Scooter Parts: 250 W hub motor front wheel assembly for the Xiaomi Mi M365",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page",
+  "query_text": "Xiaomi M365 front hub motor 250W"
+ },
+ {
+  "sid": "S17",
+  "url": "https://monsterscooterparts.com/products/motor-nut-for-the-xiaomi-mi-m365",
+  "title": "Monster Scooter Parts: motor (axle) nut for the Xiaomi Mi M365, M12x1.25",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page",
+  "query_text": "Xiaomi M365 front hub motor axle nut"
+ },
+ {
+  "sid": "S18",
+  "url": "https://monsterscooterparts.com/products/bluetooth-board-motherboard-for-the-xiaomi-mi-m365-x01",
+  "title": "Monster Scooter Parts: Bluetooth board (dashboard) for the Xiaomi Mi M365",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page",
+  "query_text": "Xiaomi M365 bluetooth dashboard board"
+ },
+ {
+  "sid": "S19",
+  "url": "https://monsterscooterparts.com/products/brake-disc-rotor-for-the-xiaomi-mi-m365",
+  "title": "Monster Scooter Parts: brake disc rotor for the Xiaomi Mi M365",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page",
+  "query_text": "Xiaomi M365 brake disc rotor"
+ },
+ {
+  "sid": "S20",
+  "url": "https://monsterscooterparts.com/products/lithium-ion-battery-pack-for-the-xiaomi-m365",
+  "title": "Monster Scooter Parts: lithium-ion battery pack for the Xiaomi M365",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page",
+  "query_text": "Xiaomi M365 battery pack"
+ },
+ {
+  "sid": "S21",
+  "url": "https://en.50factory.com/parts%20news/137929-xiaomi-m365-1s-essential-scooter-handlebar-stem.html",
+  "title": "50factory: Xiaomi M365/1S/Essential handlebar stem (length)",
+  "intent": "parts_diagram",
+  "query_id": "Q009",
+  "as": "page",
+  "query_text": "Xiaomi M365 handlebar stem tube length"
+ },
+ {
+  "sid": "S22",
+  "url": "https://www.e-craft.at/en/e-scooter-achsen-und-schrauben/xiaomi-Achse-Klappe.html",
+  "title": "e-craft.at: Xiaomi M365 folding axle (45 x 8 mm)",
+  "intent": "parts_diagram",
+  "query_id": "Q008",
+  "as": "page",
+  "query_text": "Xiaomi M365 folding axle"
+ },
+ {
+  "sid": "S23",
+  "url": "https://www.scooterworks.com/products/universal-parts-side-stand-for-xiaomi-m365-183-18",
+  "title": "Scooterworks: side stand for Xiaomi M365 (length)",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page",
+  "query_text": "Xiaomi M365 kickstand"
+ },
+ {
+  "sid": "S24",
+  "url": "https://www.scooterworks.com/products/universal-parts-brake-caliper-for-xiaomi-m365",
+  "title": "Scooterworks: brake caliper for Xiaomi M365",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S25",
+  "url": "https://www.scooterworks.com/products/universal-parts-throttle-assembly-for-xiaomi-m365-183-10",
+  "title": "Scooterworks: throttle assembly for Xiaomi M365",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ }
+]

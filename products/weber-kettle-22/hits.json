@@ -1,0 +1,16 @@
+[
+ {"sid": "S1", "url": "https://www.weber.com/US/en/help/schematics/browse/741001", "title": "Weber 741001 Original Kettle 22\" parts list (schematic page)", "intent": "parts_diagram", "query_id": "Q002", "as": "page"},
+ {"sid": "S2", "url": "https://digital-assets.weber.com/schematics/741001_20190808_131242.jpg", "title": "Weber 741001 / One-Touch Silver exploded view, callouts 1-27", "intent": "parts_diagram", "query_id": "Q002"},
+ {"sid": "S3", "url": "https://images.thdstatic.com/catalog/pdfImages/67/675751e1-a1a0-4345-a11f-6cdd273608bc.pdf", "title": "Weber Charcoal Grill Owner's Guide 57884 (US, 10/31/14)", "intent": "service_manual", "query_id": "Q001"},
+ {"sid": "S4", "url": "https://cdn.shopify.com/s/files/1/1241/8236/files/57880.pdf", "title": "Weber Original Kettle 18/22 in assembly guide 57880", "intent": "parts_diagram", "query_id": "Q003"},
+ {"sid": "S5", "url": "https://weber.com/US/en/grills/charcoal-grills/original-kettle/original-kettle-charcoal-grill-22/741001.html", "title": "Original Kettle 22\" specifications (39.5 x 22.5 x 25 in)", "intent": "datasheet", "query_id": "Q005", "as": "page"},
+ {"sid": "S6", "url": "https://www.weber.com/US/en/parts/charcoal-parts/cooking-grate/7435.html", "title": "Weber 7435 cooking grate, 21.5 x 2 in", "intent": "datasheet", "query_id": "Q002", "as": "page"},
+ {"sid": "S7", "url": "https://www.weber.com/US/en/parts--et--support/replacement-parts/charcoal-parts/7441.html", "title": "Weber 7441 charcoal grate, 17 x 0.4 in", "intent": "datasheet", "query_id": "Q002", "as": "page"},
+ {"sid": "S8", "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/7407.html", "title": "Weber 7407 One-Touch Silver ash catcher kit, 13.4 x 2.5 in", "intent": "datasheet", "query_id": "Q002", "as": "page"},
+ {"sid": "S9", "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/65930.html", "title": "Weber 65930 wheel, 6 x 1.5 in", "intent": "datasheet", "query_id": "Q002", "as": "page"},
+ {"sid": "S10", "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/80695.html", "title": "Weber 80695 triangle leg support, 22.5 x 17.8 x 1 in", "intent": "datasheet", "query_id": "Q002", "as": "page"},
+ {"sid": "S11", "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/65130.html", "title": "Weber 65130 leg parts, 1 x 19.5 in", "intent": "datasheet", "query_id": "Q002", "as": "page"},
+ {"sid": "S12", "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/80671.html", "title": "Weber 80671 lid/bowl handle, 5.8 x 1.2 x 1.5 in", "intent": "datasheet", "query_id": "Q002", "as": "page"},
+ {"sid": "S13", "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/7444.html", "title": "Weber 7444 One-Touch cleaning system kit, 7.8 in", "intent": "datasheet", "query_id": "Q002", "as": "page"},
+ {"sid": "S14", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Weber_bbq_in_HDR_%283757801996%29.jpg/1280px-Weber_bbq_in_HDR_%283757801996%29.jpg", "title": "Weber kettle photo used for scaling", "intent": "teardown", "query_id": "Q008"}
+]

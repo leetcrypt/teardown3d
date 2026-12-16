@@ -1,0 +1,433 @@
+{
+ "product": {
+  "brand": "Razor",
+  "model": "A",
+  "name": "Razor A kick scooter (folding aluminium, 98 mm wheels, rear fender brake)",
+  "order": [
+   {
+    "type": "search",
+    "vendor": "Razor (manufacturer product page)",
+    "sku": "A",
+    "url": "https://razor.com/product/a-scooter/",
+    "note": "Manufacturer page for the A model (specs, colours, MSRP $44.99); it shows no SKU code, so it is not a verified direct link"
+   }
+  ]
+ },
+ "defaults": {
+  "material": "aluminium",
+  "color": "#c9ccd0"
+ },
+ "search_order": true,
+ "notes": "No Razor parts list or exploded view exists for the A kick scooter in the public sources found: the owner's manual (S1/S2) names parts but has no numbers, parts.razor.com answered HTTP 429 to the catalogue lookup, Zoro 403. Part numbers found: W6113A (rear fender, Razor service bulletin S3) and 134932-CL (wheel kit, S10). Overall sizes are documented on the Razor product page (S4): deck 440 x 92 mm, 607 x 288 x 823 mm overall, 2.1 kg. Wheel Ø 98 mm (S10; S4 says 95). The fold mechanism follows Razor patent US 6,431,567 (S12), the fender brake US 6,139,035 (S11). Everything else is scaled from the photo (S13) or estimated. Steering axis rake 10 deg is scaled from the photo.",
+ "parts": [
+  {
+   "id": "P001",
+   "name": "Deck (aluminium, with rear wheel dropouts)",
+   "sources": [
+    "S4",
+    "S5",
+    "S13"
+   ],
+   "material": "aluminium",
+   "color": "#c9ccd0",
+   "dims": {
+    "x": 440,
+    "y": 92,
+    "z": 36,
+    "source": "S4",
+    "confidence": 0.7
+   },
+   "basis": "documented",
+   "basis_note": "440 x 92 mm deck (S4 'Deck length & width 17.3 x 3.6 in (440 mm x 92 mm)', same on S5). Depth, side skirts and the rear dropout plates are scaled from the photo (S13); drawn as a flat plate with skirts, not the real ribbed extrusion",
+   "notes": "No separate deck part number found",
+   "order": []
+  },
+  {
+   "id": "P002",
+   "name": "Rear fender brake (A Scooter rear fender)",
+   "part_number": "W6113A",
+   "sources": [
+    "S3",
+    "S11",
+    "S13"
+   ],
+   "material": "steel",
+   "color": "#b4b7ba",
+   "basis": "scaled",
+   "basis_note": "Part number from Razor service bulletin S3 ('A SCOOTER REAR FENDER REPLACEMENT INSTRUCTIONS PART # W6113A'). Pivoting hood brake per US 6,139,035 (S11). Arc over the wheel and the pivot ears are scaled from the photo; drawn narrower (28 mm) than the real fender so it fits between the dropouts",
+   "order": []
+  },
+  {
+   "id": "P003",
+   "name": "Fender return spring",
+   "shape_hint": "spring",
+   "sources": [
+    "S3",
+    "S11"
+   ],
+   "material": "spring steel",
+   "color": "#a8abae",
+   "basis": "estimated",
+   "basis_note": "S3: the spring sits on the fender pivot bolt, one end on the deck, one on the fender; S11 describes the same resilient member. Coil size estimated; the two legs are not drawn",
+   "notes": "Whether W6113A includes the spring is not stated in S3",
+   "order": []
+  },
+  {
+   "id": "P004",
+   "name": "Fender pivot bolt (M5, 4 mm hex key)",
+   "kind": "fastener",
+   "shape_hint": "fastener:M5x45",
+   "sources": [
+    "S3"
+   ],
+   "material": "steel",
+   "color": "#8c8f92",
+   "basis": "estimated",
+   "basis_note": "S3 removes it with a 4 mm Allen key, which fits an M5 socket-head screw; M5 and the length are inferred, not stated",
+   "order": []
+  },
+  {
+   "id": "P005",
+   "name": "Fender pivot lock nut (8 mm)",
+   "kind": "fastener",
+   "sources": [
+    "S3"
+   ],
+   "material": "steel",
+   "color": "#8c8f92",
+   "basis": "estimated",
+   "basis_note": "S3 holds it with an 8 mm open wrench (M5 nut width across flats 8 mm); M5 nylon lock nut assumed",
+   "order": []
+  },
+  {
+   "id": "A01",
+   "name": "Replacement wheel kit, set of two 98 mm wheels with ABEC 5 bearings",
+   "kind": "assembly",
+   "part_number": "134932-CL",
+   "sources": [
+    "S10"
+   ],
+   "material": "urethane",
+   "color": "#d8b98c",
+   "basis": "documented",
+   "basis_note": "S10 (Academy): 'Razor A1/A2 Replacement Wheel Kit', ITEM 134932-CL, 'two 98 mm urethane wheels with ABEC 5 bearings', 'Can be used with any Razor A1 or A2 model'. Colour suffix -CL = clear, as in the photo",
+   "notes": "Same kit in other colours: 134932-RD, -PK (search results, Zoro answered 403). Razor's own product page (S4) says 95 mm wheels while the kit and most listings say 98 mm; 98 mm is used",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Academy Sports (US)",
+     "sku": "134932-CL",
+     "url": "https://www.academy.com/p/razor-a1-a2-replacement-wheel-kit",
+     "fit": "A1 or A2"
+    }
+   ]
+  },
+  {
+   "id": "P006",
+   "name": "Wheel 98 mm urethane with hub",
+   "qty": 2,
+   "parent": "A01",
+   "sold_in": [
+    "A01"
+   ],
+   "sources": [
+    "S10",
+    "S6",
+    "S13"
+   ],
+   "material": "urethane",
+   "color": "#d8b98c",
+   "dims": {
+    "x": 98,
+    "y": 24,
+    "z": 98,
+    "source": "S10",
+    "confidence": 0.7
+   },
+   "basis": "documented",
+   "basis_note": "Ø 98 mm (S10); 24 mm width and the hub/bearing seats are estimated",
+   "order": []
+  },
+  {
+   "id": "P007",
+   "name": "Wheel bearing (608 size, ABEC 5)",
+   "qty": 4,
+   "parent": "A01",
+   "sold_in": [
+    "A01"
+   ],
+   "shape_hint": "cylinder",
+   "sources": [
+    "S10",
+    "S6"
+   ],
+   "material": "steel",
+   "color": "#5c5f62",
+   "basis": "estimated",
+   "basis_note": "ABEC 5 is documented (S10); the 608 size (22 x 8 x 7 mm, usual for 98 mm scooter wheels) is assumed, not stated",
+   "order": []
+  },
+  {
+   "id": "P008",
+   "name": "Bearing spacer sleeve",
+   "qty": 2,
+   "parent": "A01",
+   "sold_in": [
+    "A01"
+   ],
+   "shape_hint": "cylinder",
+   "sources": [
+    "S6"
+   ],
+   "material": "steel",
+   "color": "#9a9da0",
+   "basis": "estimated",
+   "basis_note": "S6: 'look for a metal sleeve in the center of the bearing'. Ø 12 / 8 x 10 mm estimated",
+   "order": []
+  },
+  {
+   "id": "P009",
+   "name": "Axle bolt, female (sleeve) half",
+   "qty": 2,
+   "kind": "fastener",
+   "sources": [
+    "S6",
+    "S3"
+   ],
+   "material": "steel",
+   "color": "#8c8f92",
+   "basis": "estimated",
+   "basis_note": "S6: two axle screws, 'one of the screws fits inside the other', 3/16 in hex keys; S3: 'two (2) 5 mm Allen wrench' for the axle. Thread and lengths estimated",
+   "order": []
+  },
+  {
+   "id": "P010",
+   "name": "Axle bolt, male half",
+   "qty": 2,
+   "kind": "fastener",
+   "sources": [
+    "S6",
+    "S3"
+   ],
+   "material": "steel",
+   "color": "#8c8f92",
+   "basis": "estimated",
+   "basis_note": "Screws into P009 from the other side (S6). M5 thread and length estimated",
+   "order": []
+  },
+  {
+   "id": "P011",
+   "name": "Fold connector (U-bracket with two lugs, on the deck front)",
+   "sources": [
+    "S12",
+    "S1",
+    "S13"
+   ],
+   "material": "aluminium",
+   "color": "#c9ccd0",
+   "basis": "scaled",
+   "basis_note": "Connector 3 with lugs 30 (US 6,431,567, S12); 'Joint Release Lever/Pivoting Mechanism' (S1). Size scaled from the photo; the curved slot 31 is not drawn, only the two pin holes",
+   "order": []
+  },
+  {
+   "id": "P012",
+   "name": "Head tube with fold bracket",
+   "sources": [
+    "S12",
+    "S1",
+    "S13"
+   ],
+   "material": "aluminium",
+   "color": "#c9ccd0",
+   "basis": "scaled",
+   "basis_note": "Bracket 5 with two legs (S12) joined to the steering head tube; tube Ø 36 x 70 mm scaled from the photo",
+   "order": []
+  },
+  {
+   "id": "P013",
+   "name": "Fold pivot pin",
+   "kind": "fastener",
+   "shape_hint": "shaft",
+   "sources": [
+    "S12"
+   ],
+   "material": "steel",
+   "color": "#9a9da0",
+   "basis": "estimated",
+   "basis_note": "Pivot pin 6 (S12); Ø 6 mm estimated",
+   "order": []
+  },
+  {
+   "id": "P014",
+   "name": "Fold lock pin (adjust pin)",
+   "kind": "fastener",
+   "shape_hint": "shaft",
+   "sources": [
+    "S12"
+   ],
+   "material": "steel",
+   "color": "#9a9da0",
+   "basis": "estimated",
+   "basis_note": "Adjust pin 7 (S12), sits in the vertical recess when upright; Ø 6 mm estimated",
+   "order": []
+  },
+  {
+   "id": "P015",
+   "name": "Joint release lever",
+   "sources": [
+    "S1",
+    "S12",
+    "S13"
+   ],
+   "material": "aluminium",
+   "color": "#2a2a2a",
+   "basis": "scaled",
+   "basis_note": "S1: 'push joint-release lever down' to fold; S12 control mechanism 8 with hook 81 that lifts the lock pin. Shape scaled from the photo",
+   "order": []
+  },
+  {
+   "id": "P016",
+   "name": "Fold lock spring",
+   "shape_hint": "spring",
+   "sources": [
+    "S12",
+    "S1"
+   ],
+   "material": "spring steel",
+   "color": "#a8abae",
+   "basis": "estimated",
+   "basis_note": "Spring S between the adjust pin and the pivot pin (S12); S1: the lever 'is spring-loaded'. Coil size estimated",
+   "order": []
+  },
+  {
+   "id": "P017",
+   "name": "Front fork with threaded steerer",
+   "sources": [
+    "S1",
+    "S5",
+    "S13"
+   ],
+   "material": "aluminium",
+   "color": "#c9ccd0",
+   "basis": "scaled",
+   "basis_note": "S1 names the fork and its thread ('Do not attempt to thread the handlebar into the front fork thread'). Blades, crown and Ø 22 mm steerer scaled from the photo",
+   "order": []
+  },
+  {
+   "id": "P018",
+   "name": "Headset bearing",
+   "qty": 2,
+   "shape_hint": "cylinder",
+   "sources": [
+    "S7"
+   ],
+   "material": "steel",
+   "color": "#5c5f62",
+   "basis": "estimated",
+   "basis_note": "Not named in any source; a steering head needs one top and one bottom. 30 x 22 x 7 mm estimated",
+   "order": []
+  },
+  {
+   "id": "P019",
+   "name": "Headset lock nut (upper / lower)",
+   "qty": 2,
+   "kind": "fastener",
+   "sources": [
+    "S7",
+    "S1"
+   ],
+   "material": "steel",
+   "color": "#9a9da0",
+   "basis": "estimated",
+   "basis_note": "S7: 'the tightening assembly consists of an upper nut and a lower nut'; S1: T-bar 'bottoms out on the headset locknut'. 32 mm hex, 6 mm thick estimated",
+   "order": []
+  },
+  {
+   "id": "P020",
+   "name": "Steering tube (lower T-tube)",
+   "sources": [
+    "S1",
+    "S5",
+    "S13"
+   ],
+   "material": "aluminium",
+   "color": "#c9ccd0",
+   "basis": "scaled",
+   "basis_note": "S5 'T-Tube/Deck: Aluminum'; Ø 28 mm x 308 mm scaled from the photo",
+   "order": []
+  },
+  {
+   "id": "P021",
+   "name": "Collar clamp",
+   "sources": [
+    "S1",
+    "S8",
+    "S13"
+   ],
+   "material": "aluminium",
+   "color": "#c9ccd0",
+   "basis": "scaled",
+   "basis_note": "S1 'Collar Clamp' with bolt(s) tightened by a 5 mm Allen wrench; S8 'collar clamp near the base of the steering column'. Size scaled from the photo",
+   "order": []
+  },
+  {
+   "id": "P022",
+   "name": "Collar clamp bolt (5 mm hex)",
+   "kind": "fastener",
+   "shape_hint": "fastener:M6x20",
+   "sources": [
+    "S1",
+    "S8"
+   ],
+   "material": "steel",
+   "color": "#8c8f92",
+   "basis": "estimated",
+   "basis_note": "5 mm Allen (S1) fits M6 socket head; M6 x 20 estimated",
+   "order": []
+  },
+  {
+   "id": "P023",
+   "name": "Quick-release height clamp with lever",
+   "sources": [
+    "S1",
+    "S9",
+    "S13"
+   ],
+   "material": "aluminium",
+   "color": "#9fa3a7",
+   "basis": "scaled",
+   "basis_note": "S1 'Quick-Release Lever' with an Allen tension bolt; S9 'T-tube clamp in the middle of the steering column'. Ring and folded lever scaled from the photo; the tension bolt and push button are not drawn",
+   "order": []
+  },
+  {
+   "id": "P024",
+   "name": "T-bar (upper tube with handlebar)",
+   "sources": [
+    "S1",
+    "S4",
+    "S13"
+   ],
+   "material": "aluminium",
+   "color": "#c9ccd0",
+   "basis": "scaled",
+   "basis_note": "Handlebar width from S4 overall width 288 mm (grip ends); grip top at the S4 overall height 823 mm sets the bar height. Tube diameters scaled from the photo",
+   "order": []
+  },
+  {
+   "id": "P025",
+   "name": "Foam grip",
+   "qty": 2,
+   "sources": [
+    "S4",
+    "S5",
+    "S13"
+   ],
+   "material": "foam",
+   "color": "#1c1c1c",
+   "basis": "scaled",
+   "basis_note": "S4/S5 'Grips: Foam'; Ø 31 x 104 mm scaled from the photo, outer ends at the documented 288 mm width",
+   "notes": "iFixit has a grip replacement guide (Guide 11455) but no part number was found",
+   "order": []
+  }
+ ]
+}

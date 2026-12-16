@@ -1,0 +1,9 @@
+<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0;background:#0e1116;color:#e8ebf0;font:16px/1.5 system-ui,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center}
+.c{padding:28px;max-width:340px}.h{font-size:44px;color:#ff8a3d}h1{font-size:20px;margin:8px 0}p{color:#9aa3b2}
+button{margin-top:16px;border:0;border-radius:12px;padding:14px 26px;font:600 16px system-ui;background:#ff8a3d;color:#1a0e05}</style></head>
+<body><div class="c"><div class="h">⬡</div><h1>Can't reach the server</h1>
+<p>Teardown3D talks to its server over your private network (for example Tailscale). Check that the network is connected on this phone and that the server is online, then try again.</p>
+<p id="e" style="font-size:12px"></p>
+<button onclick="T3D.retry()">Try again</button></div>
+<script>document.getElementById('e').textContent=decodeURIComponent((location.hash||'').slice(1))</script></body></html>

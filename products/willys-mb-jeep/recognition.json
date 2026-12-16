@@ -1,0 +1,14 @@
+{
+ "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/1941_Willys_MB_Ford_GPW_%28Jeep%29_Museo_Nazionale_dell%27Automobile_Torino_01.jpg/1280px-1941_Willys_MB_Ford_GPW_%28Jeep%29_Museo_Nazionale_dell%27Automobile_Torino_01.jpg",
+ "photo_credit": "Rahil Rupawala, CC BY 2.0, Wikimedia Commons (File:1941 Willys MB Ford GPW (Jeep) Museo Nazionale dell'Automobile Torino 01.jpg)",
+ "category": "military jeep",
+ "brand": "Willys",
+ "model": "MB",
+ "model_candidates": ["GPW", "Willys MB", "Ford GPW"],
+ "visible_text": ["U.S.A.", "20120544", "5A-X", "HQ-3"],
+ "languages": [],
+ "electrical": false,
+ "confidence": 0.85,
+ "confirmed": true,
+ "notes": "From the photo: WWII US Army 1/4-ton 4x4 jeep in olive drab, museum display. Stamped nine-slot steel grille with the headlamps set in it below the hood, flat hood with a white five-point star and 'U.S.A. 20120544' stencil, hood clamps on the hood sides, fold-flat windshield frame with canvas top and bows, front bumper with '5A-X' / 'HQ-3' unit markings, combat-tread tyres on split rims, open body tub with no doors. The stamped nine-slot grille rules out the early slat-grille Willys MA/MB and the postwar CJ (7 slots). The Willys MB and the Ford GPW are the same standardized design (TM 9-803 covers both) and cannot be told apart in this photo: GPW frames have an inverted-U front crossmember and Ford 'F' script stamps, neither visible here. Partially readable placard at the right edge seems to say 'FORD JEEP' (not certain). So: 'Willys MB / Ford GPW', 0.85 on the type, no claim on the maker."
+}

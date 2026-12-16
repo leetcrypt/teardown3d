@@ -1,0 +1,272 @@
+{
+ "product": {
+  "brand": "Husqvarna",
+  "model": "No. 10",
+  "name": "No. 10 hand-crank meat grinder (Husqvarna Vapenfabriks AB, cast iron; era per Commons uploader ca 1902)",
+  "order": []
+ },
+ "defaults": {
+  "material": "cast iron",
+  "color": "#6e6f6b"
+ },
+ "table_source": "S3",
+ "parts": [
+  {
+   "id": "P001",
+   "name": "Body casting (barrel, hopper, rear bearing boss, C-clamp frame)",
+   "sources": [
+    "S1",
+    "S2",
+    "S5"
+   ],
+   "dims": {
+    "x": 160,
+    "y": 88,
+    "z": 278,
+    "source": "S2",
+    "confidence": 0.4
+   },
+   "basis": "scaled",
+   "basis_note": "Profile scaled from the S2 photo at the S1 overall 34 x 32 cm (barrel OD ~66, hopper rim ~88, axis-to-clamp-foot ~185); bore and wall thickness estimated",
+   "notes": "One-piece casting; HUSQVARNA and 10 lettering not modelled; frame depth (Y) estimated. Bore 48 mm and plate counterbore 61 mm are estimates (hidden).",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Husqvarna köttkvarn nr 10",
+     "url": "https://www.google.com/search?q=Husqvarna+k%C3%B6ttkvarn+nr+10",
+     "note": "whole antique grinder (second-hand only; Husqvarna no longer makes it)"
+    }
+   ]
+  },
+  {
+   "id": "P002",
+   "name": "Front ring nut (castellated retaining ring)",
+   "sources": [
+    "S2",
+    "S5"
+   ],
+   "dims": {
+    "x": 28,
+    "y": 82,
+    "z": 82,
+    "source": "S2",
+    "confidence": 0.4
+   },
+   "basis": "scaled",
+   "basis_note": "OD and length scaled from the photo; thread schematic (plain bore)",
+   "notes": "Six grip lugs as in S5; Weston analogue is item 1 'Front Ring Nut' 36-1002 in S3 (different grinder).",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Husqvarna köttkvarn nr 10 ring mutter",
+     "url": "https://www.google.com/search?q=Husqvarna+k%C3%B6ttkvarn+nr+10+ring+mutter"
+    }
+   ]
+  },
+  {
+   "id": "P003",
+   "name": "Hole plate (grinding plate)",
+   "material": "steel",
+   "color": "#9a9da1",
+   "sources": [
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "basis": "estimated",
+   "basis_note": "Hidden in the photo; 60 mm diameter and 6 mm thickness estimated to fit the scaled ring nut; 8 mm holes after the 3/8 in (10 mm) coarse plate of S3/S4",
+   "notes": "Weston analogue: 15-1010 3/8 in plate (S3); Winco MG-10 analogue MG-1038 (S4). Neither verified to fit.",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "#10 meat grinder plate 3/8",
+     "url": "https://www.google.com/search?q=%2310+meat+grinder+plate+3%2F8",
+     "note": "generic #10 size part; fit on this Husqvarna NOT verified (LEM warns Porkert/Alfa #10s take different plates/knives): measure diameter, centre hole/square and plate notch first"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Husqvarna köttkvarn nr 10 hålskiva",
+     "url": "https://www.google.com/search?q=Husqvarna+k%C3%B6ttkvarn+nr+10+h%C3%A5lskiva"
+    }
+   ]
+  },
+  {
+   "id": "P004",
+   "name": "Four-blade cross knife",
+   "material": "steel",
+   "color": "#9a9da1",
+   "sources": [
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "basis": "estimated",
+   "basis_note": "Hidden; sized to the estimated plate (58 mm, 7 mm thick); square centre after S5",
+   "notes": "Weston analogue: 29-1250 #10 knife (S3); Winco analogue MG-10K (S4). Neither verified to fit.",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "#10 meat grinder knife",
+     "url": "https://www.google.com/search?q=%2310+meat+grinder+knife",
+     "note": "generic #10 size part; fit on this Husqvarna NOT verified (LEM warns Porkert/Alfa #10s take different plates/knives): measure diameter, centre hole/square and plate notch first"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Husqvarna köttkvarn nr 10 kniv",
+     "url": "https://www.google.com/search?q=Husqvarna+k%C3%B6ttkvarn+nr+10+kniv"
+    }
+   ]
+  },
+  {
+   "id": "P005",
+   "name": "Auger (feed worm) with square knife pin and rear shaft",
+   "material": "cast iron",
+   "color": "#6e6f6b",
+   "sources": [
+    "S3",
+    "S5"
+   ],
+   "basis": "estimated",
+   "basis_note": "Hidden; flight OD set by the estimated 48 mm bore, 2.5 turns and pin/shaft layout copied from the S5 teardown photo; rear square end seen in S2",
+   "notes": "Flights modelled as a swept helical ridge (schematic). Weston analogue: 36-1005 auger (S3).",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Husqvarna köttkvarn nr 10 snäcka",
+     "url": "https://www.google.com/search?q=Husqvarna+k%C3%B6ttkvarn+nr+10+sn%C3%A4cka"
+    }
+   ]
+  },
+  {
+   "id": "P006",
+   "name": "Crank arm",
+   "sources": [
+    "S2",
+    "S5"
+   ],
+   "dims": {
+    "x": 21,
+    "y": 33,
+    "z": 216,
+    "source": "S2",
+    "confidence": 0.4
+   },
+   "basis": "scaled",
+   "basis_note": "Throw (~187 mm hub to grip axis) and hub OD scaled from the photo",
+   "notes": "Arm cross-section simplified to a tapered bar.",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Husqvarna köttkvarn nr 10 vev",
+     "url": "https://www.google.com/search?q=Husqvarna+k%C3%B6ttkvarn+nr+10+vev"
+    }
+   ]
+  },
+  {
+   "id": "P007",
+   "name": "Wooden handle grip",
+   "material": "wood",
+   "color": "#b8834c",
+   "sources": [
+    "S2"
+   ],
+   "dims": {
+    "x": 102,
+    "y": 37,
+    "z": 37,
+    "source": "S2",
+    "confidence": 0.45
+   },
+   "basis": "scaled",
+   "basis_note": "Turned profile traced from the photo",
+   "notes": "",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "meat grinder wooden crank handle replacement",
+     "url": "https://www.google.com/search?q=meat+grinder+wooden+crank+handle+replacement",
+     "note": "generic; fit not verified"
+    }
+   ]
+  },
+  {
+   "id": "P008",
+   "name": "Handle pin (rivet)",
+   "kind": "fastener",
+   "sources": [
+    "S5"
+   ],
+   "material": "steel",
+   "color": "#8d9094",
+   "basis": "estimated",
+   "basis_note": "Hidden inside the grip; 8 mm pin assumed",
+   "notes": "Real pin is peened over at the grip end; modelled flush.",
+   "order": []
+  },
+  {
+   "id": "P009",
+   "name": "Crank retaining wing screw",
+   "kind": "fastener",
+   "sources": [
+    "S2",
+    "S5"
+   ],
+   "material": "steel",
+   "color": "#8d9094",
+   "basis": "scaled",
+   "basis_note": "Wing span scaled from the photo; M6-ish thread estimated (period thread unknown)",
+   "notes": "Threads axially into the auger shaft end (S5). Weston analogue: 36-1010 thumbscrew (S3).",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Husqvarna köttkvarn vingskruv",
+     "url": "https://www.google.com/search?q=Husqvarna+k%C3%B6ttkvarn+vingskruv"
+    }
+   ]
+  },
+  {
+   "id": "P010",
+   "name": "Clamp screw with eye handle",
+   "kind": "fastener",
+   "sources": [
+    "S2",
+    "S5"
+   ],
+   "material": "cast iron",
+   "color": "#6e6f6b",
+   "basis": "scaled",
+   "basis_note": "Length and eye OD scaled from the photo; 12 mm thread estimated",
+   "notes": "Weston analogue: 36-1008 clamp screw (S3).",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Husqvarna köttkvarn nr 10 skruvtving skruv",
+     "url": "https://www.google.com/search?q=Husqvarna+k%C3%B6ttkvarn+nr+10+skruvtving+skruv"
+    }
+   ]
+  },
+  {
+   "id": "P011",
+   "name": "Clamp swivel pad",
+   "sources": [
+    "S2",
+    "S5"
+   ],
+   "basis": "scaled",
+   "basis_note": "Diameter scaled from the photo",
+   "notes": "Serrated edge (S5) not modelled.",
+   "order": []
+  }
+ ]
+}

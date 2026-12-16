@@ -1,0 +1,13 @@
+{
+ "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/SKS_Rennkompressor_Standpumpe.jpg/1280px-SKS_Rennkompressor_Standpumpe.jpg",
+ "photo_credit": "SKS GERMANY, CC BY-SA 4.0, Wikimedia Commons (File:SKS Rennkompressor Standpumpe.jpg)",
+ "category": "bicycle floor pump",
+ "brand": "SKS",
+ "model": "Rennkompressor",
+ "model_candidates": ["Renn-Kompressor", "Rennkompressor+"],
+ "visible_text": ["SKS", "SKS-GERMANY.COM", "RENNKOMPRESSOR"],
+ "languages": ["de"],
+ "confidence": 0.85,
+ "confirmed": true,
+ "notes": "From the photo: 'SKS' logo badge with 'SKS-GERMANY.COM' and 'RENNKOMPRESSOR' printed on the orange steel barrel. Classic SKS floor pump: black T-handle with chrome clamp and acorn nut, exposed return spring on the piston rod, black knurled top cap, brass hose fitting low on the barrel, round pressure gauge in the black cast foot, two chromed wire foot-loops with rubber treads, long black hose. Brand and model name are printed, so the identity is clear (0.85); the exact year/variant (plain vs '+' with different head) is not visible because the hose end/valve head is off-frame. German maker, so German-language queries are added."
+}

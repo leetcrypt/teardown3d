@@ -1,0 +1,15 @@
+                                                                                              RD-M410  RD-M310
+ ITEM   SHIMANO     DESCRIPTION                                                                 INTERCHANGE-
+ NO.    CODE NO.                                                                                   ABILITY
+   1   Y-5WP 98010  B-Axle Assembly
+   2   Y-5T8 22000  B-Tension Adjusting Screw (M4 x 12)                                        AA
+   3   Y-5VP 98020  Stroke Adjusting Screws (M4 x 14.5) & Plate                                AA
+   4   Y-5VP 98030  Cable Adjusting Bolt Unit                                                  AA
+   5   Y-5WG98010   Cable Fixing Bolt Unit                                                        A
+   6   Y-5WP 98020  Pulley Bolt (M5 x 13.95) 2 pcs.
+   7   Y-5VP 98050  Tension & Guide Pulley Set                                                 A
+   8   Y-5WP 10000  Inner Plate
+A: Same parts.                                                                                         0802-2808
+B: Parts are usable, but differ in materirals, appearance, finish, size, etc.
+Absence of mark indicates non-interchangeability.
+Specifications are subject to change without notice.

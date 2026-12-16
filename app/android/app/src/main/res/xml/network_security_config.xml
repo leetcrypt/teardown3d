@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plain HTTP only to the server's tailnet address (the WireGuard tunnel already encrypts it).
+     100.64.0.1 is a placeholder: put your own server address here and in -Pt3dBase. -->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">100.64.0.1</domain>
+    </domain-config>
+</network-security-config>

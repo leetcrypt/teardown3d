@@ -1,0 +1,278 @@
+{
+ "product": {
+  "brand": "Bialetti",
+  "model": "Moka Express",
+  "name": "Moka Express, 3-cup",
+  "order": [
+   {
+    "type": "direct",
+    "vendor": "Bialetti (official)",
+    "sku": "MOKA-EXPRESS",
+    "url": "https://www.bialetti.com/it_en/moka-express.html",
+    "note": "complete pot",
+    "fit": "Moka Express"
+   }
+  ]
+ },
+ "defaults": {
+  "material": "aluminium",
+  "color": "#c6c9cc"
+ },
+ "table_source": "S1",
+ "parts": [
+  {
+   "id": "P001",
+   "name": "Boiler (water chamber)",
+   "callout": "1",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "dims": {
+    "x": 84,
+    "y": 84,
+    "z": 68,
+    "source": "S3",
+    "confidence": 0.6
+   },
+   "basis": "scaled",
+   "basis_note": "Profile scaled from the photo at the documented 160 mm height",
+   "notes": "Thread grooves are schematic.",
+   "order": []
+  },
+  {
+   "id": "P002",
+   "name": "Safety valve",
+   "callout": "2",
+   "sources": [
+    "S3"
+   ],
+   "material": "brass",
+   "color": "#b5a67a",
+   "basis": "scaled",
+   "basis_note": "Position and size from the photo",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Bialetti Moka Express 3 cup safety valve",
+     "url": "https://www.google.com/search?q=Bialetti+Moka+Express+3+cup+safety+valve"
+    }
+   ]
+  },
+  {
+   "id": "P003",
+   "name": "Funnel",
+   "callout": "3",
+   "sources": [
+    "S2"
+   ],
+   "part_number": "0800103",
+   "dims": {
+    "x": 60,
+    "y": 60,
+    "z": 63.2,
+    "source": "S2",
+    "confidence": 0.7
+   },
+   "basis": "documented",
+   "basis_note": "60 mm diameter from S2; depth estimated",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Bialetti (official)",
+     "sku": "0800103",
+     "url": "https://www.bialetti.com/it_en/3-cup-funnel.html",
+     "fit": "Moka Express"
+    },
+    {
+     "type": "direct",
+     "vendor": "Crema",
+     "sku": "0800103",
+     "url": "https://www.cremashop.eu/en/products/spare-parts/bialetti/funnel/293",
+     "fit": "Moka Express"
+    }
+   ]
+  },
+  {
+   "id": "P004",
+   "name": "Gasket",
+   "callout": "4",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "material": "rubber",
+   "color": "#e8e4da",
+   "dims": {
+    "x": 65,
+    "y": 65,
+    "z": 3.7,
+    "source": "S6",
+    "confidence": 0.8
+   },
+   "basis": "documented",
+   "basis_note": "65 mm outside, 50 mm inside from S6 (S1 says 64); thickness estimated",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Crema",
+     "sku": "8006363034043",
+     "url": "https://www.cremashop.eu/en/products/spare-parts/bialetti/gasket/130",
+     "note": "3 gaskets + filter; pick the 3-cup size",
+     "fit": "3 and 4 cups spare gasket set"
+    },
+    {
+     "type": "direct",
+     "vendor": "MaxiCoffee",
+     "sku": "p-1140",
+     "url": "https://www.maxicoffee.com/en-gb/set-of-3-bialetti-joints-1-filter-for-3-to-4-cups-aluminium-moka-pot-p-1140.html",
+     "note": "3-4 cup, 65/50 mm",
+     "fit": "3 to 4 cups"
+    }
+   ]
+  },
+  {
+   "id": "P005",
+   "name": "Filter plate",
+   "callout": "5",
+   "sources": [
+    "S6"
+   ],
+   "material": "stainless steel",
+   "color": "#d5d8da",
+   "dims": {
+    "x": 58,
+    "y": 58,
+    "z": 0.8,
+    "source": "S6",
+    "confidence": 0.8
+   },
+   "basis": "documented",
+   "basis_note": "58 mm from S6; thickness estimated. Sold with the gasket set",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Crema",
+     "sku": "8006363034043",
+     "url": "https://www.cremashop.eu/en/products/spare-parts/bialetti/gasket/130",
+     "note": "3 gaskets + filter; pick the 3-cup size",
+     "fit": "3 and 4 cups spare gasket set"
+    },
+    {
+     "type": "direct",
+     "vendor": "MaxiCoffee",
+     "sku": "p-1140",
+     "url": "https://www.maxicoffee.com/en-gb/set-of-3-bialetti-joints-1-filter-for-3-to-4-cups-aluminium-moka-pot-p-1140.html",
+     "note": "3-4 cup, 65/50 mm",
+     "fit": "3 to 4 cups"
+    }
+   ]
+  },
+  {
+   "id": "P006",
+   "name": "Collector (upper chamber)",
+   "callout": "6",
+   "sources": [
+    "S3"
+   ],
+   "basis": "scaled",
+   "basis_note": "Profile scaled from the photo at the documented 160 mm height",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Bialetti Moka Express 3 cup upper chamber",
+     "url": "https://www.google.com/search?q=Bialetti+Moka+Express+3+cup+upper+chamber"
+    }
+   ]
+  },
+  {
+   "id": "P007",
+   "name": "Lid",
+   "callout": "7",
+   "sources": [
+    "S3"
+   ],
+   "basis": "scaled",
+   "basis_note": "Profile scaled from the photo at the documented 160 mm height",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Bialetti Moka Express 3 cup lid",
+     "url": "https://www.google.com/search?q=Bialetti+Moka+Express+3+cup+lid"
+    }
+   ]
+  },
+  {
+   "id": "P008",
+   "name": "Knob",
+   "callout": "8",
+   "sources": [
+    "S3"
+   ],
+   "material": "plastic",
+   "color": "#1b1b1d",
+   "basis": "scaled",
+   "basis_note": "Profile scaled from the photo at the documented 160 mm height",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Bialetti Moka Express 3 cup replacement knob",
+     "url": "https://www.google.com/search?q=Bialetti+Moka+Express+3+cup+replacement+knob"
+    }
+   ]
+  },
+  {
+   "id": "P009",
+   "name": "Handle",
+   "callout": "9",
+   "sources": [
+    "S3"
+   ],
+   "part_number": "0800242/NP",
+   "material": "plastic",
+   "color": "#1b1b1d",
+   "basis": "scaled",
+   "basis_note": "Profile scaled from the photo at the documented 160 mm height",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Brack (CH)",
+     "sku": "0800242/NP",
+     "url": "https://business.brack.ch/en/product/900267",
+     "note": "listed as 3-4 cup handle",
+     "fit": "3-4 cups Moka Express"
+    }
+   ]
+  },
+  {
+   "id": "P010",
+   "name": "Hinge pin",
+   "callout": "10",
+   "sources": [
+    "S3"
+   ],
+   "material": "steel",
+   "basis": "scaled",
+   "basis_note": "Not visible in full; estimated",
+   "notes": "No listing found.",
+   "order": []
+  },
+  {
+   "id": "P011",
+   "name": "Knob screw",
+   "callout": "11",
+   "sources": [
+    "S5"
+   ],
+   "material": "steel",
+   "basis": "estimated",
+   "basis_note": "Hidden part; assumed",
+   "notes": "No listing found.",
+   "order": []
+  }
+ ]
+}

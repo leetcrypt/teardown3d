@@ -1,0 +1,33 @@
+[
+ {
+  "sid": "S1",
+  "url": "https://www.tradingdepot.co.uk/stanley-tools-no-4-smoothing-plane-2in-sta112004",
+  "title": "Stanley 1-12-004 No. 4: length 9-3/4 in, cutter 2 in",
+  "intent": "datasheet",
+  "query_id": "Q005",
+  "as": "page"
+ },
+ {
+  "sid": "S2",
+  "url": "https://www.stanleytools.co.uk/product/0-12-313/stanley-bench-plane-iron-blade-50mm-2in",
+  "title": "Stanley 0-12-313 50 mm iron, suits No. 4 Bailey",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S3",
+  "url": "https://www.woodcraft.com/blogs/shop-knowledge-guides/plane-and-simple",
+  "title": "Labelled exploded diagram of a Stanley No. 4",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S4",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Stalen_Stanley_blokschaaf_no.4_met_schaafbeitel_en_keerbeitel_voor_het_plat_en_glad_schaven_van_vlak_hout%2C_objectnr_76512-19.JPG/1280px-Stalen_Stanley_blokschaaf_no.4_met_schaafbeitel_en_keerbeitel_voor_het_plat_en_glad_schaven_van_vlak_hout%2C_objectnr_76512-19.JPG",
+  "title": "Stanley No. 4 photo used for scaling",
+  "intent": "teardown",
+  "query_id": "Q008"
+ }
+]

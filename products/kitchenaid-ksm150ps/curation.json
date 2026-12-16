@@ -1,0 +1,1095 @@
+{
+ "product": {
+  "brand": "KitchenAid",
+  "model": "KSM150PS",
+  "name": "Artisan 5 qt tilt-head stand mixer KSM150PSWH (white), parts per Repair Parts List 8212010 (KSM150PS__0)",
+  "order": [
+   {
+    "type": "search",
+    "vendor": "Web search",
+    "sku": "KitchenAid KSM150PSWH Artisan 5 quart tilt-head stand mixer",
+    "url": "https://www.google.com/search?q=KitchenAid+KSM150PSWH+Artisan+5+quart+tilt-head+stand+mixer"
+   }
+  ]
+ },
+ "defaults": {
+  "material": "die-cast zinc",
+  "color": "#f3f2ee"
+ },
+ "table_source": [
+  {
+   "id": "S1",
+   "prefix": "B"
+  },
+  {
+   "id": "S2",
+   "prefix": "C"
+  },
+  {
+   "id": "S3",
+   "prefix": "M"
+  },
+  {
+   "id": "S4",
+   "prefix": "V"
+  },
+  {
+   "id": "S5",
+   "prefix": "V"
+  }
+ ],
+ "parts": [
+  {
+   "id": "P001",
+   "name": "Motor housing (gear case motor housing), white",
+   "callout": "V1",
+   "part_number": "240291-1",
+   "qty": 1,
+   "sources": [
+    "S4",
+    "S7"
+   ],
+   "basis": "scaled",
+   "basis_note": "upper head shell; proportions scaled from the photo (S13) against the documented overall 353 x 221 x 358 mm (S9)",
+   "material": "die-cast zinc, white enamel",
+   "color": "#f3f2ee",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 240291-1 motor housing",
+     "url": "https://www.google.com/search?q=KitchenAid+240291-1+motor+housing"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "240291-1"
+    }
+   ],
+   "notes": "Colour-variation part 1 (White 240291-1) in 8212010. A matte-white replacement W11170228 is advertised elsewhere but no fit-verified page was found, so search/phone only."
+  },
+  {
+   "id": "P002",
+   "name": "Trim band, black/silver",
+   "callout": "V2",
+   "part_number": "9706630",
+   "qty": 1,
+   "sources": [
+    "S4",
+    "S7"
+   ],
+   "basis": "scaled",
+   "basis_note": "band height ~22 mm scaled from the photo; wraps the head at the housing/gear-case joint",
+   "material": "chromed steel band",
+   "color": "#c3c7cc",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "9706630",
+     "url": "https://www.appliancepartspros.com/whirlpool-trim-band-black-9706630-ap3177546.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed on the AppliancePartsPros KSM150PSWH0 diagram page at this callout; fit phrase is the model description in the page's compatibility table (the model numbers themselves are links, which the checker ignores)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 9706630 trim band, black/silver",
+     "url": "https://www.google.com/search?q=KitchenAid+9706630+trim+band%2C+black%2Fsilver"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "9706630"
+    }
+   ],
+   "notes": "The photo shows the silver band with black 'KitchenAid ARTISAN' print, i.e. the Black/Silver band listed for most colours (White-on-White uses 9706659)."
+  },
+  {
+   "id": "P003",
+   "name": "End cover, white",
+   "callout": "V3",
+   "part_number": "240253-1",
+   "qty": 1,
+   "sources": [
+    "S4",
+    "S7"
+   ],
+   "basis": "scaled",
+   "basis_note": "rear cap of the head; proportions scaled from the photo (S13) against the documented overall 353 x 221 x 358 mm (S9)",
+   "material": "die-cast zinc, white enamel",
+   "color": "#f3f2ee",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 240253-1 end cover, white",
+     "url": "https://www.google.com/search?q=KitchenAid+240253-1+end+cover%2C+white"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "240253-1"
+    }
+   ]
+  },
+  {
+   "id": "P004",
+   "name": "Planetary, white",
+   "callout": "V4",
+   "part_number": "240286-1",
+   "qty": 1,
+   "sources": [
+    "S4",
+    "S7"
+   ],
+   "basis": "scaled",
+   "basis_note": "diameter scaled from the photo (S13)",
+   "material": "die-cast zinc, white enamel",
+   "color": "#f3f2ee",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 240286-1 planetary, white",
+     "url": "https://www.google.com/search?q=KitchenAid+240286-1+planetary%2C+white"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "240286-1"
+    }
+   ]
+  },
+  {
+   "id": "P005",
+   "name": "Lower gear case, white",
+   "callout": "V5",
+   "part_number": "240350-4",
+   "qty": 1,
+   "sources": [
+    "S5",
+    "S7"
+   ],
+   "basis": "scaled",
+   "basis_note": "lower head shell below the trim band; proportions scaled from the photo (S13) against the documented overall 353 x 221 x 358 mm (S9)",
+   "material": "die-cast zinc, white enamel",
+   "color": "#f3f2ee",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 240350-4 lower gear case, white",
+     "url": "https://www.google.com/search?q=KitchenAid+240350-4+lower+gear+case%2C+white"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "240350-4"
+    }
+   ]
+  },
+  {
+   "id": "P006",
+   "name": "Pedestal (base and column), white",
+   "callout": "V6",
+   "part_number": "240151-1",
+   "qty": 1,
+   "sources": [
+    "S5",
+    "S6",
+    "S9"
+   ],
+   "basis": "scaled",
+   "basis_note": "base length set so the mixer depth is the documented 358 mm (S9); column and base shapes scaled from the photo (S13)",
+   "material": "die-cast zinc, white enamel",
+   "color": "#f3f2ee",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 240151-1 pedestal",
+     "url": "https://www.google.com/search?q=KitchenAid+240151-1+pedestal"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "240151-1"
+    }
+   ]
+  },
+  {
+   "id": "P007",
+   "name": "Bowl, 5 qt stainless with handle",
+   "callout": "B4",
+   "part_number": "9706619",
+   "qty": 1,
+   "sources": [
+    "S1",
+    "S6",
+    "S9"
+   ],
+   "basis": "scaled",
+   "basis_note": "rim diameter ~222 mm (= documented 8.7 in width, S9) and depth scaled from the photo; checked against the 5 qt (4.7 l) capacity",
+   "material": "polished stainless steel",
+   "color": "#cfd3d8",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "W11324096",
+     "url": "https://www.appliancepartspros.com/whirlpool-bowl-mixer-w11324096-ap6872114.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "current number listed by AppliancePartsPros at callout 4 for KSM150PSWH0 (8212010 lists 9706619); fit phrase from the page's compatibility table"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 9706619 bowl, 5 qt stainless with handle",
+     "url": "https://www.google.com/search?q=KitchenAid+9706619+bowl%2C+5+qt+stainless+with+handle"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "9706619"
+    }
+   ]
+  },
+  {
+   "id": "P008",
+   "name": "Flat beater, white coated",
+   "callout": "B3",
+   "part_number": "9708472",
+   "qty": 1,
+   "sources": [
+    "S1",
+    "S6",
+    "S10"
+   ],
+   "basis": "scaled",
+   "basis_note": "outline scaled to the bowl; bottom set 1/16 in (1.6 mm) above the bowl, the beater-to-bowl clearance documented in the service manual (S10 p28)",
+   "material": "coated aluminium",
+   "color": "#f6f6f3",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WPW10672617",
+     "url": "https://www.appliancepartspros.com/whirlpool-beater-mxr-wpw10672617-ap6023717.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "current number listed by AppliancePartsPros at callout 3 (8212010 lists 9708472)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 9708472 flat beater, white coated",
+     "url": "https://www.google.com/search?q=KitchenAid+9708472+flat+beater%2C+white+coated"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "9708472"
+    }
+   ],
+   "notes": "Not in the photo (the shaft is bare); shown fitted in its working position."
+  },
+  {
+   "id": "P009",
+   "name": "Wire whip",
+   "callout": "B8",
+   "part_number": "9706446",
+   "qty": 1,
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo; shown parked beside the mixer",
+   "material": "stainless steel wire",
+   "color": "#d9dcdf",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WP9704329",
+     "url": "https://www.appliancepartspros.com/whirlpool-assy-wire-whip-wp9704329-ap6013701.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed by AppliancePartsPros at callout 8 (8212010 lists 9706446)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 9706446 wire whip",
+     "url": "https://www.google.com/search?q=KitchenAid+9706446+wire+whip"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "9706446"
+    }
+   ]
+  },
+  {
+   "id": "P010",
+   "name": "Dough hook, white coated",
+   "callout": "B9",
+   "part_number": "9708471",
+   "qty": 1,
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo; shown parked beside the mixer",
+   "material": "coated aluminium",
+   "color": "#f6f6f3",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WPW10674618",
+     "url": "https://www.appliancepartspros.com/whirlpool-hook-dough-wpw10674618-ap6023721.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "current number listed by AppliancePartsPros at callout 9 (8212010 lists 9708471)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 9708471 dough hook, white coated",
+     "url": "https://www.google.com/search?q=KitchenAid+9708471+dough+hook%2C+white+coated"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "9708471"
+    }
+   ]
+  },
+  {
+   "id": "P012",
+   "name": "Bowl clamping plate (screw cap kit)",
+   "callout": "B6",
+   "part_number": "4162529",
+   "qty": 1,
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "basis": "scaled",
+   "basis_note": "sized to the bowl foot",
+   "material": "plated steel",
+   "color": "#c4c6c9",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WPW10191926",
+     "url": "https://www.appliancepartspros.com/whirlpool-cap-bowl-screw-wpw10191926-ap6016640.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed by AppliancePartsPros at callout 6 (8212010 lists 4162529)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 4162529 bowl clamping plate",
+     "url": "https://www.google.com/search?q=KitchenAid+4162529+bowl+clamping+plate"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "4162529"
+    }
+   ]
+  },
+  {
+   "id": "P013",
+   "name": "Base foot",
+   "callout": "B7",
+   "part_number": "9709707",
+   "qty": 4,
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo",
+   "material": "rubber",
+   "color": "#232323",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WP9709707",
+     "url": "https://www.appliancepartspros.com/whirlpool-foot-tilt-head-wp9709707-ap6013808.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed on the AppliancePartsPros KSM150PSWH0 diagram page at this callout; fit phrase is the model description in the page's compatibility table (the model numbers themselves are links, which the checker ignores)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 9709707 base foot",
+     "url": "https://www.google.com/search?q=KitchenAid+9709707+base+foot"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "9709707"
+    }
+   ],
+   "notes": "qty 4 is an estimate: the parts list shows one foot and states no quantity."
+  },
+  {
+   "id": "P014",
+   "name": "Lock lever (latch lever), black",
+   "callout": "B17",
+   "part_number": "9709280",
+   "qty": 1,
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo (lock lever is on the far side of the column)",
+   "material": "zinc, black knob",
+   "color": "#1b1b1c",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WP9709280",
+     "url": "https://www.appliancepartspros.com/whirlpool-assy-black-knob-wp9709280-ap6013791.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed on the AppliancePartsPros KSM150PSWH0 diagram page at this callout; fit phrase is the model description in the page's compatibility table (the model numbers themselves are links, which the checker ignores)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 9709280 lock lever",
+     "url": "https://www.google.com/search?q=KitchenAid+9709280+lock+lever"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "9709280"
+    }
+   ]
+  },
+  {
+   "id": "P015",
+   "name": "Hinge pin",
+   "callout": "B18",
+   "part_number": "16910",
+   "qty": 1,
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo",
+   "material": "steel",
+   "color": "#b9bcc0",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WP16910",
+     "url": "https://www.appliancepartspros.com/whirlpool-pin-hinge-wp16910-ap6005648.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed on the AppliancePartsPros KSM150PSWH0 diagram page at this callout; fit phrase is the model description in the page's compatibility table (the model numbers themselves are links, which the checker ignores)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 16910 hinge pin",
+     "url": "https://www.google.com/search?q=KitchenAid+16910+hinge+pin"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "16910"
+    }
+   ]
+  },
+  {
+   "id": "P016",
+   "name": "Speed control lever, black",
+   "callout": "M3",
+   "part_number": "9709276",
+   "qty": 1,
+   "sources": [
+    "S3",
+    "S8"
+   ],
+   "basis": "scaled",
+   "basis_note": "position and length scaled from the photo",
+   "material": "zinc, black knob",
+   "color": "#1b1b1c",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WP9709276",
+     "url": "https://www.appliancepartspros.com/whirlpool-assy-black-speed-wp9709276-ap6013789.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed on the AppliancePartsPros KSM150PSWH0 diagram page at this callout; fit phrase is the model description in the page's compatibility table (the model numbers themselves are links, which the checker ignores)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 9709276 speed control lever, black",
+     "url": "https://www.google.com/search?q=KitchenAid+9709276+speed+control+lever%2C+black"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "9709276"
+    }
+   ]
+  },
+  {
+   "id": "P017",
+   "name": "Attachment hub cap, chrome",
+   "callout": "C2",
+   "part_number": "242765-2",
+   "qty": 1,
+   "sources": [
+    "S2",
+    "S7"
+   ],
+   "basis": "scaled",
+   "basis_note": "diameter scaled from the photo",
+   "material": "chromed zinc",
+   "color": "#d4d7db",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 242765-2 attachment hub cap, chrome",
+     "url": "https://www.google.com/search?q=KitchenAid+242765-2+attachment+hub+cap%2C+chrome"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "242765-2"
+    }
+   ],
+   "notes": "AppliancePartsPros lists W11047429 at this callout but describes it as a white cap; the photo and 8212010 show chrome 242765-2, so no direct link."
+  },
+  {
+   "id": "P018",
+   "name": "Attachment thumb screw, black",
+   "callout": "C3",
+   "part_number": "9709194",
+   "qty": 1,
+   "sources": [
+    "S2",
+    "S7"
+   ],
+   "basis": "scaled",
+   "basis_note": "knob size scaled from the photo",
+   "material": "steel screw, black knob",
+   "color": "#1b1b1c",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WP9709194",
+     "url": "https://www.appliancepartspros.com/whirlpool-assy-black-thumb-wp9709194-ap6013782.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed on the AppliancePartsPros KSM150PSWH0 diagram page at this callout; fit phrase is the model description in the page's compatibility table (the model numbers themselves are links, which the checker ignores)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 9709194 attachment thumb screw, black",
+     "url": "https://www.google.com/search?q=KitchenAid+9709194+attachment+thumb+screw%2C+black"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "9709194"
+    }
+   ]
+  },
+  {
+   "id": "P019",
+   "name": "Agitator (beater) shaft",
+   "callout": "C20",
+   "part_number": "4176067",
+   "qty": 1,
+   "sources": [
+    "S2",
+    "S7"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo",
+   "material": "steel",
+   "color": "#3a3a3c",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WP243368",
+     "url": "https://www.appliancepartspros.com/whirlpool-shaft-agit-wp243368-ap6007423.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed by AppliancePartsPros at callout 20 (8212010 lists 4176067)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 4176067 agitator",
+     "url": "https://www.google.com/search?q=KitchenAid+4176067+agitator"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "4176067"
+    }
+   ]
+  },
+  {
+   "id": "P020",
+   "name": "Vertical centre shaft",
+   "callout": "C12",
+   "part_number": "240026",
+   "qty": 1,
+   "sources": [
+    "S2",
+    "S7"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo",
+   "material": "steel",
+   "color": "#b9bcc0",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WP240026",
+     "url": "https://www.appliancepartspros.com/whirlpool-shaft-vert-center-wp240026-ap6007377.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed on the AppliancePartsPros KSM150PSWH0 diagram page at this callout; fit phrase is the model description in the page's compatibility table (the model numbers themselves are links, which the checker ignores)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 240026 vertical centre shaft",
+     "url": "https://www.google.com/search?q=KitchenAid+240026+vertical+centre+shaft"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "240026"
+    }
+   ]
+  },
+  {
+   "id": "P021",
+   "name": "Worm gear",
+   "callout": "C6",
+   "part_number": "W10112253",
+   "qty": 1,
+   "sources": [
+    "S2",
+    "S7"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo",
+   "material": "nylon",
+   "color": "#e9e3c9",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WPW10112253",
+     "url": "https://www.appliancepartspros.com/whirlpool-gear-machined-worm-wpw10112253-ap6015102.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed on the AppliancePartsPros KSM150PSWH0 diagram page at this callout; fit phrase is the model description in the page's compatibility table (the model numbers themselves are links, which the checker ignores)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid W10112253 worm gear",
+     "url": "https://www.google.com/search?q=KitchenAid+W10112253+worm+gear"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "W10112253"
+    }
+   ]
+  },
+  {
+   "id": "P022",
+   "name": "Attachment hub bevel gear (centre gear)",
+   "callout": "C10",
+   "part_number": "9705130",
+   "qty": 1,
+   "sources": [
+    "S2",
+    "S7"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo",
+   "material": "steel",
+   "color": "#9aa0a6",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "W11192794",
+     "url": "https://www.appliancepartspros.com/whirlpool-gear-hub-w11192794-ap6329541.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "hub gear kit listed by AppliancePartsPros at callouts 10/11 (8212010 lists 9705130 and 9709627)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 9705130 attachment hub bevel gear",
+     "url": "https://www.google.com/search?q=KitchenAid+9705130+attachment+hub+bevel+gear"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "9705130"
+    }
+   ]
+  },
+  {
+   "id": "P023",
+   "name": "Internal (planetary ring) gear",
+   "callout": "C37",
+   "part_number": "9703904",
+   "qty": 1,
+   "sources": [
+    "S2",
+    "S7"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo",
+   "material": "steel",
+   "color": "#8d939a",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "W11340106",
+     "url": "https://www.appliancepartspros.com/whirlpool-gear-w11340106-ap6873985.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed by AppliancePartsPros at callout 37 (8212010 lists 9703904)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 9703904 internal",
+     "url": "https://www.google.com/search?q=KitchenAid+9703904+internal"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "9703904"
+    }
+   ]
+  },
+  {
+   "id": "P024",
+   "name": "Planetary drip ring",
+   "callout": "C35",
+   "part_number": "240285",
+   "qty": 1,
+   "sources": [
+    "S2",
+    "S7"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo",
+   "material": "steel",
+   "color": "#c9ccd0",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WP240285",
+     "url": "https://www.appliancepartspros.com/whirlpool-ring-drip-planetary-wp240285-ap6007387.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed on the AppliancePartsPros KSM150PSWH0 diagram page at this callout; fit phrase is the model description in the page's compatibility table (the model numbers themselves are links, which the checker ignores)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 240285 planetary drip ring",
+     "url": "https://www.google.com/search?q=KitchenAid+240285+planetary+drip+ring"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "240285"
+    }
+   ]
+  },
+  {
+   "id": "P025",
+   "name": "Armature and bearing",
+   "callout": "M6",
+   "part_number": "9708315",
+   "qty": 1,
+   "sources": [
+    "S3",
+    "S8"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo",
+   "material": "steel laminations, copper windings",
+   "color": "#a46a3c",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "W11209422",
+     "url": "https://www.appliancepartspros.com/whirlpool-armature-w11209422-ap6327371.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed by AppliancePartsPros at callout 6 (8212010 lists 9708315)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 9708315 armature and bearing",
+     "url": "https://www.google.com/search?q=KitchenAid+9708315+armature+and+bearing"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "9708315"
+    }
+   ]
+  },
+  {
+   "id": "P026",
+   "name": "Field assembly",
+   "callout": "M17",
+   "part_number": "9702695",
+   "qty": 1,
+   "sources": [
+    "S3",
+    "S8"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo",
+   "material": "steel laminations, copper windings",
+   "color": "#b87333",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "W10870869",
+     "url": "https://www.appliancepartspros.com/whirlpool-field-asm-w10870869-ap6026333.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed by AppliancePartsPros at callout 17 (8212010 lists 9702695)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 9702695 field assembly",
+     "url": "https://www.google.com/search?q=KitchenAid+9702695+field+assembly"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "9702695"
+    }
+   ]
+  },
+  {
+   "id": "P027",
+   "name": "Phase control board",
+   "callout": "M30",
+   "part_number": "9706595",
+   "qty": 1,
+   "sources": [
+    "S3",
+    "S8"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo",
+   "material": "PCB",
+   "color": "#2f6b3a",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WPW10325124",
+     "url": "https://www.appliancepartspros.com/whirlpool-phase-ctrl-board-wpw10325124-ap6019577.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed by AppliancePartsPros at callout 30 (8212010 lists 9706595)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 9706595 phase control board",
+     "url": "https://www.google.com/search?q=KitchenAid+9706595+phase+control+board"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "9706595"
+    }
+   ]
+  },
+  {
+   "id": "P028",
+   "name": "Speed control plate assembly",
+   "callout": "M28",
+   "part_number": "240904-2",
+   "qty": 1,
+   "sources": [
+    "S3",
+    "S8"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo",
+   "material": "steel plate, phenolic",
+   "color": "#8e8e86",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WPW10119326",
+     "url": "https://www.appliancepartspros.com/whirlpool-assy-control-plate-wpw10119326-ap6015292.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "listed by AppliancePartsPros at callout 28 (8212010 lists 240904-2)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 240904-2 speed control plate assembly",
+     "url": "https://www.google.com/search?q=KitchenAid+240904-2+speed+control+plate+assembly"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "240904-2"
+    }
+   ]
+  },
+  {
+   "id": "P030",
+   "name": "Carbon brush",
+   "callout": "M19",
+   "part_number": "9706416",
+   "qty": 2,
+   "sources": [
+    "S3",
+    "S8"
+   ],
+   "basis": "estimated",
+   "basis_note": "estimated; the parts list gives no size and the part is hidden in the photo",
+   "material": "carbon",
+   "color": "#333333",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "AppliancePartsPros",
+     "sku": "WPW10380496",
+     "url": "https://www.appliancepartspros.com/whirlpool-assy-brush-and-wpw10380496-ap6020664.html",
+     "fit": "5 Quart Artisan Tilt Head",
+     "note": "brush assembly listed by AppliancePartsPros at callout 19 (8212010 lists 9706416)"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "KitchenAid 9706416 carbon brush",
+     "url": "https://www.google.com/search?q=KitchenAid+9706416+carbon+brush"
+    },
+    {
+     "type": "phone",
+     "vendor": "KitchenAid Customer eXperience Center (US)",
+     "tel": "+18005416390",
+     "source": "S11#p9",
+     "note": "number from the KSM150PS owner's manual 'How to order replacement parts'; quote the part number",
+     "sku": "9706416"
+    }
+   ]
+  }
+ ]
+}

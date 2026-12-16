@@ -1,0 +1,12 @@
+{"schema": "teardown3d.bom/1", "product": {"brand": "Bosch", "model": "GSR 12V-15", "name": "cordless drill"},
+ "units": "mm",
+ "parts": [
+  {"id": "A01", "name": "Motor assembly", "kind": "assembly", "parent": null, "qty": 1, "part_number": null,
+   "callout": "5", "dims": null, "shape_hint": "custom", "material": null, "color": "#777777", "sources": ["S1#p3"], "notes": ""},
+  {"id": "P001", "name": "Motor", "kind": "part", "parent": "A01", "qty": 1, "part_number": "1607000C3A",
+   "callout": "6", "dims": {"x": 36, "y": 36, "z": 55, "source": "S1#p3", "confidence": 0.6},
+   "shape_hint": "cylinder", "material": "steel", "color": "#555555", "sources": ["S1#p3"], "notes": ""},
+  {"id": "P002", "name": "Screw M4x12", "kind": "fastener", "parent": "A01", "qty": 4, "part_number": null,
+   "callout": "7", "dims": {"x": 7, "y": 7, "z": 12, "source": "derived", "confidence": 0.9},
+   "shape_hint": "fastener:M4x12", "material": "steel", "color": "#999999", "sources": ["S1#p3"], "notes": ""}
+ ]}

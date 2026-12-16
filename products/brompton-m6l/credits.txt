@@ -1,0 +1,5 @@
+Photo: File:0x-brompton-re.jpg
+URL: https://commons.wikimedia.org/wiki/File:0x-brompton-re.jpg
+Author: Oxensepp (Commons user Oxensepp)
+Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+Used as: input photo for stage 01 (fetched as the 1280 px thumbnail)

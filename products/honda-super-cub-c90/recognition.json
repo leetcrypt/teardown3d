@@ -1,0 +1,13 @@
+{
+ "photo_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Honda_C90.jpg",
+ "photo_credit": "The Otaku Ben 64, CC BY-SA 3.0, Wikimedia Commons (File:Honda C90.jpg)",
+ "category": "moped",
+ "brand": "Honda",
+ "model": "C90",
+ "model_candidates": ["Super Cub C90", "C90 Cub", "C70", "C50"],
+ "visible_text": [],
+ "languages": [],
+ "confidence": 0.7,
+ "confirmed": true,
+ "notes": "From the photo (500 x 375 px, 3/4 front-right view): a Honda Cub step-through: pressed-steel backbone frame painted metallic blue, white plastic leg shield, leading-link front fork with a blue front mudguard, 17-inch spoked wheels, square (rectangular) 12 V headlight in a blue handlebar cover with separate amber flasher stalks, long black seat with red/grey piping, chromed low exhaust pipe, horizontal single-cylinder engine under the frame, kick-start lever, rear flasher on a stalk behind the seat. No badge text is readable at this resolution, so the displacement (C50 / C70 / C90) cannot be read from the photo: the square-headlight 12 V body was shared by the late C50/C70/C90. The Commons file title says 'Honda C90' and its description 'A 12v square headlight Honda C90'; that is used as the user hint (like a confirmation) to pick C90. Confidence 0.7 for C90 specifically (0.95 for 'late Honda C-series Cub, square headlight'); confirmed=true on the strength of the hint."
+}

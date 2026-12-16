@@ -1,0 +1,336 @@
+{
+ "product": {
+  "brand": "Wilton",
+  "model": "550P",
+  "name": "5-1/2\" Multi-Purpose Vise (stock 28824)",
+  "order": [
+   {
+    "type": "direct",
+    "vendor": "Trick-Tools",
+    "sku": "28824",
+    "url": "https://www.trick-tools.com/Wilton-Multi-Purpose-Vise-5-1-2-inch-28824-14295",
+    "note": "complete vise",
+    "fit": "550P"
+   },
+   {
+    "type": "direct",
+    "vendor": "ToolsToday",
+    "sku": "WL9-28824",
+    "url": "https://toolstoday.com/wilton-wl9-28824-550p-multi-purpose-5-1-2-inch-vise-with-swivel-base.html",
+    "note": "complete vise",
+    "fit": "550P"
+   }
+  ]
+ },
+ "defaults": {
+  "material": "steel",
+  "color": "#b9bdc1"
+ },
+ "table_source": "S1#p1",
+ "search_order": true,
+ "phone_order": {
+  "vendor": "Wilton parts line (Mon-Fri 8-5 CST)",
+  "tel": "+18002746848",
+  "source": "S1#p1"
+ },
+ "parts": [
+  {
+   "id": "A01",
+   "callout": "1~3",
+   "kind": "assembly"
+  },
+  {
+   "id": "A09",
+   "callout": "9/10",
+   "kind": "assembly"
+  },
+  {
+   "id": "A20",
+   "callout": "20~24",
+   "kind": "assembly"
+  },
+  {
+   "id": "A21",
+   "callout": "21/22/24",
+   "kind": "assembly",
+   "parent": "A20"
+  },
+  {
+   "id": "P001",
+   "callout": "1",
+   "parent": "A01",
+   "sold_in": [
+    "A01"
+   ],
+   "material": "rubber",
+   "color": "#1c1c1e",
+   "notes": "Not sold separately (no part number in Wilton's list).",
+   "basis": "scaled",
+   "basis_note": "Scaled from the exploded drawing and photo"
+  },
+  {
+   "id": "P002",
+   "callout": "2",
+   "parent": "A01",
+   "sold_in": [
+    "A01"
+   ],
+   "notes": "Not sold separately (no part number in Wilton's list). Real bar has flared ends.",
+   "basis": "scaled",
+   "basis_note": "Scaled from the exploded drawing and photo"
+  },
+  {
+   "id": "P003",
+   "callout": "3",
+   "parent": "A01",
+   "sold_in": [
+    "A01"
+   ],
+   "notes": "Not sold separately (no part number in Wilton's list). Thread is drawn schematically.",
+   "basis": "scaled",
+   "basis_note": "Scaled from the exploded drawing and photo"
+  },
+  {
+   "id": "P004",
+   "callout": "4",
+   "basis": "scaled",
+   "basis_note": "M14 bore from item 5; outside scaled"
+  },
+  {
+   "id": "P005",
+   "callout": "5",
+   "kind": "fastener",
+   "shape_hint": "fastener:M14",
+   "dims": {
+    "x": 24.2,
+    "y": 21,
+    "z": 14,
+    "source": "S1",
+    "confidence": 0.9
+   },
+   "basis": "documented",
+   "basis_note": "M14 per S1; hex 21 mm across flats per ISO 7040"
+  },
+  {
+   "id": "P006",
+   "callout": "6",
+   "material": "cast iron",
+   "color": "#4a4d4c",
+   "basis": "scaled",
+   "basis_note": "Scaled from the exploded drawing and photo"
+  },
+  {
+   "id": "P007",
+   "callout": "7",
+   "kind": "fastener",
+   "shape_hint": "fastener:M5x10",
+   "color": "#3b3d40",
+   "dims": {
+    "x": 8.72,
+    "y": 8.72,
+    "z": 15,
+    "source": "S1",
+    "confidence": 0.9
+   },
+   "basis": "documented",
+   "basis_note": "M5x10 per S1; head per ISO 4762",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Fastener SuperStore",
+     "sku": "225300",
+     "url": "https://www.fastenersuperstore.com/products/225300/socket-head-cap-screws",
+     "note": "generic M5-0.8x10, sold by the carton",
+     "fit": "M5-0.8 x 10 mm Socket Head Cap Screws"
+    }
+   ]
+  },
+  {
+   "id": "P008",
+   "callout": "8",
+   "material": "cast iron",
+   "color": "#5d6360",
+   "notes": "Not sold separately (no part number in Wilton's list).",
+   "dims": {
+    "x": 350,
+    "y": 139.7,
+    "z": 191.3,
+    "source": "S1",
+    "confidence": 0.5
+   },
+   "basis": "documented",
+   "basis_note": "Jaw width 139.7 and throat 69.9 documented; other sizes scaled"
+  },
+  {
+   "id": "P009",
+   "callout": "9",
+   "name": "Jaw insert",
+   "qty": 2,
+   "parent": "A09",
+   "sold_in": [
+    "A09"
+   ],
+   "color": "#3f4143",
+   "dims": {
+    "x": 9,
+    "y": 139.7,
+    "z": 22,
+    "source": "S1",
+    "confidence": 0.6
+   },
+   "basis": "documented",
+   "basis_note": "Length = jaw width 139.7; section scaled"
+  },
+  {
+   "id": "P010",
+   "callout": "10",
+   "name": "Jaw insert screw",
+   "qty": 4,
+   "kind": "fastener",
+   "parent": "A09",
+   "sold_in": [
+    "A09"
+   ],
+   "basis": "scaled",
+   "basis_note": "Thread not stated; M6x16 assumed"
+  },
+  {
+   "id": "P011",
+   "callout": "11",
+   "notes": "Not sold separately (no part number in Wilton's list).",
+   "basis": "scaled",
+   "basis_note": "Scaled from the exploded drawing and photo"
+  },
+  {
+   "id": "P012",
+   "callout": "12",
+   "color": "#d9dbdd",
+   "basis": "scaled",
+   "basis_note": "Scaled from the exploded drawing and photo"
+  },
+  {
+   "id": "P013",
+   "callout": "13",
+   "material": "cast iron",
+   "color": "#5d6360",
+   "notes": "Not sold separately (no part number in Wilton's list).",
+   "dims": {
+    "x": 173,
+    "y": 139.7,
+    "z": 185.9,
+    "source": "S1",
+    "confidence": 0.5
+   },
+   "basis": "documented",
+   "basis_note": "Jaw width 139.7 and throat 69.9 documented; other sizes scaled"
+  },
+  {
+   "id": "P014",
+   "callout": "14",
+   "material": "cast iron",
+   "color": "#5d6360",
+   "notes": "Not sold separately (no part number in Wilton's list).",
+   "basis": "scaled",
+   "basis_note": "Scaled from the exploded drawing and photo"
+  },
+  {
+   "id": "P015",
+   "callout": "15",
+   "material": "cast iron",
+   "color": "#5d6360",
+   "basis": "scaled",
+   "basis_note": "Scaled from the exploded drawing and photo"
+  },
+  {
+   "id": "P016",
+   "callout": "16",
+   "kind": "fastener",
+   "shape_hint": "fastener:M5x35",
+   "dims": {
+    "x": 8.5,
+    "y": 8.5,
+    "z": 38.3,
+    "source": "S1",
+    "confidence": 0.9
+   },
+   "basis": "documented",
+   "basis_note": "M5x35 per S1; cheese head per ISO 1207"
+  },
+  {
+   "id": "P017",
+   "callout": "17",
+   "notes": "Not sold separately (no part number in Wilton's list).",
+   "basis": "scaled",
+   "basis_note": "Scaled from the exploded drawing and photo"
+  },
+  {
+   "id": "P018",
+   "callout": "18",
+   "material": "plate",
+   "color": "#1d4f9c",
+   "basis": "scaled",
+   "basis_note": "Scaled from the exploded drawing and photo"
+  },
+  {
+   "id": "P019",
+   "callout": "19",
+   "basis": "scaled",
+   "basis_note": "Scaled from the exploded drawing and photo"
+  },
+  {
+   "id": "P020",
+   "callout": "20",
+   "material": "ductile iron",
+   "color": "#565b59",
+   "parent": "A20",
+   "basis": "documented",
+   "basis_note": "Bolt pattern and 1/2\" holes from S1 page 4; casting outline scaled"
+  },
+  {
+   "id": "P021",
+   "callout": "21",
+   "name": "Locking nut handle",
+   "qty": 2,
+   "parent": "A21",
+   "sold_in": [
+    "A21"
+   ],
+   "basis": "scaled",
+   "basis_note": "Scaled from the exploded drawing and photo"
+  },
+  {
+   "id": "P022",
+   "callout": "22",
+   "name": "Locking nut",
+   "qty": 2,
+   "parent": "A21",
+   "sold_in": [
+    "A21"
+   ],
+   "basis": "scaled",
+   "basis_note": "Scaled from the exploded drawing and photo"
+  },
+  {
+   "id": "P023",
+   "callout": "23",
+   "parent": "A20",
+   "material": "cast iron",
+   "color": "#5d6360",
+   "basis": "scaled",
+   "basis_note": "Scaled from the exploded drawing and photo"
+  },
+  {
+   "id": "P024",
+   "callout": "24",
+   "name": "Locking bolt",
+   "qty": 2,
+   "kind": "fastener",
+   "parent": "A21",
+   "sold_in": [
+    "A21"
+   ],
+   "basis": "scaled",
+   "basis_note": "Scaled from the exploded drawing and photo"
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+[
+ {
+  "sid": "S1",
+  "url": "https://www.bike-components.de/de/SKS/Rueckschlagset-fuer-Rennkompressor-p31189/",
+  "title": "bike-components: SKS Rückschlagset für Rennkompressor (check valve set, Herstellernummer 10199 per search snippet)",
+  "intent": "parts_diagram",
+  "query_id": "Q005",
+  "as": "page",
+  "query_text": "\"SKS\" \"Rennkompressor\" (Ersatzteilliste OR Explosionszeichnung OR Ersatzteile)"
+ },
+ {
+  "sid": "S2",
+  "url": "https://www.bike-components.de/de/SKS/Griff-Befestigungsset-fuer-Rennkompressor-Standpumpe-p62693/",
+  "title": "bike-components: SKS Griff-Befestigungsset für Rennkompressor (handle mounting set, Herstellernummer 10200 per snippet)",
+  "intent": "parts_diagram",
+  "query_id": "Q005",
+  "as": "page",
+  "query_text": "\"SKS\" \"Rennkompressor\" (Ersatzteilliste OR Explosionszeichnung OR Ersatzteile)"
+ },
+ {
+  "sid": "S3",
+  "url": "https://www.bike-components.de/de/SKS/Ersatz-Trittflaeche-fuer-Rennkompressor-Standpumpe-p62694/",
+  "title": "bike-components: SKS Ersatz-Trittfläche für Rennkompressor (foot tread / base cover)",
+  "intent": "parts_diagram",
+  "query_id": "Q005",
+  "as": "page",
+  "query_text": "\"SKS\" \"Rennkompressor\" (Ersatzteilliste OR Explosionszeichnung OR Ersatzteile)"
+ },
+ {
+  "sid": "S4",
+  "url": "https://www.bike-components.de/de/SKS/Verschraubung-fuer-Rennkompressor-Standpumpe-p62692/",
+  "title": "bike-components: SKS Verschraubung für Rennkompressor (barrel top cap / screw fitting)",
+  "intent": "parts_diagram",
+  "query_id": "Q005",
+  "as": "page",
+  "query_text": "\"SKS\" \"Rennkompressor\" (Ersatzteilliste OR Explosionszeichnung OR Ersatzteile)"
+ },
+ {
+  "sid": "S5",
+  "url": "https://www.bike-components.de/de/SKS/SKS-Ersatz-Holzgriff-fuer-Rennkompressor-Standpumpe-p62691/",
+  "title": "bike-components: SKS Ersatz-Holzgriff für Rennkompressor (wooden handle)",
+  "intent": "parts_diagram",
+  "query_id": "Q005",
+  "as": "page",
+  "query_text": "\"SKS\" \"Rennkompressor\" (Ersatzteilliste OR Explosionszeichnung OR Ersatzteile)"
+ },
+ {
+  "sid": "S6",
+  "url": "https://www.bike-components.de/de/SKS/Rennkompressor-Standpumpe-mit-E-V-A-Kopf-p18203/",
+  "title": "bike-components: SKS Rennkompressor Standpumpe mit E.V.A.-Kopf (whole pump, specs)",
+  "intent": "datasheet",
+  "query_id": "Q005",
+  "as": "page",
+  "query_text": "\"SKS\" \"Rennkompressor\" (Ersatzteilliste OR Explosionszeichnung OR Ersatzteile)"
+ },
+ {
+  "sid": "S7",
+  "url": "https://www.bike24.com/p2973046.html",
+  "title": "bike24: SKS Rennkompressor spare part (search result)",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S8",
+  "url": "https://www.bike24.com/p246323.html",
+  "title": "bike24: SKS Rennkompressor floor pump",
+  "intent": "datasheet",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S9",
+  "url": "https://www.bike24.com/p2816667.html",
+  "title": "bike24: SKS Rennkompressor spare part (search result)",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S10",
+  "url": "https://www.bike24.com/p213922.html",
+  "title": "bike24: SKS Rennkompressor spare part (search result)",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S11",
+  "url": "https://www.bike24.com/p213924.html",
+  "title": "bike24: SKS pump spare part (search result)",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S12",
+  "url": "https://hollandbikeshop.com/en-gb/bicycle-pumps/sks-bicycle-pump/sks-bicycle-pump-parts/sks-recoil-valve-for-renn-kompressor-490463/",
+  "title": "Hollandbikeshop: SKS recoil valve for Renn-Kompressor",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S13",
+  "url": "https://www.bike-discount.de/en/sks-germany-check-valve-set",
+  "title": "bike-discount: SKS Germany check valve set (Rennkompressor)",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S14",
+  "url": "https://www.rosebikes.com/sks-germany-dunloppresta-pump-seal-for-brass-nipple-rennkompressor-10-pack-2666640",
+  "title": "Rose: SKS Dunlop/Presta pump seal for brass nipple Rennkompressor (10 pack)",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S15",
+  "url": "https://www.fahrrad.de/products/sks-e-v-a-schlauch-fur-rennkompressor",
+  "title": "fahrrad.de: SKS E.V.A.-Schlauch für Rennkompressor (hose)",
+  "intent": "parts_diagram",
+  "query_id": "Q005",
+  "as": "page"
+ },
+ {
+  "sid": "S16",
+  "url": "https://www.fahrrad.de/products/sks-schlauch-mit-stecknippel-fur-rennkompressor-schwarz",
+  "title": "fahrrad.de: SKS Schlauch mit Stecknippel für Rennkompressor (hose, M8x0.75 thread per snippet)",
+  "intent": "parts_diagram",
+  "query_id": "Q005",
+  "as": "page"
+ },
+ {
+  "sid": "S17",
+  "url": "https://shop.zweirad-stadler.de/fahrrad-teile/fahrradpumpen/pumpen-zubehoer/sks-gummi-einsatz-fuer-messingstecknippel-am-rennkompressor.html",
+  "title": "Zweirad Stadler: SKS Gummi-Einsatz für Messingstecknippel am Rennkompressor",
+  "intent": "parts_diagram",
+  "query_id": "Q005",
+  "as": "page"
+ },
+ {
+  "sid": "S18",
+  "url": "https://www.so.kit.edu/gcb/downloads/SKS_Reparaturstation_Luftstation.pdf",
+  "title": "SKS air station PDF (uses Holzgriff + Manometer of the original Rennkompressor)",
+  "intent": "datasheet",
+  "query_id": "Q001"
+ },
+ {
+  "sid": "S19",
+  "url": "https://www.sks-germany.com/en/?p=81682",
+  "title": "SKS GERMANY: The Rennkompressor pump (manufacturer page; 403 to WebFetch)",
+  "intent": "datasheet",
+  "query_id": "Q009",
+  "as": "page"
+ },
+ {
+  "sid": "S20",
+  "url": "https://blog.sks-germany.com/en/?p=930",
+  "title": "SKS GERMANY blog: Rennkompressor (variants E.V.A. 10062, MV Easy 10063, brass nipple 10065 per snippet)",
+  "intent": "datasheet",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S21",
+  "url": "https://www.bike-components.de/en/SKS/Racing-Compressor-Floor-Pump-with-Multivalve-Hose-Connection-p81796",
+  "title": "bike-components EN: SKS Racing Compressor floor pump with Multivalve hose connection, orange",
+  "intent": "datasheet",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S22",
+  "url": "https://cyclingweekly.com/reviews/pumps-puncture-repair/sks-rennkompressor-track-pump",
+  "title": "Cycling Weekly review: SKS Rennkompressor track pump",
+  "intent": "teardown",
+  "query_id": "Q009",
+  "as": "page"
+ },
+ {
+  "sid": "S23",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/SKS_Rennkompressor_Standpumpe.jpg/1280px-SKS_Rennkompressor_Standpumpe.jpg",
+  "title": "Photo: SKS Rennkompressor Standpumpe (SKS GERMANY, CC BY-SA 4.0), used for scaling",
+  "intent": "teardown",
+  "query_id": "Q009"
+ },
+ {
+  "sid": "S24",
+  "url": "https://www.bike-components.de/de/SKS/Manometer-fuer-Rennkompressor-Standpumpe-p62690/",
+  "title": "bike-components: SKS Manometer für Rennkompressor Standpumpe (E.V.A.-head pump, 16 bar)",
+  "intent": "parts_diagram",
+  "query_id": "Q005",
+  "as": "page",
+  "query_text": "SKS Rennkompressor Ersatz Manometer OR Manschette OR Schlauch bike-components OR bike-discount OR rosebikes"
+ },
+ {
+  "sid": "S25",
+  "url": "https://www.bike-components.de/de/SKS/Manometer-fuer-Rennkompressor-p220426/",
+  "title": "bike-components: SKS Manometer für Rennkompressor (newer listing)",
+  "intent": "parts_diagram",
+  "query_id": "Q005",
+  "as": "page",
+  "query_text": "SKS Rennkompressor Ersatz Manometer OR Manschette OR Schlauch bike-components OR bike-discount OR rosebikes"
+ },
+ {
+  "sid": "S26",
+  "url": "https://www.bike-components.de/de/SKS/Gummitopfmanschette-30mm-p220526/",
+  "title": "bike-components: SKS Gummitopfmanschette 30mm (piston cup seal)",
+  "intent": "parts_diagram",
+  "query_id": "Q005",
+  "as": "page",
+  "query_text": "SKS Rennkompressor Ersatz Manometer OR Manschette OR Schlauch bike-components OR bike-discount OR rosebikes"
+ },
+ {
+  "sid": "S27",
+  "url": "https://www.mantel.com/at/sks-gauge-16-bar230-psi-rennkompressor",
+  "title": "Mantel: SKS gauge 16 bar/230 psi Rennkompressor",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page",
+  "query_text": "SKS Rennkompressor Ersatz Manometer OR Manschette OR Schlauch bike-components OR bike-discount OR rosebikes"
+ }
+]

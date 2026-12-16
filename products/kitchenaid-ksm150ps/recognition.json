@@ -1,0 +1,22 @@
+{
+ "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/White_KitchenAid_mixer_%28KSM150PSWH%29.jpg/1280px-White_KitchenAid_mixer_%28KSM150PSWH%29.jpg",
+ "photo_credit": "Your Best Digs, \"White KitchenAid mixer (KSM150PSWH)\", CC BY 2.0, Wikimedia Commons",
+ "category": "tilt-head stand mixer",
+ "brand": "KitchenAid",
+ "model": "KSM150PS",
+ "model_candidates": [
+  "KSM150PSWH",
+  "KSM150PSWH0",
+  "Artisan 5 qt tilt-head",
+  "5KSM150PS"
+ ],
+ "visible_text": [
+  "KitchenAid",
+  "ARTISAN",
+  "For Service Call U.S.A. 1 (800) 541-6390 CANADA 1 (800) 461-5681",
+  "AVERTISSEMENT: Debrancher avant d'inserer ou d'enlever des pieces"
+ ],
+ "confidence": 0.85,
+ "confirmed": false,
+ "notes": "Tilt-head body, 'ARTISAN' trim-band badge, 5 qt stainless bowl with a handle on a bowl-clamping plate, lock lever + speed lever on the trim band identify a KitchenAid Artisan 5 qt tilt-head (US model family KSM150PS; WH = white). The photo shows no rating plate, so the exact model/revision suffix (e.g. KSM150PSWH0..4) is not visible; the 120 V North-American service label points to the US/Canada KSM150PS rather than the 230 V 5KSM150PS. Caveat for the trial: the Commons file name also states KSM150PSWH, so identification was not fully blind."
+}

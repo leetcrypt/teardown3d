@@ -1,0 +1,9 @@
+[
+ {"sid": "S1", "url": "https://c.searspartsdirect.com/img/PLDM/50044886-00001", "title": "Sears PartsDirect exploded view, DeWalt DCD771C2 Type 1 drill/driver (DEWALT schematic)", "intent": "parts_diagram", "query_id": "Q002"},
+ {"sid": "S2", "url": "https://www.searspartsdirect.com/model/29qva19flz-000280/dewalt-dcd771c2-type-1-drill-driver-parts", "title": "Sears PartsDirect DCD771C2 Type 1 parts list, page 1 (callout, name, part number)", "intent": "parts_diagram", "query_id": "Q002", "as": "page"},
+ {"sid": "S3", "url": "https://www.searspartsdirect.com/model/29qva19flz-000280/dewalt-dcd771c2-type-1-drill-driver-parts?page=2", "title": "Sears PartsDirect DCD771C2 Type 1 parts list, page 2", "intent": "parts_diagram", "query_id": "Q002", "as": "page"},
+ {"sid": "S4", "url": "https://archive.org/download/manualsonline-id-a089a34b-e170-481e-a3a8-b5adf5990fb1/a089a34b-e170-481e-a3a8-b5adf5990fb1.pdf", "title": "DEWALT DCD771 instruction manual N256261 (20V Max compact 1/2in drill/driver)", "intent": "service_manual", "query_id": "Q001"},
+ {"sid": "S5", "url": "https://www.webstaurantstore.com/dewalt-20v-max/230DCD771C2.html", "title": "DCD771C2 retailer spec page: tool length 8 5/8in, width 2 1/8in, height 7 9/16in", "intent": "datasheet", "query_id": "Q005", "as": "page"},
+ {"sid": "S6", "url": "https://hybridatelier.uta.edu/uploads/equipment/manual_pdf/41/N457137_DCD771.pdf", "title": "DCD771 manual N457137 (robots.txt disallows /uploads; kept to show the skip)", "intent": "service_manual", "query_id": "Q001"},
+ {"sid": "S7", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/DeWalt_20_Volt_Max_Cordless_Drill.jpg/1280px-DeWalt_20_Volt_Max_Cordless_Drill.jpg", "title": "DeWalt 20V MAX drill photo (TaurusEmerald, CC BY-SA 4.0), side view used for scaling", "intent": "teardown", "query_id": "Q008"}
+]

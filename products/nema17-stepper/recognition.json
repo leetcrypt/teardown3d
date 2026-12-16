@@ -1,0 +1,15 @@
+{
+ "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1280px-Nema_17_Stepper_Motor.jpg",
+ "photo_credit": "oomlout, CC BY-SA 2.0, Wikimedia Commons",
+ "category": "hybrid stepper motor",
+ "brand": null,
+ "model": "NEMA 17",
+ "model_candidates": [
+  "42STH47",
+  "17HS"
+ ],
+ "visible_text": [],
+ "confidence": 0.85,
+ "confirmed": false,
+ "notes": "No nameplate visible. Frame is NEMA 17; modelled on SY42STH47-1206A, whose proportions match. The photo's motor has 4 leads, that datasheet's has 6. Internals are the usual hybrid layout, not a teardown of this unit."
+}

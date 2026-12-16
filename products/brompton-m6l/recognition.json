@@ -1,0 +1,13 @@
+{
+ "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/0x-brompton-re.jpg/1280px-0x-brompton-re.jpg",
+ "photo_credit": "Oxensepp, CC BY-SA 4.0, Wikimedia Commons (File:0x-brompton-re.jpg)",
+ "category": "folding bicycle",
+ "brand": "Brompton",
+ "model": "M6L",
+ "model_candidates": ["M3L", "M-Type"],
+ "visible_text": ["BROMPTON", "SCHWALBE", "MARATHON RACER"],
+ "languages": [],
+ "confidence": 0.7,
+ "confirmed": true,
+ "notes": "From the photo (drive side, unfolded, against a wall): 'BROMPTON' decal on a magenta curved main tube; the unmistakable Brompton layout - single curved main tube with a hinge clamp mid-tube, tall black hinged handlebar stem, long chrome telescopic seatpost, black triangulated rear frame that pivots under the main frame with a roller/suspension block at the seat-tube junction, chain tensioner arm under the rear hub, 16-inch wheels with Schwalbe Marathon Racer tyres, silver 5-arm style chainring with a crank, folding pedal, front and rear mudguards with mudflap, front lamp, no rear rack. Brand is printed (high confidence for 'Brompton', folding bicycle). Model is NOT printed: the tall M-type bar is clear (M), mudguards without a rack mean 'L' spec; two thumb shifters on the bar suggest the 6-speed (2-speed derailleur on a 3-speed hub) but the rear derailleur pusher is too small to confirm, so M3L stays a candidate. Overall 0.7; brand/type confirmed by the coordinator's brief ('a Brompton folding bicycle'), the gear count is not."
+}

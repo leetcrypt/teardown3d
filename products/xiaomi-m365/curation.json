@@ -1,0 +1,610 @@
+{
+ "product": {
+  "brand": "Xiaomi",
+  "model": "M365",
+  "name": "Xiaomi Mi Electric Scooter M365 (black)",
+  "order": []
+ },
+ "defaults": {
+  "material": "aluminium",
+  "color": "#1c1d1f"
+ },
+ "search_order": false,
+ "notes": "No exploded view, service manual or parts catalogue with numbers was found: Xiaomi/Ninebot publish only the user manual (S1-S3: product overview names, specifications, FCC ID). Sizes come from S1/S4 (overall 1080x430x1140, 8-1/2x2.0 tyres, 6.7 in motor, 87.5 mm deck height) and S9 (rotor \u00d8110x1.8); the rest is scaled from the photo (1.52 mm/px from the documented length) or estimated. Part numbers: only retailer item numbers (S6, ElectricScooterParts) were readable; the one Xiaomi OEM number seen (inner tube C002370000700, PB Tech) sat behind a 403, and all Shopify retailers (Monster Scooter Parts, Scooterworks) answered 429, so their SKUs are cited only in notes.",
+ "parts": [
+  {
+   "id": "P001",
+   "name": "Frame: deck tray, neck, head tube and rear drop-outs (one aluminium casting/extrusion set)",
+   "sources": [
+    "S4",
+    "S1"
+   ],
+   "material": "aluminium",
+   "color": "#1c1d1f",
+   "basis": "scaled",
+   "basis_note": "Aerospace-grade aluminium frame (S4). Deck length/wheelbase/neck scaled from the photo against the documented 1080 mm overall length (S4, S1: 108x43x114 cm); deck bottom at the 87.5 mm 'pedal board height' (S4, read as the underside incl. the cover). Wall thickness and the 150 mm deck width estimated. Real frame is several pieces (deck, neck, head tube, rear fork) bolted/welded; modelled as one",
+   "order": [],
+   "notes": "No frame part number found; the frame is normally not sold separately"
+  },
+  {
+   "id": "P002",
+   "name": "Battery compartment cover (deck bottom plate)",
+   "sources": [
+    "S1"
+   ],
+   "material": "aluminium",
+   "color": "#3a3c3f",
+   "basis": "estimated",
+   "basis_note": "Named 'Battery Compartment' in S1's product overview; plate size follows the deck, 4 mm thick estimated; screws not modelled",
+   "order": []
+  },
+  {
+   "id": "P003",
+   "name": "Deck mat (moulded rubber tread)",
+   "sources": [
+    "S1"
+   ],
+   "material": "rubber",
+   "color": "#2a2b2d",
+   "basis": "scaled",
+   "basis_note": "Ribbed black mat visible in the photo; covers the deck top behind the neck, ribs estimated",
+   "order": []
+  },
+  {
+   "id": "P004",
+   "name": "Battery pack 36 V / 280 Wh (30 x 18650, 10S3P)",
+   "sources": [
+    "S4",
+    "S1"
+   ],
+   "material": "li-ion pack (PVC wrap)",
+   "color": "#2b4a7a",
+   "basis": "estimated",
+   "basis_note": "S4: 30 x 18650 cells, S1: 36 V rated, 42 V max, 280 Wh. Block 337 x 72 x 43 mm = 5 x 3 x 2 cells lying lengthwise; that size matches retailer listings seen only as search snippets (scooterworks 336x70x38, Cameron Sino 337x71.7x42.7: both pages refused the harvester, 429/403), so it is not documented here",
+   "order": [],
+   "dims": {
+    "x": 337,
+    "y": 72,
+    "z": 43,
+    "source": "S4",
+    "confidence": 0.4
+   },
+   "notes": "BMS not modelled separately. The OEM pack designation 10INR19/66-3 appeared only in a digitec search title (page 403)"
+  },
+  {
+   "id": "P005",
+   "name": "Controller (motherboard / ESC) with heat sink",
+   "sources": [
+    "S6"
+   ],
+   "material": "electronics (aluminium heat sink)",
+   "color": "#5b5e62",
+   "basis": "estimated",
+   "basis_note": "Lives in the deck front between neck and battery on the M365; size estimated, no source gives it",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "ElectricScooterParts.com (US)",
+     "sku": "10013",
+     "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+     "fit": "Xiaomi Mi M365",
+     "note": "aftermarket controller listed for the M365"
+    }
+   ]
+  },
+  {
+   "id": "P006",
+   "name": "Front wheel motor, 250 W hub motor with tyre seat and axle",
+   "sources": [
+    "S4",
+    "S1"
+   ],
+   "material": "steel / aluminium",
+   "color": "#3a3c3f",
+   "basis": "documented",
+   "basis_note": "Motor size 6.7 in = 170 mm (S4), 250 W rated / 500 W max (S4, S1 'Wheel Motor'); width and the M12 axle estimated. Modelled as one solid (stator, magnets, shell not split)",
+   "order": [],
+   "dims": {
+    "x": 170,
+    "y": 96,
+    "z": 170,
+    "source": "S4",
+    "confidence": 0.6
+   },
+   "notes": "Monster Scooter Parts sells a 250 W front wheel assembly (search snippet only, page 429); no OEM number"
+  },
+  {
+   "id": "P007",
+   "name": "Outer tyre 8-1/2 x 2.0 (pneumatic)",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "material": "rubber",
+   "color": "#151515",
+   "basis": "documented",
+   "basis_note": "Size 8-1/2 x 2.0, natural + synthetic rubber + cord (S1 specifications 'Outer tires'); 50/75-6.1 in S6's item number gives the 6.1 in bead seat; tread and section shape estimated",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "ElectricScooterParts.com (US)",
+     "sku": "TIR-50/75-6.1-1",
+     "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+     "fit": "Xiaomi Mi M365"
+    }
+   ],
+   "qty": 2,
+   "dims": {
+    "x": 216,
+    "y": 50.8,
+    "z": 216,
+    "source": "S1",
+    "confidence": 0.8
+   },
+   "notes": "PB Tech lists a 'Xiaomi Original' outer tyre (SEVMIX0107) but the page answered 403, so no OEM number is recorded"
+  },
+  {
+   "id": "P008",
+   "name": "Inner tube 8-1/2 x 2.0 A/V, straight valve",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "material": "butyl rubber",
+   "color": "#2c2c2c",
+   "basis": "scaled",
+   "basis_note": "Butyl, 8-1/2 x 2.0 A/V straight nozzle (S1 'Inner tires'); drawn as the inflated tube filling the tyre (valve not modelled)",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "ElectricScooterParts.com (US)",
+     "sku": "TUB-8.5X2-SV-1",
+     "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+     "fit": "Xiaomi Mi M365"
+    }
+   ],
+   "qty": 2,
+   "notes": "A web search showed PB Tech (authorised Mi service centre) listing the Xiaomi original tube as 'PN: C002370000700'; the page refused the harvester (403), so the number stays unverified and is not used as part_number"
+  },
+  {
+   "id": "P009",
+   "name": "Front axle nut M12 x 1.25 (flanged)",
+   "sources": [],
+   "material": "steel",
+   "color": "#8d9196",
+   "basis": "estimated",
+   "basis_note": "Thread M12x1.25 from a Monster Scooter Parts search snippet (page 429, not fetched); hex AF 18 and flange estimated",
+   "order": [],
+   "qty": 2,
+   "kind": "fastener"
+  },
+  {
+   "id": "P010",
+   "name": "Front fork with crown and steerer",
+   "sources": [
+    "S6"
+   ],
+   "material": "aluminium",
+   "color": "#1c1d1f",
+   "basis": "scaled",
+   "basis_note": "Leg length and crown height scaled from the photo (fork reaches from the axle to the head tube); open drop-out slots let the motor axle drop out; 11\u00b0 steering lean scaled from the photo",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "ElectricScooterParts.com (US)",
+     "sku": "FRX-1024",
+     "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+     "fit": "Xiaomi Mi M365"
+    }
+   ]
+  },
+  {
+   "id": "P011",
+   "name": "Fork side reflector (red strip)",
+   "sources": [],
+   "material": "plastic",
+   "color": "#c8202a",
+   "basis": "scaled",
+   "basis_note": "Red strip on each fork leg, visible in the photo; size scaled",
+   "order": [],
+   "qty": 2
+  },
+  {
+   "id": "P012",
+   "name": "Front mudguard",
+   "sources": [],
+   "material": "plastic",
+   "color": "#1c1d1f",
+   "basis": "scaled",
+   "basis_note": "Short guard over the front tyre in the photo; drawn as a 100\u00b0 arc under the fork crown",
+   "order": []
+  },
+  {
+   "id": "P013",
+   "name": "Rear wheel rim with hub",
+   "sources": [
+    "S6"
+   ],
+   "material": "aluminium",
+   "color": "#3a3c3f",
+   "basis": "estimated",
+   "basis_note": "Same 6.1 in bead seat as the front (S6 item numbers); hub, web and flanges estimated",
+   "order": []
+  },
+  {
+   "id": "P014",
+   "name": "Rear wheel bearing",
+   "sources": [
+    "S6"
+   ],
+   "material": "steel",
+   "color": "#9a9ea3",
+   "basis": "estimated",
+   "basis_note": "S6 sells the rear wheel bearings as a set of 2 (M365-RWBEARINGS) without a size; drawn as a 12 x 28 x 8 (6001-size) ring, estimated",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "ElectricScooterParts.com (US)",
+     "sku": "M365-RWBEARINGS",
+     "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+     "fit": "Xiaomi Mi M365",
+     "note": "set of 2"
+    }
+   ],
+   "qty": 2
+  },
+  {
+   "id": "P015",
+   "name": "Rear axle bolt",
+   "sources": [
+    "S6"
+   ],
+   "material": "steel",
+   "color": "#8d9196",
+   "basis": "estimated",
+   "basis_note": "Through the drop-outs and both bearings; M12 shank and head estimated",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "ElectricScooterParts.com (US)",
+     "sku": "10011",
+     "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+     "fit": "Xiaomi Mi M365"
+    }
+   ],
+   "kind": "fastener"
+  },
+  {
+   "id": "P016",
+   "name": "Brake disc rotor \u00d8110 x 1.8 mm (5 bolts)",
+   "sources": [
+    "S9",
+    "S1",
+    "S6"
+   ],
+   "material": "stainless steel",
+   "color": "#b9bcc0",
+   "basis": "documented",
+   "basis_note": "\u00d8 110 mm for the M365 (120 mm is the Pro), 1.8 mm thick, 5 screws (S9). Bolt circle and cut-outs estimated",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "ElectricScooterParts.com (US)",
+     "sku": "BRK-496-2M",
+     "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+     "fit": "Xiaomi Mi M365"
+    }
+   ],
+   "dims": {
+    "x": 110,
+    "y": 1.8,
+    "z": 110,
+    "source": "S9",
+    "confidence": 0.8
+   }
+  },
+  {
+   "id": "P017",
+   "name": "Rear disc brake caliper with pads",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "material": "aluminium",
+   "color": "#1c1d1f",
+   "basis": "estimated",
+   "basis_note": "'Disc Brake' on the rear wheel in S1's product overview and the photo; mechanical caliper size estimated",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "ElectricScooterParts.com (US)",
+     "sku": "BRK-740R",
+     "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+     "fit": "Xiaomi Mi M365",
+     "note": "sold with pads"
+    }
+   ]
+  },
+  {
+   "id": "P018",
+   "name": "Rear mudguard",
+   "sources": [
+    "S1"
+   ],
+   "material": "plastic",
+   "color": "#1c1d1f",
+   "basis": "scaled",
+   "basis_note": "Arc over the rear tyre in the photo; also the step the folded stem hooks onto (S1)",
+   "order": []
+  },
+  {
+   "id": "P019",
+   "name": "Brake light (LED tail light)",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "material": "plastic",
+   "color": "#d0242c",
+   "basis": "scaled",
+   "basis_note": "'Brake Light' at the rear (S1), LED taillight (S4); red block at the mudguard tail in the photo",
+   "order": []
+  },
+  {
+   "id": "P020",
+   "name": "Folding buckle hook on the rear mudguard",
+   "sources": [
+    "S1"
+   ],
+   "material": "plastic",
+   "color": "#2e2f31",
+   "basis": "scaled",
+   "basis_note": "'Buckle' in S1's overview: the bell catches it to hold the folded scooter",
+   "order": [],
+   "notes": "Monster Scooter Parts lists a rear fender hook (search snippet only, page 429)"
+  },
+  {
+   "id": "P021",
+   "name": "Kickstand",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "material": "aluminium",
+   "color": "#1c1d1f",
+   "basis": "scaled",
+   "basis_note": "Left side under the deck in the photo; S1 overview 'Kickstand'; deployed pose scaled from the photo",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "ElectricScooterParts.com (US)",
+     "sku": "M365-KICKSTAND-BLK",
+     "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+     "fit": "Xiaomi Mi M365"
+    }
+   ]
+  },
+  {
+   "id": "P022",
+   "name": "Charging port with rubber cap",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "material": "plastic / brass",
+   "color": "#2a2a2a",
+   "basis": "estimated",
+   "basis_note": "'Charging Port' on the left of the neck (S1); 'lift up the rubber flap' (S1 charging section)",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "ElectricScooterParts.com (US)",
+     "sku": "CNX-735",
+     "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+     "fit": "Xiaomi Mi M365"
+    }
+   ]
+  },
+  {
+   "id": "P023",
+   "name": "Deck side reflector (red)",
+   "sources": [],
+   "material": "plastic",
+   "color": "#c8202a",
+   "basis": "scaled",
+   "basis_note": "Red reflector at the rear of each deck side in the photo",
+   "order": [],
+   "qty": 2
+  },
+  {
+   "id": "P024",
+   "name": "Folding mechanism base (hinge block on the steerer)",
+   "sources": [
+    "S1"
+   ],
+   "material": "aluminium",
+   "color": "#26282b",
+   "basis": "scaled",
+   "basis_note": "'Folding Mechanism' (S1); clamp block above the head tube with the hinge ears, sizes scaled from the photo",
+   "order": []
+  },
+  {
+   "id": "P025",
+   "name": "Folding pivot axle \u00d88 x 45 mm",
+   "sources": [],
+   "material": "steel",
+   "color": "#a7abb0",
+   "basis": "estimated",
+   "basis_note": "A search snippet for an e-craft.at M365 folding axle said 45 mm x 8 mm; the fetched page (S22) is the category page without that text, so the size is estimated",
+   "order": [],
+   "kind": "fastener"
+  },
+  {
+   "id": "P026",
+   "name": "Folding latch lever with hook",
+   "sources": [
+    "S1"
+   ],
+   "material": "aluminium / steel",
+   "color": "#8a1d22",
+   "basis": "scaled",
+   "basis_note": "Lever at the back of the folding mechanism in the photo (red tab); hook geometry estimated",
+   "order": []
+  },
+  {
+   "id": "P027",
+   "name": "Stem tube with handlebar T-clamp",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "material": "aluminium",
+   "color": "#1c1d1f",
+   "basis": "scaled",
+   "basis_note": "'Stem' (S1). Top of the dashboard lands at ~1148 mm vs 1140 mm documented height (S4/S1); tube \u00d834 estimated; length scaled from the photo",
+   "order": [],
+   "notes": "Monster Scooter Parts sells the folding handlebar stem as SKU M19-0002 (search snippet only, page 429)"
+  },
+  {
+   "id": "P028",
+   "name": "Handlebar tube",
+   "sources": [
+    "S4",
+    "S1"
+   ],
+   "material": "aluminium",
+   "color": "#1c1d1f",
+   "basis": "documented",
+   "basis_note": "Overall width 430 mm (S4, S1 'W 43 cm') taken as the bar plus grips; \u00d822 estimated",
+   "order": [],
+   "dims": {
+    "x": 22,
+    "y": 430,
+    "z": 22,
+    "source": "S4",
+    "confidence": 0.6
+   }
+  },
+  {
+   "id": "P029",
+   "name": "Handlebar grip",
+   "sources": [
+    "S6"
+   ],
+   "material": "rubber",
+   "color": "#151515",
+   "basis": "estimated",
+   "basis_note": "Black rubber grips in the photo; length 113 mm estimated",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "ElectricScooterParts.com (US)",
+     "sku": "M365-GRIPS-BLK",
+     "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+     "fit": "Xiaomi Mi M365",
+     "note": "set of 2"
+    }
+   ],
+   "qty": 2
+  },
+  {
+   "id": "P030",
+   "name": "Accelerator (thumb throttle), right",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "material": "plastic",
+   "color": "#232426",
+   "basis": "estimated",
+   "basis_note": "'Accelerator' on the right of the handlebar (S1 overview)",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "ElectricScooterParts.com (US)",
+     "sku": "XMI-THROTTLE1",
+     "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+     "fit": "Xiaomi Mi M365"
+    }
+   ]
+  },
+  {
+   "id": "P031",
+   "name": "Brake lever, left",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "material": "aluminium",
+   "color": "#1c1d1f",
+   "basis": "estimated",
+   "basis_note": "'Brake Lever' on the left (S1 overview); red brake cable not modelled",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "ElectricScooterParts.com (US)",
+     "sku": "XMI-LEVER1",
+     "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+     "fit": "Xiaomi Mi M365"
+    }
+   ]
+  },
+  {
+   "id": "P032",
+   "name": "Scooter bell (also the fold catch)",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "material": "aluminium",
+   "color": "#c0c3c7",
+   "basis": "scaled",
+   "basis_note": "'Scooter Bell' left of the stem (S1); its lever hooks the buckle when folded (S1); silver dome in the photo",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "ElectricScooterParts.com (US)",
+     "sku": "BEL-300",
+     "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+     "fit": "Xiaomi Mi M365"
+    }
+   ]
+  },
+  {
+   "id": "P033",
+   "name": "Control panel / dashboard (BLE board, 4 battery LEDs, power button)",
+   "sources": [
+    "S1",
+    "S4",
+    "S6"
+   ],
+   "material": "plastic / electronics",
+   "color": "#111214",
+   "basis": "estimated",
+   "basis_note": "'Control Panel' (S1); 4 LED battery indicators + power button (S1, S4). Holds the Bluetooth (FCC ID 2ALS8-NS9633 printed in S1) radio",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "ElectricScooterParts.com (US)",
+     "sku": "M365-DISPLAY-V2",
+     "url": "https://electricscooterparts.com/xiaomi-mi-m365-electric-scooter-parts.html",
+     "fit": "Xiaomi Mi M365",
+     "note": "aftermarket V2 dashboard panel"
+    }
+   ]
+  },
+  {
+   "id": "P034",
+   "name": "Headlight (1.1 W LED)",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "material": "plastic",
+   "color": "#e8e6d8",
+   "basis": "estimated",
+   "basis_note": "'Headlight' under the control panel (S1); 1.1 W LED, 6 m range (S4)",
+   "order": []
+  }
+ ]
+}

@@ -1,0 +1,677 @@
+{
+ "product": {
+  "brand": "DEWALT",
+  "model": "DCD771",
+  "name": "DCD771 20V MAX compact 1/2 in drill/driver (Type 1)",
+  "order": [
+   {
+    "type": "direct",
+    "vendor": "DEWALT",
+    "sku": "DCD771C2",
+    "url": "https://www.dewalt.com/product/dcd771c2/en-us-20v-max-compact-drilldriver-kit",
+    "fit": "Compact Drill/Driver",
+    "note": "kit: tool + 2 batteries + charger"
+   },
+   {
+    "type": "direct",
+    "vendor": "WebstaurantStore",
+    "sku": "230DCD771C2",
+    "url": "https://www.webstaurantstore.com/dewalt-20v-max/230DCD771C2.html",
+    "fit": "DCD771C2",
+    "note": "kit"
+   }
+  ]
+ },
+ "defaults": {
+  "material": "plastic",
+  "color": "#888888"
+ },
+ "table_source": [
+  "S2",
+  "S3"
+ ],
+ "search_order": true,
+ "parts": [
+  {
+   "id": "A01",
+   "name": "Housing set (clamshell halves)",
+   "callout": "1",
+   "part_number": null,
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "plastic",
+   "color": "#888888",
+   "basis": "scaled",
+   "basis_note": "Outline scaled from photo S7 to the S5 length (219 mm); width 54 and height 192 from S5",
+   "notes": "Housing set (callout 1) is not in the S2/S3 parts list, so no part number is recorded. Search snippets mention N245839 / N862819 / N457527 for DCD771 housings; none verified, so not used.",
+   "kind": "assembly"
+  },
+  {
+   "id": "P001",
+   "name": "Housing half, photo side (yellow shell)",
+   "callout": "1",
+   "part_number": null,
+   "sources": [
+    "S1#p1",
+    "S7",
+    "S5"
+   ],
+   "material": "ABS/PA plastic",
+   "color": "#f5b81c",
+   "basis": "scaled",
+   "basis_note": "Side profile traced from S7 at 0.221 mm/px; wall 2.5 mm and internal ribs/bosses not modelled (estimated)",
+   "notes": "Shown as a rigid shell; real halves carry screw bosses and ribs that hold the motor and gearbox.",
+   "parent": "A01",
+   "sold_in": [
+    "A01"
+   ]
+  },
+  {
+   "id": "P002",
+   "name": "Housing half, far side (yellow shell)",
+   "callout": "1",
+   "part_number": null,
+   "sources": [
+    "S1#p1",
+    "S5"
+   ],
+   "material": "ABS/PA plastic",
+   "color": "#f5b81c",
+   "basis": "scaled",
+   "basis_note": "Mirror of P001 (not photographed)",
+   "notes": "",
+   "parent": "A01",
+   "sold_in": [
+    "A01"
+   ]
+  },
+  {
+   "id": "P018",
+   "name": "Grip overmould, photo side (black TPE)",
+   "callout": "1",
+   "part_number": null,
+   "sources": [
+    "S1#p1",
+    "S7"
+   ],
+   "material": "TPE",
+   "color": "#1e1e1e",
+   "basis": "scaled",
+   "basis_note": "Black areas read off S7 (rear cap, back of grip, foot); modelled as a partition of the shell, not a skin on top of it",
+   "notes": "",
+   "parent": "A01",
+   "sold_in": [
+    "A01"
+   ]
+  },
+  {
+   "id": "P019",
+   "name": "Grip overmould, far side (black TPE)",
+   "callout": "1",
+   "part_number": null,
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "TPE",
+   "color": "#1e1e1e",
+   "basis": "scaled",
+   "basis_note": "Mirror of P018",
+   "notes": "",
+   "parent": "A01",
+   "sold_in": [
+    "A01"
+   ]
+  },
+  {
+   "id": "P003",
+   "name": "Roll pin",
+   "callout": "2",
+   "part_number": "N071836",
+   "sources": [
+    "S1#p1",
+    "S3"
+   ],
+   "material": "steel",
+   "color": "#c4c6c8",
+   "basis": "estimated",
+   "basis_note": "Size and location estimated; S1 draws it loose next to the housing",
+   "notes": ""
+  },
+  {
+   "id": "P004",
+   "name": "Forward/reverse button",
+   "callout": "3",
+   "part_number": "N151983",
+   "sources": [
+    "S1#p1",
+    "S3"
+   ],
+   "material": "plastic",
+   "color": "#222222",
+   "basis": "scaled",
+   "basis_note": "Position and size from S7 (slider above the trigger)",
+   "notes": ""
+  },
+  {
+   "id": "P005",
+   "name": "Switch / electronic control (trigger, switch, leads, battery terminal block)",
+   "callout": "4",
+   "part_number": "N279942",
+   "sources": [
+    "S1#p1",
+    "S2"
+   ],
+   "material": "plastic",
+   "color": "#2a2a2a",
+   "basis": "estimated",
+   "basis_note": "Trigger position scaled from S7; switch body, leads and terminal block estimated from the S1 drawing",
+   "notes": "One part in S2 ('Elec Cntrl'); trigger, switch, wiring and the foot terminal block come together."
+  },
+  {
+   "id": "A06",
+   "name": "Motor and mount assembly",
+   "callout": "5",
+   "part_number": "N279939",
+   "sources": [
+    "S1#p1",
+    "S2"
+   ],
+   "material": "plastic",
+   "color": "#888888",
+   "basis": "estimated",
+   "basis_note": "Brushed DC can motor; size typical for 20V compact drills, not measured",
+   "notes": "S2 says the manufacturer no longer makes it; third-party stock exists.",
+   "kind": "assembly",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Paul B Hardware",
+     "sku": "N279939",
+     "url": "https://paulbhardware.com/motor-mount-n279939",
+     "fit": "DCD771",
+     "note": "genuine DEWALT service part"
+    },
+    {
+     "type": "direct",
+     "vendor": "FridayParts (aftermarket)",
+     "sku": "N279939",
+     "url": "https://www.fridayparts.com/aftermarket-dewalt-20v-max-li-ion-dcd771-drill-driver-motor-assembly-n279939",
+     "fit": "DCD771",
+     "note": "aftermarket copy, not DEWALT"
+    },
+    {
+     "type": "direct",
+     "vendor": "eReplacementParts",
+     "sku": "N279939",
+     "url": "https://www.ereplacementparts.com/parts/cordless-drill/dewalt/erp10189076/motor-and-mount-assembly-n279939",
+     "fit": "DCD771"
+    }
+   ]
+  },
+  {
+   "id": "P020",
+   "name": "Motor can (stator housing)",
+   "callout": "5",
+   "part_number": null,
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "steel",
+   "color": "#b0b3b6",
+   "basis": "estimated",
+   "basis_note": "36 mm can, 53 mm long: typical, not measured",
+   "notes": "",
+   "parent": "A06",
+   "sold_in": [
+    "A06"
+   ]
+  },
+  {
+   "id": "P021",
+   "name": "Field magnet (arc segment)",
+   "callout": "5",
+   "part_number": null,
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "ferrite",
+   "color": "#3a3c44",
+   "basis": "estimated",
+   "basis_note": "Internal; typical 2-pole PM motor",
+   "notes": "",
+   "parent": "A06",
+   "sold_in": [
+    "A06"
+   ],
+   "qty": 2
+  },
+  {
+   "id": "P022",
+   "name": "Armature (shaft, 5-slot stack, windings, commutator)",
+   "callout": "5",
+   "part_number": null,
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "copper/steel",
+   "color": "#b8713a",
+   "basis": "estimated",
+   "basis_note": "Internal; slot count and sizes typical, not measured",
+   "notes": "",
+   "parent": "A06",
+   "sold_in": [
+    "A06"
+   ]
+  },
+  {
+   "id": "P023",
+   "name": "Brush end cap with brushes and terminals",
+   "callout": "5",
+   "part_number": null,
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "plastic",
+   "color": "#2b2b2b",
+   "basis": "estimated",
+   "basis_note": "S1 shows the two terminal tabs on the rear; sizes estimated",
+   "notes": "",
+   "parent": "A06",
+   "sold_in": [
+    "A06"
+   ]
+  },
+  {
+   "id": "P024",
+   "name": "Motor pinion",
+   "callout": "5",
+   "part_number": null,
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "steel",
+   "color": "#c4c6c8",
+   "basis": "estimated",
+   "basis_note": "Tooth count estimated",
+   "notes": "",
+   "parent": "A06",
+   "sold_in": [
+    "A06"
+   ]
+  },
+  {
+   "id": "P025",
+   "name": "Motor mount plate",
+   "callout": "5",
+   "part_number": null,
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "steel",
+   "color": "#9a9da1",
+   "basis": "estimated",
+   "basis_note": "'Mount' in the S2 part name; shape estimated",
+   "notes": "",
+   "parent": "A06",
+   "sold_in": [
+    "A06"
+   ]
+  },
+  {
+   "id": "A07",
+   "name": "Transmission (2-speed planetary gearbox with clutch)",
+   "callout": "6",
+   "part_number": "N279940",
+   "sources": [
+    "S1#p1",
+    "S2"
+   ],
+   "material": "plastic",
+   "color": "#888888",
+   "basis": "estimated",
+   "basis_note": "Outer size fitted to the housing; internals typical",
+   "notes": "S2 says the manufacturer no longer makes it. Real unit has 3 planet stages + shift ring; modelled as 2 stages.",
+   "kind": "assembly",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Walmart Marketplace",
+     "sku": "N279940",
+     "url": "https://www.walmart.com/ip/537811686",
+     "fit": "DCD771",
+     "note": "third-party seller"
+    },
+    {
+     "type": "direct",
+     "vendor": "eReplacementParts",
+     "sku": "N279940",
+     "url": "https://www.ereplacementparts.com/parts/cordless-drill/dewalt/erp10189077/transmission-assy-n279940",
+     "fit": "DCD771"
+    }
+   ]
+  },
+  {
+   "id": "P026",
+   "name": "Gear case with ring gear, clutch face and nose",
+   "callout": "6",
+   "part_number": null,
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "glass-filled nylon",
+   "color": "#3a3d40",
+   "basis": "estimated",
+   "basis_note": "Diameter fitted inside the housing; S1 shows the clutch teeth at the front",
+   "notes": "",
+   "parent": "A07",
+   "sold_in": [
+    "A07"
+   ]
+  },
+  {
+   "id": "P027",
+   "name": "Planet gear",
+   "callout": "6",
+   "part_number": null,
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "steel",
+   "color": "#9a9da1",
+   "basis": "estimated",
+   "basis_note": "Internal; typical",
+   "notes": "",
+   "parent": "A07",
+   "sold_in": [
+    "A07"
+   ],
+   "qty": 6
+  },
+  {
+   "id": "P028",
+   "name": "Planet carrier, stage 1 (with stage-2 sun)",
+   "callout": "6",
+   "part_number": null,
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "steel",
+   "color": "#8a8d91",
+   "basis": "estimated",
+   "basis_note": "Internal; typical",
+   "notes": "",
+   "parent": "A07",
+   "sold_in": [
+    "A07"
+   ]
+  },
+  {
+   "id": "P029",
+   "name": "Planet carrier, stage 2 (output)",
+   "callout": "6",
+   "part_number": null,
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "steel",
+   "color": "#8a8d91",
+   "basis": "estimated",
+   "basis_note": "Internal; typical",
+   "notes": "",
+   "parent": "A07",
+   "sold_in": [
+    "A07"
+   ]
+  },
+  {
+   "id": "P030",
+   "name": "Spindle",
+   "callout": "6",
+   "part_number": null,
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "steel",
+   "color": "#c4c6c8",
+   "basis": "estimated",
+   "basis_note": "10 mm spindle; length estimated",
+   "notes": "",
+   "parent": "A07",
+   "sold_in": [
+    "A07"
+   ]
+  },
+  {
+   "id": "P031",
+   "name": "Clutch spring",
+   "callout": "6",
+   "part_number": null,
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "spring steel",
+   "color": "#8e9196",
+   "basis": "estimated",
+   "basis_note": "Inside the collar; size estimated",
+   "notes": "",
+   "parent": "A07",
+   "sold_in": [
+    "A07"
+   ]
+  },
+  {
+   "id": "P008",
+   "name": "Speed selector (shifter)",
+   "callout": "7",
+   "part_number": null,
+   "sources": [
+    "S1#p1",
+    "S7"
+   ],
+   "material": "plastic",
+   "color": "#1e1e1e",
+   "basis": "scaled",
+   "basis_note": "Knob position from S7 (top of the housing); plate estimated",
+   "notes": "Not in S2/S3; search snippets name N153906 'shifter assembly' for DCD771, not verified."
+  },
+  {
+   "id": "P009",
+   "name": "Clutch detent",
+   "callout": "8",
+   "part_number": "326467-00",
+   "sources": [
+    "S1#p1",
+    "S2"
+   ],
+   "material": "steel",
+   "color": "#c4c6c8",
+   "basis": "estimated",
+   "basis_note": "Size and position estimated",
+   "notes": ""
+  },
+  {
+   "id": "P010",
+   "name": "Clutch collar (torque ring)",
+   "callout": "9",
+   "part_number": "N207252",
+   "sources": [
+    "S1#p1",
+    "S2",
+    "S7"
+   ],
+   "material": "plastic",
+   "color": "#202020",
+   "basis": "scaled",
+   "basis_note": "OD 54, length 31 scaled from S7",
+   "notes": ""
+  },
+  {
+   "id": "P011",
+   "name": "Keyless chuck, 1/2 in (13 mm)",
+   "callout": "10",
+   "part_number": null,
+   "sources": [
+    "S1#p1",
+    "S4",
+    "S7"
+   ],
+   "material": "plastic/steel",
+   "color": "#1a1a1a",
+   "basis": "scaled",
+   "basis_note": "OD 42, nose to X=219 scaled from S7; 13 mm capacity from S4",
+   "notes": "Not in S2/S3. Search snippets name N472497 (and an older N230360) as the DCD771 chuck; not verified, so not used."
+  },
+  {
+   "id": "P012",
+   "name": "Chuck screw",
+   "callout": "11",
+   "part_number": "N092854",
+   "sources": [
+    "S1#p1",
+    "S2"
+   ],
+   "material": "steel",
+   "color": "#555555",
+   "basis": "estimated",
+   "basis_note": "Size estimated",
+   "notes": ""
+  },
+  {
+   "id": "P013",
+   "name": "Housing screw (Torx)",
+   "callout": "12",
+   "part_number": "682211-00",
+   "sources": [
+    "S1#p1",
+    "S3"
+   ],
+   "material": "steel",
+   "color": "#555555",
+   "basis": "estimated",
+   "basis_note": "M3x10 pan head estimated; 2 of the 7 positions are the holes visible in S7, the rest and the count are estimated",
+   "notes": "",
+   "kind": "fastener",
+   "qty": 7
+  },
+  {
+   "id": "P014",
+   "name": "DEWALT logo label, photo side",
+   "callout": "21",
+   "part_number": "N256260",
+   "sources": [
+    "S1#p1",
+    "S2",
+    "S7"
+   ],
+   "material": "vinyl",
+   "color": "#111111",
+   "basis": "scaled",
+   "basis_note": "Panel X 37-90, Z -18..+10 from S7",
+   "notes": "Which of labels 20/21 sits on which side is inferred from the S1 layout."
+  },
+  {
+   "id": "P015",
+   "name": "DEWALT logo label, far side",
+   "callout": "20",
+   "part_number": "N256259",
+   "sources": [
+    "S1#p1",
+    "S2"
+   ],
+   "material": "vinyl",
+   "color": "#111111",
+   "basis": "scaled",
+   "basis_note": "Mirror of P014",
+   "notes": ""
+  },
+  {
+   "id": "P016",
+   "name": "Belt hook with screw",
+   "callout": "30",
+   "part_number": "N268241",
+   "sources": [
+    "S1#p1",
+    "S2"
+   ],
+   "material": "steel",
+   "color": "#6e7175",
+   "basis": "estimated",
+   "basis_note": "Not visible in S7 (far side); shape from S1, size estimated",
+   "notes": ""
+  },
+  {
+   "id": "A17",
+   "name": "Battery pack 20V MAX compact (1.3 Ah class)",
+   "callout": "866",
+   "part_number": null,
+   "sources": [
+    "S1#p1",
+    "S7"
+   ],
+   "material": "plastic",
+   "color": "#888888",
+   "basis": "scaled",
+   "basis_note": "Outline scaled from S7",
+   "notes": "S1 shows it as 866; the S2/S3 list gives no number for it. Battery model not readable in the photo.",
+   "kind": "assembly"
+  },
+  {
+   "id": "P032",
+   "name": "Battery top shell (yellow)",
+   "callout": "866",
+   "part_number": null,
+   "sources": [
+    "S1#p1",
+    "S7"
+   ],
+   "material": "plastic",
+   "color": "#f5b81c",
+   "basis": "scaled",
+   "basis_note": "Hump X 108-150 scaled from S7; width 74 estimated",
+   "notes": "",
+   "parent": "A17",
+   "sold_in": [
+    "A17"
+   ]
+  },
+  {
+   "id": "P033",
+   "name": "Battery base (black)",
+   "callout": "866",
+   "part_number": null,
+   "sources": [
+    "S1#p1",
+    "S7"
+   ],
+   "material": "plastic",
+   "color": "#1c1c1c",
+   "basis": "scaled",
+   "basis_note": "X 42-150, 25 mm tall scaled from S7; width estimated",
+   "notes": "",
+   "parent": "A17",
+   "sold_in": [
+    "A17"
+   ]
+  },
+  {
+   "id": "P034",
+   "name": "Li-ion cell, 18650 format",
+   "callout": "866",
+   "part_number": null,
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "Li-ion",
+   "color": "#2e5e9e",
+   "basis": "estimated",
+   "basis_note": "5 cells in series assumed for a 20V MAX (18 V nominal) pack; not confirmed by a source",
+   "notes": "",
+   "parent": "A17",
+   "sold_in": [
+    "A17"
+   ],
+   "qty": 5
+  }
+ ]
+}

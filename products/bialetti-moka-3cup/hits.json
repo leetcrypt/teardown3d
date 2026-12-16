@@ -1,0 +1,48 @@
+[
+ {
+  "sid": "S1",
+  "url": "https://www.cremashop.eu/en/products/spare-parts/bialetti/gasket/130",
+  "title": "Bialetti Moka Express gasket set with diameters",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S2",
+  "url": "https://www.cremashop.eu/en/products/spare-parts/bialetti/funnel/293",
+  "title": "Bialetti Moka Express funnel with diameters",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S4",
+  "url": "https://www.jbhifi.com.au/products/bialetti-moka-express-italia-3-cup",
+  "title": "Bialetti Moka Express 3 cup dimensions",
+  "intent": "datasheet",
+  "query_id": "Q005",
+  "as": "page"
+ },
+ {
+  "sid": "S6",
+  "url": "https://maxicoffee.com/en-gb/bialetti-joints-filter-cups-aluminium-moka-p-1140.html",
+  "title": "Bialetti Moka Express joints + filter dimensions",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S3",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Moka_Express_Bialetti.png",
+  "title": "Moka Express photo used for scaling",
+  "intent": "teardown",
+  "query_id": "Q007"
+ },
+ {
+  "sid": "S5",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Moka_pot_components_floating.png/1280px-Moka_pot_components_floating.png",
+  "title": "Moka pot components, exploded photo",
+  "intent": "teardown",
+  "query_id": "Q007"
+ }
+]

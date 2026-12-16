@@ -1,0 +1,12 @@
+{
+ "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/DeWalt_20_Volt_Max_Cordless_Drill.jpg/1280px-DeWalt_20_Volt_Max_Cordless_Drill.jpg",
+ "photo_credit": "TaurusEmerald, CC BY-SA 4.0, Wikimedia Commons (File:DeWalt 20 Volt Max Cordless Drill.jpg)",
+ "category": "cordless drill/driver",
+ "brand": "DEWALT",
+ "model": "DCD771",
+ "model_candidates": ["DCD771C2", "DCD780", "DCD777"],
+ "visible_text": ["DEWALT", "20V MAX", "20V MAX LITHIUM ION", "7 9 11 13 (clutch collar)"],
+ "confidence": 0.8,
+ "confirmed": false,
+ "notes": "Brand and 20V MAX platform are printed; the model number is not visible. DCD771 picked from the silhouette: yellow 1/2in plastic-sleeve keyless chuck, numbered clutch collar, 2-speed slider on top, slotted rear vents, compact 20V MAX battery (DCB201-style). DCD780 (premium, metal chuck) and DCD777 (brushless, black shell sides) look similar."
+}

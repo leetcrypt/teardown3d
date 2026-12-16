@@ -1,0 +1,769 @@
+{
+ "product": {
+  "brand": "Brompton",
+  "model": "M6L",
+  "name": "Brompton folding bicycle, M-type bar, mudguards (L), 6-speed BWR (magenta, 'Demo bike')",
+  "order": []
+ },
+ "defaults": {
+  "material": "steel",
+  "color": "#9a9da1"
+ },
+ "search_order": true,
+ "notes": "No exploded view or full parts catalogue is public (Brompton's trade parts list sits behind the dealer portal). Part numbers come from Brompton's own data sheets (S2 chain-length chart with part numbers) and Brompton web-shop pages that print the 'Q Part' or the JSON-LD sku. Retailer pages that list Brompton codes (Condor, Perennial) answered 429/403 at harvest, so their codes are not used. Overall size: Cycling UK (S20) gives folded size and the S2L spec; the unfolded side view is scaled from the photo (S21) with the 35-349 tyre (OD 419) as reference, which puts the overall length at ~1460 mm. Cables, brake arms, spokes lacing, chain teeth/links and fasteners are simplified or left out.",
+ "parts": [
+  {
+   "id": "A01",
+   "name": "Main frame assembly (main frame, front frame, hinge clamps, headset, seat clamp, carrier block)",
+   "kind": "assembly",
+   "parent": null,
+   "sources": [
+    "S21"
+   ],
+   "basis": "scaled",
+   "basis_note": "Group node; no geometry of its own",
+   "order": []
+  },
+  {
+   "id": "P001",
+   "name": "Main frame, rear section (seat tube, main tube to the hinge, BB shell, rear frame pivot lugs)",
+   "kind": "part",
+   "parent": "A01",
+   "sources": [
+    "S21",
+    "S20"
+   ],
+   "material": "steel",
+   "color": "#c8246e",
+   "basis": "scaled",
+   "basis_note": "Steel frame (S20 'Steel frame, fork and rear triangle'). Tube runs, seat angle 73.7 deg and BB height 250 mm scaled from the photo (S21, 1.43 mm/px, tyre OD 419 as reference); tube dia 38 estimated",
+   "notes": "Frame is the main frame's own number; not sold as a spare part as far as found",
+   "order": []
+  },
+  {
+   "id": "P002",
+   "name": "Front frame (head tube + front main tube to the hinge)",
+   "kind": "part",
+   "parent": "A01",
+   "sources": [
+    "S21"
+   ],
+   "material": "steel",
+   "color": "#c8246e",
+   "basis": "scaled",
+   "basis_note": "Head tube 115 long, steering axis 13 deg from vertical, scaled from S21; tube dias estimated",
+   "order": []
+  },
+  {
+   "id": "P003",
+   "name": "Hinge clamp lever with bolt",
+   "kind": "part",
+   "parent": "A01",
+   "sources": [
+    "S6",
+    "S3"
+   ],
+   "material": "steel",
+   "color": "#2b2b2b",
+   "basis": "estimated",
+   "basis_note": "Lever 70 mm, bolt Ø10 estimated; one on the main-frame hinge and one on the stem hinge (S3: 'handlebar hinge and the mainframe hinge')",
+   "qty": 2,
+   "notes": "S6 (brompton.com, hinge clamp plate page) names the replacement 'Q104656 - Standard Hinge Clamp Lever With Plate'; that set holds this lever and P004",
+   "order": []
+  },
+  {
+   "id": "P004",
+   "name": "Hinge clamp plate",
+   "kind": "part",
+   "parent": "A01",
+   "sources": [
+    "S6",
+    "S3"
+   ],
+   "material": "aluminium",
+   "color": "#2b2b2b",
+   "basis": "estimated",
+   "basis_note": "22 x 30 x 5.4 mm estimated; S3 gives only the hinge gap check (0.9-3.0 mm), no plate size",
+   "qty": 2,
+   "notes": "Plate sold alone as 'Hinge Clamp Plate in Black' (S6; that page's photos are filed as Q100020, not used as a part number here); S6 says it is now replaced by Q104656 lever-with-plate",
+   "order": []
+  },
+  {
+   "id": "P005",
+   "name": "Seat pillar clamp with quick-release",
+   "kind": "part",
+   "parent": "A01",
+   "sources": [
+    "S1",
+    "S21"
+   ],
+   "material": "aluminium",
+   "color": "#2b2b2b",
+   "basis": "estimated",
+   "basis_note": "Ring Ø48 x 16 around the 38 mm seat tube, estimated; S1 gives its torque (4-7 Nm) only",
+   "order": []
+  },
+  {
+   "id": "P006",
+   "name": "Front carrier block",
+   "kind": "part",
+   "parent": "A01",
+   "sources": [
+    "S20",
+    "S21"
+   ],
+   "material": "plastic",
+   "color": "#1d1d1f",
+   "basis": "scaled",
+   "basis_note": "30 x 50 x 35 scaled from the photo; S20 lists it under equipment",
+   "order": []
+  },
+  {
+   "id": "P007",
+   "name": "Headset cup (threaded headset, top / bottom)",
+   "kind": "part",
+   "parent": "A01",
+   "sources": [
+    "S20"
+   ],
+   "material": "steel",
+   "color": "#b9bdc2",
+   "basis": "estimated",
+   "basis_note": "Ø36 x 6 estimated; S20 'threaded headset'",
+   "qty": 2,
+   "order": []
+  },
+  {
+   "id": "A02",
+   "name": "Rear frame assembly (rear frame, suspension block, chain tensioner)",
+   "kind": "assembly",
+   "parent": null,
+   "sources": [
+    "S21"
+   ],
+   "basis": "scaled",
+   "basis_note": "Group node; no geometry of its own",
+   "order": []
+  },
+  {
+   "id": "P008",
+   "name": "Rear frame (rear triangle with pivot lug and open dropouts)",
+   "kind": "part",
+   "parent": "A02",
+   "sources": [
+    "S21",
+    "S20"
+   ],
+   "material": "steel",
+   "color": "#1d1d1f",
+   "basis": "scaled",
+   "basis_note": "Pivot, apex and dropout positions scaled from S21; dropout width 116 mm and tube dias estimated. Real dropouts are not open slots: opened so the wheel drops out in the explode",
+   "order": []
+  },
+  {
+   "id": "P009",
+   "name": "Suspension block (standard)",
+   "kind": "part",
+   "parent": "A02",
+   "sources": [
+    "S25",
+    "S20"
+   ],
+   "material": "polyurethane",
+   "color": "#111111",
+   "basis": "estimated",
+   "basis_note": "Ø30 x 33.5 estimated; S20 'firm suspension block'",
+   "part_number": "Q102077",
+   "order": []
+  },
+  {
+   "id": "P010",
+   "name": "Chain tensioner for 2 and 6 speed (arm + 2 jockey wheels)",
+   "kind": "part",
+   "parent": "A02",
+   "sources": [
+    "S26",
+    "S21"
+   ],
+   "material": "steel",
+   "color": "#1d1d1f",
+   "basis": "scaled",
+   "basis_note": "Arm reach and Ø30 jockeys scaled from S21; jockeys drawn just under the chain's lower run (the chain is not routed through them)",
+   "part_number": "Q101507",
+   "order": []
+  },
+  {
+   "id": "A03",
+   "name": "Steering (fork, stem, M-type handlebar, controls)",
+   "kind": "assembly",
+   "parent": null,
+   "sources": [
+    "S21"
+   ],
+   "basis": "scaled",
+   "basis_note": "Group node; no geometry of its own",
+   "order": []
+  },
+  {
+   "id": "P011",
+   "name": "Front fork (steerer, crown, legs, open dropouts)",
+   "kind": "part",
+   "parent": "A03",
+   "sources": [
+    "S21",
+    "S20",
+    "S4"
+   ],
+   "material": "steel",
+   "color": "#1d1d1f",
+   "basis": "scaled",
+   "basis_note": "Crown and leg line scaled from S21; leg Ø22 and 100 mm hub spacing estimated; S4: the 2018 fork crown takes an 8 mm barrel nut for the caliper",
+   "order": []
+  },
+  {
+   "id": "P012",
+   "name": "Handlebar stem with hinge and bar clamp",
+   "kind": "part",
+   "parent": "A03",
+   "sources": [
+    "S21",
+    "S3"
+   ],
+   "material": "steel",
+   "color": "#1d1d1f",
+   "basis": "scaled",
+   "basis_note": "Stem 453 mm along the steering axis scaled from S21; Ø35 estimated",
+   "order": []
+  },
+  {
+   "id": "P013",
+   "name": "Handlebar, M type",
+   "kind": "part",
+   "parent": "A03",
+   "sources": [
+    "S24",
+    "S21"
+   ],
+   "material": "aluminium",
+   "color": "#d9d9db",
+   "basis": "scaled",
+   "basis_note": "M-type rise ~90 mm and 580 mm width scaled/estimated (S21 side view only gives the rise); Ø22.2 grip section estimated",
+   "part_number": "Q100192",
+   "order": []
+  },
+  {
+   "id": "P014",
+   "name": "Handlebar grip 100 mm (M/H type)",
+   "kind": "part",
+   "parent": "A03",
+   "sources": [
+    "S30"
+   ],
+   "material": "rubber",
+   "color": "#151515",
+   "basis": "documented",
+   "basis_note": "Length 100 mm (S30 '100mm'); Ø32 estimated",
+   "qty": 2,
+   "dims": {
+    "x": 32,
+    "y": 100,
+    "z": 32,
+    "source": "S30",
+    "confidence": 0.6
+   },
+   "part_number": "Q100018",
+   "order": []
+  },
+  {
+   "id": "P015",
+   "name": "Brake lever",
+   "kind": "part",
+   "parent": "A03",
+   "sources": [
+    "S21"
+   ],
+   "material": "aluminium",
+   "color": "#1d1d1f",
+   "basis": "estimated",
+   "basis_note": "Clamp + blade, 80 mm blade estimated",
+   "qty": 2,
+   "order": []
+  },
+  {
+   "id": "P016",
+   "name": "Hub gear shifter (3-speed, right)",
+   "kind": "part",
+   "parent": "A03",
+   "sources": [
+    "S21"
+   ],
+   "material": "plastic",
+   "color": "#1d1d1f",
+   "basis": "estimated",
+   "basis_note": "Pod 27 x 18 x 22 estimated from the photo (two thumb shifters visible)",
+   "order": []
+  },
+  {
+   "id": "P017",
+   "name": "Derailleur shifter (2-speed, left)",
+   "kind": "part",
+   "parent": "A03",
+   "sources": [
+    "S21"
+   ],
+   "material": "plastic",
+   "color": "#1d1d1f",
+   "basis": "estimated",
+   "basis_note": "Pod 21 x 18 x 16 estimated",
+   "order": []
+  },
+  {
+   "id": "A04",
+   "name": "Front wheel assembly (16 in, 349)",
+   "kind": "assembly",
+   "parent": null,
+   "sources": [
+    "S21"
+   ],
+   "basis": "scaled",
+   "basis_note": "Group node; no geometry of its own",
+   "order": []
+  },
+  {
+   "id": "P018",
+   "name": "Front hub",
+   "kind": "part",
+   "parent": "A04",
+   "sources": [
+    "S21"
+   ],
+   "material": "aluminium",
+   "color": "#b9bdc2",
+   "basis": "estimated",
+   "basis_note": "Axle 100 mm over the dropouts, flanges Ø44 estimated",
+   "order": []
+  },
+  {
+   "id": "P019",
+   "name": "Front rim with 28 spokes",
+   "kind": "part",
+   "parent": "A04",
+   "sources": [
+    "S21",
+    "S20"
+   ],
+   "material": "aluminium",
+   "color": "#b9bdc2",
+   "basis": "documented",
+   "basis_note": "349 mm bead seat (S20 tyres 32-349) -> rim Ø348.4 x 20 wide; 28 radial spokes (count estimated, real wheel is cross-laced); width over the spoke ends (hub flange spacing, estimated) 49/53 mm",
+   "dims": {
+    "x": 348.4,
+    "y": 49,
+    "z": 348.4,
+    "source": "S20",
+    "confidence": 0.7
+   },
+   "order": []
+  },
+  {
+   "id": "P020",
+   "name": "Front tyre Schwalbe Marathon Racer 35-349",
+   "kind": "part",
+   "parent": "A04",
+   "sources": [
+    "S21"
+   ],
+   "material": "rubber",
+   "color": "#2a2a2a",
+   "basis": "documented",
+   "basis_note": "35-349 per the sidewall in S21 -> OD 349 + 2 x 35 = 419, width 35",
+   "dims": {
+    "x": 419,
+    "y": 35,
+    "z": 419,
+    "source": "S21",
+    "confidence": 0.7
+   },
+   "order": []
+  },
+  {
+   "id": "A05",
+   "name": "Rear wheel assembly for 6 speed (BWR hub)",
+   "kind": "assembly",
+   "parent": null,
+   "sources": [
+    "S27",
+    "S21"
+   ],
+   "basis": "scaled",
+   "basis_note": "Group node; no geometry of its own",
+   "part_number": "Q101666",
+   "order": [],
+   "notes": "Brompton sells the 6-speed rear wheel in silver complete (S27, Q Part sku Q101666)"
+  },
+  {
+   "id": "P021",
+   "name": "Rear hub Brompton Wide Range (BWR) 3-speed",
+   "kind": "part",
+   "parent": "A05",
+   "sources": [
+    "S13",
+    "S27"
+   ],
+   "material": "aluminium",
+   "color": "#b9bdc2",
+   "basis": "estimated",
+   "basis_note": "Shell Ø64, flanges Ø90, axle 126 estimated; S13 gives no sizes",
+   "part_number": "Q101155",
+   "order": []
+  },
+  {
+   "id": "P022",
+   "name": "Rear rim with 28 spokes",
+   "kind": "part",
+   "parent": "A05",
+   "sources": [
+    "S21",
+    "S20"
+   ],
+   "material": "aluminium",
+   "color": "#b9bdc2",
+   "basis": "documented",
+   "basis_note": "Same 349 rim as the front (S20); 28 spokes estimated; width over the spoke ends (hub flange spacing, estimated) 49/53 mm",
+   "dims": {
+    "x": 348.4,
+    "y": 53,
+    "z": 348.4,
+    "source": "S20",
+    "confidence": 0.7
+   },
+   "order": []
+  },
+  {
+   "id": "P023",
+   "name": "Rear tyre Schwalbe Marathon Racer 35-349",
+   "kind": "part",
+   "parent": "A05",
+   "sources": [
+    "S21"
+   ],
+   "material": "rubber",
+   "color": "#2a2a2a",
+   "basis": "documented",
+   "basis_note": "35-349 -> OD 419 x 35",
+   "dims": {
+    "x": 419,
+    "y": 35,
+    "z": 419,
+    "source": "S21",
+    "confidence": 0.7
+   },
+   "order": []
+  },
+  {
+   "id": "P024",
+   "name": "Sprocket set 13/16T 3/32 in, 9-spline, incl. chain guide disc (BWR 6-speed)",
+   "kind": "part",
+   "parent": "A05",
+   "sources": [
+    "S2"
+   ],
+   "material": "steel",
+   "color": "#8c8f93",
+   "basis": "documented",
+   "basis_note": "13T and 16T pitch circles from 12.7 mm pitch (S2 tooth counts); teeth not drawn",
+   "dims": {
+    "x": 64.8,
+    "y": 7.5,
+    "z": 64.8,
+    "source": "S2",
+    "confidence": 0.8
+   },
+   "part_number": "9024162",
+   "order": []
+  },
+  {
+   "id": "A06",
+   "name": "Drivetrain",
+   "kind": "assembly",
+   "parent": null,
+   "sources": [
+    "S21"
+   ],
+   "basis": "scaled",
+   "basis_note": "Group node; no geometry of its own",
+   "order": []
+  },
+  {
+   "id": "P025",
+   "name": "Crankset right arm with spider and 50T chainring (silver, spider type)",
+   "kind": "part",
+   "parent": "A06",
+   "sources": [
+    "S2",
+    "S20"
+   ],
+   "material": "aluminium",
+   "color": "#b9bdc2",
+   "basis": "documented",
+   "basis_note": "170 mm crank (S20 'Brompton chainset 170mm'); 50T -> pitch Ø202.2 (S2 tooth count, 12.7 pitch); teeth not drawn",
+   "notes": "S2 lists the complete crankset incl. LH+RH 50T silver as 9020140 and the ring + guard only as 9020171; 50T is assumed for the M6L",
+   "part_number": "9020140",
+   "order": []
+  },
+  {
+   "id": "P026",
+   "name": "Left crank arm",
+   "kind": "part",
+   "parent": "A06",
+   "sources": [
+    "S2",
+    "S20"
+   ],
+   "material": "aluminium",
+   "color": "#b9bdc2",
+   "basis": "documented",
+   "basis_note": "170 mm (S20)",
+   "notes": "Comes with the crankset 9020140 (S2)",
+   "order": [],
+   "sold_in": [
+    "P025"
+   ]
+  },
+  {
+   "id": "P027",
+   "name": "Bottom bracket cartridge JIS 119 mm",
+   "kind": "part",
+   "parent": "A06",
+   "sources": [
+    "S2"
+   ],
+   "material": "steel",
+   "color": "#8c8f93",
+   "basis": "documented",
+   "basis_note": "Spindle 119 mm (S2 'BB cartridge JIS 119mm'); body Ø33.6 x 68 estimated",
+   "dims": {
+    "x": 33.6,
+    "y": 119,
+    "z": 33.6,
+    "source": "S2",
+    "confidence": 0.7
+   },
+   "part_number": "9044016",
+   "order": []
+  },
+  {
+   "id": "P028",
+   "name": "Chain 3/32 in, 100 links",
+   "kind": "part",
+   "parent": "A06",
+   "sources": [
+    "S2"
+   ],
+   "material": "steel",
+   "color": "#6f7276",
+   "basis": "documented",
+   "basis_note": "100 links for 50T with 13/16 (S2 chain chart); drawn as a closed band round the 50T ring and the 16T sprocket",
+   "part_number": "9022045",
+   "order": []
+  },
+  {
+   "id": "P029",
+   "name": "Left folding pedal (black)",
+   "kind": "part",
+   "parent": "A06",
+   "sources": [
+    "S16",
+    "S5"
+   ],
+   "material": "plastic",
+   "color": "#1d1d1f",
+   "basis": "estimated",
+   "basis_note": "100 x 70 x 24 estimated; S5 gives the 30 Nm torque and the spacer only",
+   "part_number": "Q100459",
+   "order": []
+  },
+  {
+   "id": "P030",
+   "name": "Right pedal",
+   "kind": "part",
+   "parent": "A06",
+   "sources": [
+    "S21"
+   ],
+   "material": "plastic",
+   "color": "#1d1d1f",
+   "basis": "estimated",
+   "basis_note": "100 x 70 x 24 estimated",
+   "order": []
+  },
+  {
+   "id": "A07",
+   "name": "Seat",
+   "kind": "assembly",
+   "parent": null,
+   "sources": [
+    "S21"
+   ],
+   "basis": "scaled",
+   "basis_note": "Group node; no geometry of its own",
+   "order": []
+  },
+  {
+   "id": "P031",
+   "name": "Telescopic seat pillar Ø31.8",
+   "kind": "part",
+   "parent": "A07",
+   "sources": [
+    "S1",
+    "S21",
+    "S20"
+   ],
+   "material": "steel",
+   "color": "#cfd2d6",
+   "basis": "scaled",
+   "basis_note": "Ø31.8 (S20 lists the extended pillar as 600x32); exposed length scaled from S21; telescopic is inferred from the collar half-way up the pillar in the photo (S1 lists the telescopic option)",
+   "order": []
+  },
+  {
+   "id": "P032",
+   "name": "Saddle (Brompton)",
+   "kind": "part",
+   "parent": "A07",
+   "sources": [
+    "S20",
+    "S21"
+   ],
+   "material": "plastic",
+   "color": "#151515",
+   "basis": "scaled",
+   "basis_note": "280 x 160 scaled from S21 (width estimated)",
+   "order": []
+  },
+  {
+   "id": "A08",
+   "name": "Mudguards (L version: front + rear blade, stays, roller)",
+   "kind": "assembly",
+   "parent": null,
+   "sources": [
+    "S21"
+   ],
+   "basis": "scaled",
+   "basis_note": "Group node; no geometry of its own",
+   "order": []
+  },
+  {
+   "id": "P033",
+   "name": "Front mudguard blade with mudflap",
+   "kind": "part",
+   "parent": "A08",
+   "sources": [
+    "S21"
+   ],
+   "material": "plastic",
+   "color": "#d8d8d8",
+   "basis": "scaled",
+   "basis_note": "Arc and 90 mm flap scaled from S21, 50 mm wide estimated",
+   "order": []
+  },
+  {
+   "id": "P034",
+   "name": "Rear mudguard blade, L version",
+   "kind": "part",
+   "parent": "A08",
+   "sources": [
+    "S21"
+   ],
+   "material": "plastic",
+   "color": "#d8d8d8",
+   "basis": "scaled",
+   "basis_note": "Arc 60-150 deg scaled from S21",
+   "order": []
+  },
+  {
+   "id": "P035",
+   "name": "Front mudguard stay set (steel)",
+   "kind": "part",
+   "parent": "A08",
+   "sources": [
+    "S21"
+   ],
+   "material": "steel",
+   "color": "#b0b3b7",
+   "basis": "estimated",
+   "basis_note": "Ø4 wire stays estimated",
+   "order": []
+  },
+  {
+   "id": "P036",
+   "name": "Rear mudguard stay set with roller axle, L version",
+   "kind": "part",
+   "parent": "A08",
+   "sources": [
+    "S21"
+   ],
+   "material": "steel",
+   "color": "#b0b3b7",
+   "basis": "estimated",
+   "basis_note": "Ø4 wire stays estimated; roller position scaled from S21",
+   "order": []
+  },
+  {
+   "id": "P037",
+   "name": "Mudguard roller",
+   "kind": "part",
+   "parent": "A08",
+   "sources": [
+    "S21"
+   ],
+   "material": "plastic",
+   "color": "#1d1d1f",
+   "basis": "scaled",
+   "basis_note": "Ø40 x 15 scaled from S21",
+   "order": []
+  },
+  {
+   "id": "A09",
+   "name": "Brakes and lights",
+   "kind": "assembly",
+   "parent": null,
+   "sources": [
+    "S21"
+   ],
+   "basis": "scaled",
+   "basis_note": "Group node; no geometry of its own",
+   "order": []
+  },
+  {
+   "id": "P038",
+   "name": "Brake caliper, front or rear (body only; arms to the rim not drawn)",
+   "kind": "part",
+   "parent": "A09",
+   "sources": [
+    "S29",
+    "S4"
+   ],
+   "material": "aluminium",
+   "color": "#1d1d1f",
+   "basis": "estimated",
+   "basis_note": "Body 30 x 20 x 33 estimated; S4 is the fitting guide (front + rear use the same caliper)",
+   "qty": 2,
+   "part_number": "Q100275",
+   "order": []
+  },
+  {
+   "id": "P039",
+   "name": "Front lamp",
+   "kind": "part",
+   "parent": "A09",
+   "sources": [
+    "S21"
+   ],
+   "material": "plastic",
+   "color": "#1d1d1f",
+   "basis": "scaled",
+   "basis_note": "38 x 36 x 30 scaled from S21",
+   "order": []
+  }
+ ]
+}

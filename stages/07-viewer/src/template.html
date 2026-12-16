@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src data: blob:">
+<title>Teardown viewer</title><style>%%CSS%%</style></head><body>
+<main id="stage"><canvas id="c" aria-label="3D model"></canvas><svg id="leaders" aria-hidden="true"></svg><div id="labels"></div>
+<header id="title"><h1></h1><p></p></header>
+<div id="bar" role="toolbar" aria-label="View controls">
+ <div class="row"><button id="play" aria-label="Play explode animation">Explode</button><input id="ex" type="range" min="0" max="1000" value="0" aria-label="Explode amount"></div>
+ <div class="row" id="secrow" hidden><div class="seg" id="axis"><button data-a="x">X</button><button data-a="y" class="on">Y</button><button data-a="z">Z</button></div><input id="sec" type="range" min="0" max="1000" value="500" aria-label="Section position"></div>
+ <div class="row"><div class="seg" id="modes"><button data-m="solid" class="on">Solid</button><button data-m="xray">X-ray</button><button data-m="section">Section</button><button data-m="drawing">Drawing</button></div>
+ <button id="lab" aria-pressed="true">Labels</button><button id="fit">Fit</button></div></div></main>
+<aside id="panel"><button id="grip" aria-label="Show or hide the parts list"></button><section id="card"></section><section id="list"></section></aside>
+<img id="photo" alt="" src="%%PHOTO%%" hidden>
+<script type="application/json" id="t3d-data">%%DATA%%</script><script type="application/octet-stream" id="t3d-glb">%%GLB%%</script>
+<script>%%JS%%</script></body></html>

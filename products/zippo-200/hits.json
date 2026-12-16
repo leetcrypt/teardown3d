@@ -1,0 +1,9 @@
+[
+ {"sid": "S1", "url": "https://zippo.com/products/classic-matte-black", "title": "Zippo Classic Black Matte (218): product specs", "intent": "datasheet", "query_id": "Q005", "as": "page"},
+ {"sid": "S2", "url": "https://patentimages.storage.googleapis.com/c6/09/ea/1d1b14be9be79c/US2032695.pdf", "title": "US 2,032,695 Pocket lighter (Blaisdell et al., 1936): the Zippo patent, with section drawings", "intent": "patent", "query_id": "Q009"},
+ {"sid": "S3", "url": "https://zippo.com/products/wick", "title": "Zippo genuine wick, 100 mm", "intent": "parts_diagram", "query_id": "Q002", "as": "page"},
+ {"sid": "S4", "url": "https://zippo.com/products/flints", "title": "Zippo genuine flints", "intent": "parts_diagram", "query_id": "Q002", "as": "page"},
+ {"sid": "S5", "url": "https://zippo.com/products/cotton-felt-replacement-kit", "title": "Zippo cotton and felt replacement kit", "intent": "parts_diagram", "query_id": "Q002", "as": "page"},
+ {"sid": "S6", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Zippo_%C3%A7akmak_%28kapa%C4%9F%C4%B1_a%C3%A7%C4%B1k%29.jpg/1280px-Zippo_%C3%A7akmak_%28kapa%C4%9F%C4%B1_a%C3%A7%C4%B1k%29.jpg", "title": "Zippo photo, lid open (used for scaling)", "intent": "teardown", "query_id": "Q008"},
+ {"sid": "S7", "url": "https://kb.zippo.com/warranty-repair", "title": "Zippo warranty and repair (lifetime, free)", "intent": "service_manual", "query_id": "Q001", "as": "page"}
+]

@@ -1,0 +1,453 @@
+{
+ "product": {
+  "brand": "Zippo",
+  "model": "Regular windproof lighter",
+  "name": "Zippo regular windproof lighter (218 Black Matte / 200 Brushed Chrome)",
+  "order": [
+   {
+    "type": "direct",
+    "vendor": "Zippo (official)",
+    "sku": "218-002801",
+    "url": "https://zippo.com/products/classic-matte-black",
+    "note": "the finish in the photo",
+    "fit": "Classic Black Matte"
+   },
+   {
+    "type": "direct",
+    "vendor": "Zippo (official)",
+    "sku": "200-017296",
+    "url": "https://zippo.com/products/classic-brushed-chrome",
+    "note": "same lighter, brushed chrome",
+    "fit": "Classic Brushed Chrome"
+   }
+  ]
+ },
+ "defaults": {
+  "material": "steel",
+  "color": "#c9ccd0"
+ },
+ "table_source": "S2",
+ "parts": [
+  {
+   "id": "A01",
+   "name": "Insert (inner member)",
+   "callout": "1",
+   "sources": [
+    "S2"
+   ],
+   "basis": "scaled",
+   "basis_note": "Fits the documented case with 0.1 mm clearance",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Zippo repair (free, lifetime warranty)",
+     "sku": "repair form",
+     "url": "https://kb.zippo.com/warranty-repair",
+     "note": "Zippo does not sell this part on its own; send the lighter in under the lifetime warranty"
+    }
+   ],
+   "kind": "assembly",
+   "notes": "Pulls straight up out of the case. Zippo sells butane and electric inserts, but not this fluid insert by itself."
+  },
+  {
+   "id": "P001",
+   "name": "Outer case",
+   "callout": "2",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "basis": "documented",
+   "basis_note": "38.1 x 12.7 mm outside from S1 (1.5 x 0.5 in); 36.4 mm of the 57.15 mm (2.25 in) height, split scaled from the photo",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Zippo repair (free, lifetime warranty)",
+     "sku": "repair form",
+     "url": "https://kb.zippo.com/warranty-repair",
+     "note": "Zippo does not sell this part on its own; send the lighter in under the lifetime warranty"
+    }
+   ],
+   "dims": {
+    "x": 38.1,
+    "y": 12.7,
+    "z": 36.4,
+    "source": "S1",
+    "confidence": 0.7
+   },
+   "color": "#26282b",
+   "material": "brass, black matte powder coat"
+  },
+  {
+   "id": "P002",
+   "name": "Lid (cover)",
+   "callout": "18",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "basis": "documented",
+   "basis_note": "Same documented outline; 20.75 mm of the total height",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Zippo repair (free, lifetime warranty)",
+     "sku": "repair form",
+     "url": "https://kb.zippo.com/warranty-repair",
+     "note": "Zippo does not sell this part on its own; send the lighter in under the lifetime warranty"
+    }
+   ],
+   "dims": {
+    "x": 38.1,
+    "y": 12.7,
+    "z": 20.75,
+    "source": "S1",
+    "confidence": 0.7
+   },
+   "color": "#26282b",
+   "material": "brass, black matte powder coat"
+  },
+  {
+   "id": "P003",
+   "name": "Hinge pin",
+   "callout": "19",
+   "sources": [
+    "S2"
+   ],
+   "basis": "estimated",
+   "basis_note": "Hidden inside the 5-barrel hinge; assumed 0.9 mm",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Zippo repair (free, lifetime warranty)",
+     "sku": "repair form",
+     "url": "https://kb.zippo.com/warranty-repair",
+     "note": "Zippo does not sell this part on its own; send the lighter in under the lifetime warranty"
+    }
+   ],
+   "material": "steel",
+   "color": "#a9adb1"
+  },
+  {
+   "id": "P004",
+   "name": "Insert shell with chimney",
+   "callout": "4",
+   "sources": [
+    "S2",
+    "S6"
+   ],
+   "basis": "scaled",
+   "basis_note": "Scaled from the photo (S6) and the patent drawing (S2) at the documented case size. Chimney and wheel/cam lugs are one stamping (S2)",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Zippo repair (free, lifetime warranty)",
+     "sku": "repair form",
+     "url": "https://kb.zippo.com/warranty-repair",
+     "note": "Zippo does not sell this part on its own; send the lighter in under the lifetime warranty"
+    }
+   ],
+   "parent": "A01",
+   "material": "stainless steel",
+   "color": "#c9ccd0",
+   "notes": "Patent S2: the wind screen and both pairs of lugs are integral with the inner member."
+  },
+  {
+   "id": "P005",
+   "name": "Top plate",
+   "callout": "3",
+   "sources": [
+    "S2"
+   ],
+   "basis": "scaled",
+   "basis_note": "Scaled from the photo (S6) and the patent drawing (S2) at the documented case size",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Zippo repair (free, lifetime warranty)",
+     "sku": "repair form",
+     "url": "https://kb.zippo.com/warranty-repair",
+     "note": "Zippo does not sell this part on its own; send the lighter in under the lifetime warranty"
+    }
+   ],
+   "parent": "A01",
+   "material": "steel",
+   "color": "#b8bcc0",
+   "notes": "Permanently fixed to the insert (S2)."
+  },
+  {
+   "id": "P006",
+   "name": "Flint tube",
+   "callout": "14",
+   "sources": [
+    "S2"
+   ],
+   "basis": "scaled",
+   "basis_note": "Scaled from the photo (S6) and the patent drawing (S2) at the documented case size",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Zippo repair (free, lifetime warranty)",
+     "sku": "repair form",
+     "url": "https://kb.zippo.com/warranty-repair",
+     "note": "Zippo does not sell this part on its own; send the lighter in under the lifetime warranty"
+    }
+   ],
+   "parent": "A01",
+   "material": "brass",
+   "color": "#b5a67a"
+  },
+  {
+   "id": "P007",
+   "name": "Flint wheel",
+   "callout": "9",
+   "sources": [
+    "S2",
+    "S6"
+   ],
+   "basis": "scaled",
+   "basis_note": "Scaled from the photo (S6) and the patent drawing (S2) at the documented case size; knurl is schematic",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Zippo repair (free, lifetime warranty)",
+     "sku": "repair form",
+     "url": "https://kb.zippo.com/warranty-repair",
+     "note": "Zippo does not sell this part on its own; send the lighter in under the lifetime warranty"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Zippo flint wheel replacement",
+     "url": "https://www.google.com/search?q=Zippo+flint+wheel+replacement"
+    }
+   ],
+   "parent": "A01",
+   "material": "hardened steel",
+   "color": "#5d6166"
+  },
+  {
+   "id": "P008",
+   "name": "Flint wheel rivet",
+   "callout": null,
+   "sources": [
+    "S6"
+   ],
+   "basis": "scaled",
+   "basis_note": "Head visible in the photo; shank assumed",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Zippo repair (free, lifetime warranty)",
+     "sku": "repair form",
+     "url": "https://kb.zippo.com/warranty-repair",
+     "note": "Zippo does not sell this part on its own; send the lighter in under the lifetime warranty"
+    }
+   ],
+   "parent": "A01",
+   "material": "steel",
+   "color": "#a9adb1"
+  },
+  {
+   "id": "P009",
+   "name": "Cam",
+   "callout": "21",
+   "sources": [
+    "S2",
+    "S6"
+   ],
+   "basis": "scaled",
+   "basis_note": "Scaled from the photo (S6) and the patent drawing (S2) at the documented case size",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Zippo repair (free, lifetime warranty)",
+     "sku": "repair form",
+     "url": "https://kb.zippo.com/warranty-repair",
+     "note": "Zippo does not sell this part on its own; send the lighter in under the lifetime warranty"
+    }
+   ],
+   "parent": "A01",
+   "material": "steel",
+   "color": "#8e9297",
+   "notes": "Holds the lid open or shut (S2: lever 21)."
+  },
+  {
+   "id": "P010",
+   "name": "Cam rivet",
+   "callout": null,
+   "sources": [
+    "S6"
+   ],
+   "basis": "scaled",
+   "basis_note": "Head visible in the photo; shank assumed",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Zippo repair (free, lifetime warranty)",
+     "sku": "repair form",
+     "url": "https://kb.zippo.com/warranty-repair",
+     "note": "Zippo does not sell this part on its own; send the lighter in under the lifetime warranty"
+    }
+   ],
+   "parent": "A01",
+   "material": "steel",
+   "color": "#a9adb1"
+  },
+  {
+   "id": "P011",
+   "name": "Cam spring",
+   "callout": "24",
+   "sources": [
+    "S2"
+   ],
+   "basis": "estimated",
+   "basis_note": "Modern lighters use a flat spring; the 1936 patent shows a plunger and coil spring. Shape assumed",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Zippo repair (free, lifetime warranty)",
+     "sku": "repair form",
+     "url": "https://kb.zippo.com/warranty-repair",
+     "note": "Zippo does not sell this part on its own; send the lighter in under the lifetime warranty"
+    }
+   ],
+   "parent": "A01",
+   "material": "spring steel",
+   "color": "#7a7e83"
+  },
+  {
+   "id": "P012",
+   "name": "Flint",
+   "callout": "11",
+   "sources": [
+    "S2",
+    "S4"
+   ],
+   "basis": "estimated",
+   "basis_note": "Typical 2.4 x 5.4 mm lighter flint",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Zippo (official)",
+     "sku": "1FLT",
+     "url": "https://zippo.com/products/flints",
+     "note": "card of 6 flints",
+     "fit": "Fits all Zippo windproof lighter"
+    },
+    {
+     "type": "direct",
+     "vendor": "Zippo (official)",
+     "sku": "3FLT3WK",
+     "url": "https://zippo.com/products/zippo-flint-wick-co-pack",
+     "note": "3 flint cards + 3 wicks",
+     "fit": "Fits all Zippo windproof lighters"
+    }
+   ],
+   "parent": "A01",
+   "material": "ferrocerium",
+   "color": "#4a4744"
+  },
+  {
+   "id": "P013",
+   "name": "Flint spring with screw",
+   "callout": "12",
+   "sources": [
+    "S2"
+   ],
+   "basis": "estimated",
+   "basis_note": "Spring and brass screw are one piece in current lighters; sizes assumed",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Zippo flint spring screw replacement",
+     "url": "https://www.google.com/search?q=Zippo+flint+spring+screw+replacement"
+    }
+   ],
+   "parent": "A01",
+   "material": "steel spring, brass screw",
+   "color": "#b5a67a",
+   "notes": "S2 shows spring 12 and set screw 13 separately."
+  },
+  {
+   "id": "P014",
+   "name": "Wick",
+   "callout": "16",
+   "sources": [
+    "S2",
+    "S3"
+   ],
+   "basis": "estimated",
+   "basis_note": "Real wick is 100 mm (S3), coiled through the cotton; drawn as a straight 39 mm stub",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Zippo (official)",
+     "sku": "1WK",
+     "url": "https://zippo.com/products/wick",
+     "note": "one 100 mm wick",
+     "fit": "Fits all Zippo windproof lighter"
+    },
+    {
+     "type": "direct",
+     "vendor": "Zippo (official)",
+     "sku": "3FLT3WK",
+     "url": "https://zippo.com/products/zippo-flint-wick-co-pack",
+     "note": "3 flint cards + 3 wicks",
+     "fit": "Fits all Zippo windproof lighters"
+    }
+   ],
+   "parent": "A01",
+   "material": "cotton/fibreglass braid",
+   "color": "#e9e1cc"
+  },
+  {
+   "id": "P015",
+   "name": "Cotton (rayon) packing",
+   "callout": null,
+   "sources": [
+    "S2",
+    "S5"
+   ],
+   "basis": "scaled",
+   "basis_note": "Fills the insert (S2: stuffing of cotton waste)",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Zippo (official)",
+     "sku": "122112",
+     "url": "https://zippo.com/products/cotton-felt-replacement-kit",
+     "note": "1 felt pad + 7 cotton balls; not for Slim",
+     "fit": "For use with genuine Zippo windproof lighters"
+    }
+   ],
+   "parent": "A01",
+   "material": "rayon/cotton",
+   "color": "#f2efe8"
+  },
+  {
+   "id": "P016",
+   "name": "Felt pad",
+   "callout": null,
+   "sources": [
+    "S5"
+   ],
+   "basis": "estimated",
+   "basis_note": "Thickness assumed 1.6 mm",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Zippo (official)",
+     "sku": "122112",
+     "url": "https://zippo.com/products/cotton-felt-replacement-kit",
+     "note": "1 felt pad + 7 cotton balls; not for Slim",
+     "fit": "For use with genuine Zippo windproof lighters"
+    }
+   ],
+   "parent": "A01",
+   "material": "felt",
+   "color": "#d9d2c3"
+  }
+ ]
+}

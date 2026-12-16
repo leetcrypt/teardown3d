@@ -1,0 +1,459 @@
+{
+ "product": {
+  "brand": "Stanley",
+  "model": "No. 4",
+  "name": "No. 4 Bailey smoothing bench plane",
+  "order": [
+   {
+    "type": "direct",
+    "vendor": "Stanley (official page)",
+    "sku": "1-12-004",
+    "url": "https://www.stanleytools.co.uk/product/1-12-004/stanley-no-4-smoothing-bench-plane",
+    "note": "current equivalent; the page lists retailers",
+    "fit": "No. 4 Bailey Smoothing Bench Plane"
+   },
+   {
+    "type": "direct",
+    "vendor": "Trading Depot (UK)",
+    "sku": "STA112004",
+    "url": "https://www.tradingdepot.co.uk/stanley-tools-no-4-smoothing-plane-2in-sta112004",
+    "note": "current 1-12-004",
+    "fit": "Cutter width: 2 inch"
+   }
+  ]
+ },
+ "defaults": {
+  "material": "cast iron",
+  "color": "#5e4332"
+ },
+ "table_source": "S3",
+ "parts": [
+  {
+   "id": "A01",
+   "name": "Double plane iron (iron + cap iron)",
+   "callout": "1",
+   "kind": "assembly",
+   "sources": [
+    "S2",
+    "S4"
+   ],
+   "basis": "documented",
+   "basis_note": "50 mm width from S2",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Highland Woodworking (Hock)",
+     "sku": "122608",
+     "url": "https://highlandwoodworking.com/products/hockplaneiron1-34hc",
+     "note": "Hock A2 2 in iron with chipbreaker; not for 2009+ Sweetheart planes",
+     "fit": "2\" inch - No. 4"
+    }
+   ]
+  },
+  {
+   "id": "P002",
+   "name": "Plane iron (cutter)",
+   "callout": "2",
+   "parent": "A01",
+   "sources": [
+    "S2"
+   ],
+   "material": "chrome carbon steel",
+   "color": "#8d9094",
+   "dims": {
+    "x": 129,
+    "y": 50,
+    "z": 129,
+    "source": "S2",
+    "confidence": 0.7
+   },
+   "basis": "documented",
+   "basis_note": "50 mm width from S2; length (180 mm) estimated; dims are its extent lying on the 45 degree bed",
+   "notes": "Bevel not modelled; slot and keyhole schematic.",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Stanley (official page)",
+     "sku": "0-12-313",
+     "url": "https://www.stanleytools.co.uk/product/0-12-313/stanley-bench-plane-iron-blade-50mm-2in",
+     "note": "50 mm replacement iron",
+     "fit": "(no.4 Bailey)"
+    },
+    {
+     "type": "direct",
+     "vendor": "UK Planet Tools",
+     "sku": "0-12-313",
+     "url": "https://www.ukplanettools.co.uk/stanley-sta012313-single-plane-iron-2inch-0-12-313.html",
+     "fit": "No.4 Bailey"
+    },
+    {
+     "type": "direct",
+     "vendor": "Rapid Electronics (UK)",
+     "sku": "0-12-313",
+     "url": "https://www.rapidonline.com/stanley-0-12-313-single-plane-iron-2in-84-6705",
+     "fit": "112004"
+    },
+    {
+     "type": "direct",
+     "vendor": "Highland Woodworking (Hock)",
+     "sku": "122542",
+     "url": "https://highlandwoodworking.com/products/hockplaneiron1-34hc",
+     "note": "Hock A2 2 in iron only",
+     "fit": "2\" inch - No. 4"
+    }
+   ]
+  },
+  {
+   "id": "P003",
+   "name": "Plane iron cap (chipbreaker)",
+   "callout": "3",
+   "parent": "A01",
+   "sources": [
+    "S4"
+   ],
+   "material": "steel",
+   "color": "#5e4332",
+   "basis": "scaled",
+   "basis_note": "Same width as the iron; length scaled from the photo",
+   "notes": "Modelled flat; the real cap is curved at the front.",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Highland Woodworking (Hock)",
+     "sku": "122608",
+     "url": "https://highlandwoodworking.com/products/hockplaneiron1-34hc",
+     "note": "sold with a Hock iron",
+     "fit": "2\" inch - No. 4"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Stanley No. 4 plane cap iron chipbreaker 2 inch",
+     "url": "https://www.google.com/search?q=Stanley+No.+4+plane+cap+iron+chipbreaker+2+inch"
+    }
+   ]
+  },
+  {
+   "id": "P004",
+   "name": "Plane iron cap screw",
+   "callout": "4",
+   "kind": "fastener",
+   "parent": "A01",
+   "sources": [
+    "S4"
+   ],
+   "material": "steel",
+   "color": "#8d9094",
+   "basis": "estimated",
+   "basis_note": "Hidden under the iron; sized to the slot",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Stanley plane iron cap screw No. 4",
+     "url": "https://www.google.com/search?q=Stanley+plane+iron+cap+screw+No.+4"
+    }
+   ]
+  },
+  {
+   "id": "P005",
+   "name": "Lever cap",
+   "callout": "5",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "material": "chrome-plated steel",
+   "color": "#c9ccd0",
+   "basis": "scaled",
+   "basis_note": "Outline scaled from the photo at the documented length",
+   "notes": "Cam lever simplified to a block; keyhole slot schematic.",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Stanley No. 4 plane lever cap replacement",
+     "url": "https://www.google.com/search?q=Stanley+No.+4+plane+lever+cap+replacement"
+    }
+   ]
+  },
+  {
+   "id": "P006",
+   "name": "Lever cap screw",
+   "callout": "6",
+   "kind": "fastener",
+   "sources": [
+    "S4"
+   ],
+   "material": "steel",
+   "color": "#8d9094",
+   "basis": "scaled",
+   "basis_note": "Head seen through the lever cap in the photo",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Rapid Electronics (UK) — Faithfull",
+     "sku": "FAIPLANE4LV",
+     "url": "https://www.rapidonline.com/faithfull-faiplane4lv-lever-cap-adjuster-nut-screws-for-no-4-5-planes-95-8004",
+     "note": "Faithfull spares kit, \"Lever Cap Adjuster Nut & Screws for No 4 & 5 Planes\" (contents from title only)",
+     "fit": "No 4"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Stanley No. 4 plane lever cap screw",
+     "url": "https://www.google.com/search?q=Stanley+No.+4+plane+lever+cap+screw"
+    }
+   ]
+  },
+  {
+   "id": "A07",
+   "name": "Frog complete",
+   "callout": "7",
+   "kind": "assembly",
+   "sources": [
+    "S3"
+   ],
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Stanley No. 4 plane frog complete",
+     "url": "https://www.google.com/search?q=Stanley+No.+4+plane+frog+complete"
+    }
+   ]
+  },
+  {
+   "id": "P007",
+   "name": "Frog",
+   "parent": "A07",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "basis": "scaled",
+   "basis_note": "Bed angle 45 degrees; size scaled from the photo",
+   "notes": "Casting simplified to a bed plate, foot and stud boss.",
+   "sold_in": [
+    "A07"
+   ],
+   "order": []
+  },
+  {
+   "id": "P008",
+   "name": "\"Y\" adjusting lever",
+   "callout": "8",
+   "parent": "A07",
+   "sources": [
+    "S3"
+   ],
+   "material": "steel",
+   "color": "#8d9094",
+   "basis": "estimated",
+   "basis_note": "Hidden behind the frog; layout from the usual Bailey design",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Stanley No. 4 plane Y adjusting lever",
+     "url": "https://www.google.com/search?q=Stanley+No.+4+plane+Y+adjusting+lever"
+    }
+   ]
+  },
+  {
+   "id": "P009",
+   "name": "Depth adjusting nut",
+   "callout": "9",
+   "parent": "A07",
+   "sources": [
+    "S4"
+   ],
+   "material": "brass",
+   "color": "#b5a67a",
+   "basis": "scaled",
+   "basis_note": "Wheel diameter scaled from the photo",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Rapid Electronics (UK) — Faithfull",
+     "sku": "FAIPLANE4LV",
+     "url": "https://www.rapidonline.com/faithfull-faiplane4lv-lever-cap-adjuster-nut-screws-for-no-4-5-planes-95-8004",
+     "note": "Faithfull spares kit, \"Lever Cap Adjuster Nut & Screws for No 4 & 5 Planes\" (contents from title only)",
+     "fit": "No 4"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Stanley No. 4 plane brass depth adjusting nut",
+     "url": "https://www.google.com/search?q=Stanley+No.+4+plane+brass+depth+adjusting+nut"
+    }
+   ]
+  },
+  {
+   "id": "P010",
+   "name": "Lateral adjusting lever",
+   "callout": "10",
+   "parent": "A07",
+   "sources": [
+    "S4"
+   ],
+   "material": "steel",
+   "color": "#c9ccd0",
+   "basis": "scaled",
+   "basis_note": "Thumb tab seen above the iron in the photo; pivot estimated",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Stanley No. 4 plane lateral adjusting lever",
+     "url": "https://www.google.com/search?q=Stanley+No.+4+plane+lateral+adjusting+lever"
+    }
+   ]
+  },
+  {
+   "id": "P011",
+   "name": "Frog screw",
+   "callout": "11",
+   "qty": 2,
+   "kind": "fastener",
+   "sources": [
+    "S3"
+   ],
+   "material": "steel",
+   "color": "#8d9094",
+   "basis": "estimated",
+   "basis_note": "Hidden; sized to the frog foot",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Stanley No. 4 plane frog screws",
+     "url": "https://www.google.com/search?q=Stanley+No.+4+plane+frog+screws"
+    }
+   ]
+  },
+  {
+   "id": "P012",
+   "name": "Handle (tote)",
+   "callout": "12",
+   "sources": [
+    "S3",
+    "S4"
+   ],
+   "material": "wood",
+   "color": "#6b4a33",
+   "basis": "scaled",
+   "basis_note": "Profile scaled from the photo at the documented length",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Highland Woodworking",
+     "sku": "105014",
+     "url": "https://highlandwoodworking.com/products/rosewoodplanehandleset",
+     "note": "beech knob + tote set; may need fitting; knob screw sold separately",
+     "fit": "#4 through #8"
+    },
+    {
+     "type": "direct",
+     "vendor": "Tay Tools (Crown)",
+     "sku": "CT117",
+     "url": "https://taytools.com/crown-tools-stanley-plane-knob-and-tote-set",
+     "note": "knob + tote set; one buyer found the tote too tall for a No. 4",
+     "fit": "#4, 4-1/2"
+    }
+   ]
+  },
+  {
+   "id": "P013",
+   "name": "Knob",
+   "callout": "13",
+   "sources": [
+    "S4"
+   ],
+   "material": "wood",
+   "color": "#6b4a33",
+   "basis": "scaled",
+   "basis_note": "Profile scaled from the photo at the documented length",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Highland Woodworking",
+     "sku": "105014",
+     "url": "https://highlandwoodworking.com/products/rosewoodplanehandleset",
+     "note": "beech knob + tote set; may need fitting; knob screw sold separately",
+     "fit": "#4 through #8"
+    },
+    {
+     "type": "direct",
+     "vendor": "Tay Tools (Crown)",
+     "sku": "CT117",
+     "url": "https://taytools.com/crown-tools-stanley-plane-knob-and-tote-set",
+     "note": "knob + tote set; one buyer found the tote too tall for a No. 4",
+     "fit": "#4, 4-1/2"
+    }
+   ]
+  },
+  {
+   "id": "P014",
+   "name": "Handle bolt and nut",
+   "callout": "14",
+   "kind": "fastener",
+   "sources": [
+    "S4"
+   ],
+   "material": "steel + brass",
+   "color": "#b5a67a",
+   "basis": "estimated",
+   "basis_note": "Hidden inside the tote",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Stanley plane tote bolt and brass nut No. 4",
+     "url": "https://www.google.com/search?q=Stanley+plane+tote+bolt+and+brass+nut+No.+4"
+    }
+   ]
+  },
+  {
+   "id": "P015",
+   "name": "Knob bolt and nut",
+   "callout": "15",
+   "kind": "fastener",
+   "sources": [
+    "S4"
+   ],
+   "material": "steel + brass",
+   "color": "#b5a67a",
+   "basis": "scaled",
+   "basis_note": "Nut seen on top of the knob in the photo",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Stanley plane knob bolt and brass nut",
+     "url": "https://www.google.com/search?q=Stanley+plane+knob+bolt+and+brass+nut"
+    }
+   ]
+  },
+  {
+   "id": "P017",
+   "name": "Bottom (body)",
+   "callout": "17",
+   "sources": [
+    "S1",
+    "S4"
+   ],
+   "dims": {
+    "x": 248,
+    "y": 60,
+    "z": 40,
+    "source": "S1",
+    "confidence": 0.6
+   },
+   "basis": "documented",
+   "basis_note": "9-3/4 in length from S1; width and side heights scaled from the photo",
+   "notes": "No separate listing; a new body means a new plane.",
+   "order": []
+  }
+ ]
+}

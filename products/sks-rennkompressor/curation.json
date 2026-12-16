@@ -1,0 +1,387 @@
+{
+ "product": {
+  "brand": "SKS",
+  "model": "Rennkompressor",
+  "name": "SKS Rennkompressor floor pump (orange, gauge in the foot)",
+  "order": [
+   {
+    "type": "direct",
+    "vendor": "bike-components (DE)",
+    "sku": "10062",
+    "url": "https://www.bike-components.de/de/SKS/Rennkompressor-Standpumpe-mit-E-V-A-Kopf-p18203/",
+    "fit": "Rennkompressor",
+    "note": "E.V.A.-head version 10062 (S6 JSON-LD mpn); the photo does not show the hose end, so the head variant (10062 E.V.A. / 10063 MV Easy / 10065 brass nipple) is not confirmed"
+   }
+  ]
+ },
+ "defaults": {
+  "material": "steel",
+  "color": "#9a9da1"
+ },
+ "table_source": [
+  "S13",
+  "S1",
+  "S27"
+ ],
+ "search_order": true,
+ "notes": "No exploded view or parts list from SKS was found (sks-germany.com answers 403; blog link 404). Part numbers are SKS manufacturer numbers (mpn) that retailers publish per spare part on their product pages (schema.org JSON-LD + visible 'Manufacturer number'). There are no callout numbers. Sizes: Cycling Weekly review (S22: barrel ~54 cm, handle 25 cm wide, gauge 5 cm, footprint 35 x 7 cm, folded base 7 x 13 cm), retailer specs (S4 cap 30 mm, S5 handle 250 mm, S26 cup 30 mm, S27 gauge 5 x 2.5 cm), the rest scaled from the photo (S23) or estimated.",
+ "parts": [
+  {
+   "id": "P001",
+   "name": "Foot casting with gauge pod",
+   "sources": [
+    "S22",
+    "S23"
+   ],
+   "material": "cast iron",
+   "color": "#1e1e1e",
+   "basis": "scaled",
+   "basis_note": "Cast iron (S22); 100 x 70 mm block (folded base 7 x 13 cm in S22 incl. folded feet), socket and gauge pod scaled from the photo",
+   "order": []
+  },
+  {
+   "id": "P002",
+   "name": "Fold-out foot loop (chromed wire)",
+   "qty": 2,
+   "sources": [
+    "S22",
+    "S23"
+   ],
+   "material": "steel",
+   "color": "#c9cbcd",
+   "dims": {
+    "x": 125,
+    "y": 60,
+    "z": 6,
+    "source": "S22",
+    "confidence": 0.5
+   },
+   "basis": "scaled",
+   "basis_note": "Span 35 cm across both feet (S22) -> 125 mm each beyond the 100 mm casting; width/wire size scaled from the photo; drawn as a flat frame, not round wire",
+   "notes": "No spare-part number found for the wire loops",
+   "order": []
+  },
+  {
+   "id": "P003",
+   "name": "Foot tread (Ersatz-Trittfläche)",
+   "qty": 2,
+   "part_number": "10226",
+   "sources": [
+    "S3"
+   ],
+   "material": "plastic",
+   "color": "#262626",
+   "basis": "scaled",
+   "basis_note": "Number from S3 (JSON-LD mpn 10226, EAN 4002556286231); ribbed pad scaled from the photo (6 ribs visible)",
+   "notes": "Sold singly (S3 Lieferumfang '1 x Ersatz-Trittfläche'); the pump has two",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "bike-components (DE)",
+     "sku": "10226",
+     "url": "https://www.bike-components.de/de/SKS/Ersatz-Trittflaeche-fuer-Rennkompressor-Standpumpe-p62694/",
+     "fit": "Rennkompressor"
+    }
+   ]
+  },
+  {
+   "id": "P004",
+   "name": "Pressure gauge 16 bar / 230 psi (Manometer)",
+   "part_number": "10143",
+   "sources": [
+    "S24",
+    "S27",
+    "S22"
+   ],
+   "material": "steel",
+   "color": "#d9d9d6",
+   "dims": {
+    "x": 50,
+    "y": 50,
+    "z": 25,
+    "source": "S27",
+    "confidence": 0.8
+   },
+   "basis": "documented",
+   "basis_note": "Ø 5 cm x 2.5 cm (S27), '5cm across' (S22)",
+   "notes": "Same mpn 10143 at bike-components (S24, E.V.A. pump; 'Aktuell nicht lieferbar') and Mantel (S27, in stock). S25 also lists mpn 10143 with another EAN (4002556117252) and is no longer stocked.",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Mantel (NL/AT)",
+     "sku": "10143",
+     "url": "https://www.mantel.com/at/sks-gauge-16-bar230-psi-rennkompressor",
+     "fit": "Rennkompressor"
+    },
+    {
+     "type": "direct",
+     "vendor": "bike-components (DE)",
+     "sku": "10143",
+     "url": "https://www.bike-components.de/de/SKS/Manometer-fuer-Rennkompressor-Standpumpe-p62690/",
+     "fit": "Rennkompressor"
+    }
+   ]
+  },
+  {
+   "id": "P005",
+   "name": "Barrel (steel tube, orange)",
+   "sources": [
+    "S22",
+    "S26",
+    "S23"
+   ],
+   "material": "steel",
+   "color": "#f0821e",
+   "dims": {
+    "x": 32,
+    "y": 32,
+    "z": 540,
+    "source": "S22",
+    "confidence": 0.5
+   },
+   "basis": "scaled",
+   "basis_note": "Length ~54 cm (S22 'barrel measuring around the 54cm mark'); bore 30 mm from the 30 mm cup seal (S26); 1 mm wall estimated",
+   "notes": "Not sold separately as far as found",
+   "order": []
+  },
+  {
+   "id": "P006",
+   "name": "Barrel top cap with rod guide (Verschraubung)",
+   "part_number": "10175",
+   "sources": [
+    "S4",
+    "S23"
+   ],
+   "material": "aluminium",
+   "color": "#1b1b1b",
+   "basis": "scaled",
+   "basis_note": "S4: aluminium, 'Durchmesser 30 mm'. In the photo the knurled cap is clearly wider than the 32 mm barrel, so 30 mm is read as the thread/bore size; outer Ø 40 mm and the cone are scaled from the photo",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "bike-components (DE)",
+     "sku": "10175",
+     "url": "https://www.bike-components.de/de/SKS/Verschraubung-fuer-Rennkompressor-Standpumpe-p62692/",
+     "fit": "Rennkompressor"
+    }
+   ]
+  },
+  {
+   "id": "P007",
+   "name": "Piston rod (steel)",
+   "sources": [
+    "S22",
+    "S23"
+   ],
+   "material": "steel",
+   "color": "#d4d6d8",
+   "basis": "estimated",
+   "basis_note": "Steel shaft (S22); Ø 8 mm and M8 top thread estimated",
+   "order": []
+  },
+  {
+   "id": "P008",
+   "name": "Piston washer",
+   "sources": [],
+   "material": "steel",
+   "color": "#6d6f72",
+   "basis": "estimated",
+   "basis_note": "Backing disc under the cup seal; not shown in any source, estimated",
+   "order": []
+  },
+  {
+   "id": "P009",
+   "name": "Piston cup seal 30 mm (Gummitopfmanschette)",
+   "part_number": "11687",
+   "sources": [
+    "S26"
+   ],
+   "material": "rubber",
+   "color": "#3a3a3a",
+   "dims": {
+    "x": 30,
+    "y": 30,
+    "z": 18,
+    "source": "S26",
+    "confidence": 0.6
+   },
+   "basis": "documented",
+   "basis_note": "Ø 30 mm (S26); height estimated",
+   "notes": "S26 says it fits SKS floor pumps 'mit entsprechendem Kolbendurchmesser' (Rennkompressor named in its text); currently not deliverable there",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "bike-components (DE)",
+     "sku": "11687",
+     "url": "https://www.bike-components.de/de/SKS/Gummitopfmanschette-30mm-p220526/",
+     "fit": "Rennkompressor"
+    }
+   ]
+  },
+  {
+   "id": "A01",
+   "name": "Handle mounting set (Griff-Befestigungsset: spring, nut, acorn nut, 2 handle plates)",
+   "kind": "assembly",
+   "part_number": "0000008983",
+   "sources": [
+    "S2"
+   ],
+   "basis": "documented",
+   "basis_note": "Contents from S2 Lieferumfang: 1 x Feder, 1 x Mutter, 1 x Hutmutter, 2 x Unterlegplatten für Griff",
+   "notes": "S2's JSON-LD gives mpn '0000008983'. A search-engine snippet for the same page said 'Herstellernummer 10200'; that snippet is not in the fetched page, so the fetched value is used. Treat as uncertain.",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "bike-components (DE)",
+     "sku": "0000008983",
+     "url": "https://www.bike-components.de/de/SKS/Griff-Befestigungsset-fuer-Rennkompressor-Standpumpe-p62693/",
+     "fit": "Rennkompressor"
+    }
+   ]
+  },
+  {
+   "id": "P011",
+   "name": "Return spring (Feder)",
+   "parent": "A01",
+   "sold_in": [
+    "A01"
+   ],
+   "sources": [
+    "S2",
+    "S23"
+   ],
+   "material": "spring steel",
+   "color": "#c4c6c8",
+   "basis": "scaled",
+   "basis_note": "Visible on the rod above the cap in the photo; coil size scaled",
+   "order": []
+  },
+  {
+   "id": "P012",
+   "name": "Nut (Mutter) under the handle",
+   "kind": "fastener",
+   "parent": "A01",
+   "sold_in": [
+    "A01"
+   ],
+   "sources": [
+    "S2"
+   ],
+   "material": "steel",
+   "color": "#c4c6c8",
+   "basis": "estimated",
+   "basis_note": "M8 hex nut assumed (rod Ø 8 mm estimated)",
+   "order": []
+  },
+  {
+   "id": "P013",
+   "name": "Acorn nut (Hutmutter)",
+   "kind": "fastener",
+   "parent": "A01",
+   "sold_in": [
+    "A01"
+   ],
+   "sources": [
+    "S2",
+    "S23"
+   ],
+   "material": "steel",
+   "color": "#d8dadc",
+   "basis": "estimated",
+   "basis_note": "Visible on top of the handle in the photo; M8 DIN 1587 proportions assumed",
+   "order": []
+  },
+  {
+   "id": "P014",
+   "name": "Handle plate (Unterlegplatte für Griff)",
+   "qty": 2,
+   "parent": "A01",
+   "sold_in": [
+    "A01"
+   ],
+   "sources": [
+    "S2",
+    "S23"
+   ],
+   "material": "steel",
+   "color": "#d0d2d4",
+   "basis": "scaled",
+   "basis_note": "Chromed bracket around the handle centre in the photo; one above and one below the handle",
+   "order": []
+  },
+  {
+   "id": "P015",
+   "name": "Wooden handle (Ersatz-Holzgriff), black",
+   "part_number": "10157",
+   "sources": [
+    "S5",
+    "S22",
+    "S23"
+   ],
+   "material": "wood",
+   "color": "#161616",
+   "dims": {
+    "x": 250,
+    "y": 32,
+    "z": 32,
+    "source": "S5",
+    "confidence": 0.8
+   },
+   "basis": "documented",
+   "basis_note": "Length 250 mm (S5 '...mit einer Länge von 250 mm'; S22 'handle at 25cm'); grip diameter scaled from the photo",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "bike-components (DE)",
+     "sku": "10157",
+     "url": "https://www.bike-components.de/de/SKS/SKS-Ersatz-Holzgriff-fuer-Rennkompressor-Standpumpe-p62691/",
+     "fit": "Rennkompressor"
+    }
+   ]
+  },
+  {
+   "id": "P016",
+   "name": "Check valve set (Rückschlagset) / hose outlet",
+   "part_number": "10199",
+   "sources": [
+    "S1",
+    "S13",
+    "S12",
+    "S23"
+   ],
+   "material": "brass",
+   "color": "#c9a44c",
+   "basis": "scaled",
+   "basis_note": "Brass outlet low on the barrel in the photo; drawn as one hex fitting + nipple. The set's insides (valve, seal) are not documented",
+   "notes": "mpn 10199 + EAN 4002556121402 on S1 and S13; S12 (Hollandbikeshop) shows the same EAN but lists its own code 490463 as mpn",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "bike-components (DE)",
+     "sku": "10199",
+     "url": "https://www.bike-components.de/de/SKS/Rueckschlagset-fuer-Rennkompressor-p31189/",
+     "fit": "Rennkompressor"
+    },
+    {
+     "type": "direct",
+     "vendor": "Bike-Discount (DE)",
+     "sku": "10199",
+     "url": "https://www.bike-discount.de/en/sks-germany-check-valve-set",
+     "fit": "SKS Racing compressor"
+    }
+   ]
+  },
+  {
+   "id": "P017",
+   "name": "Pump hose (head not shown)",
+   "sources": [
+    "S23"
+   ],
+   "material": "rubber",
+   "color": "#202020",
+   "basis": "estimated",
+   "basis_note": "Ø 8 mm hose, loop scaled loosely from the photo. The hose end with the valve head is off-frame in the photo; spare hoses exist (fahrrad.de) but those pages answered 429 and bike24 403, so no number is recorded",
+   "order": []
+  }
+ ]
+}

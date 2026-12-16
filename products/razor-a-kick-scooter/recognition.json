@@ -1,0 +1,13 @@
+{
+ "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Razor_Scooter.JPG/1280px-Razor_Scooter.JPG",
+ "photo_credit": "Orgullomoore, CC BY-SA 3.0 / GFDL, Wikimedia Commons (File:Razor Scooter.JPG)",
+ "category": "kick scooter",
+ "brand": "Razor",
+ "model": "A",
+ "model_candidates": ["A2", "A Kick Scooter"],
+ "visible_text": ["Razor"],
+ "languages": [],
+ "confidence": 0.7,
+ "confirmed": true,
+ "notes": "From the photo: silver/clear-anodised aluminium folding kick scooter on grass against a fence, side view. 'Razor' printed in a black oval on the deck. Narrow flat aluminium deck, two small clear/amber urethane inline wheels (~98 mm class), rear spring-steel fender brake above the rear wheel, folding mechanism at the front of the deck (round plate with a lever/pin), headset tube with a quick-release clamp collar, a single straight steering tube with a second clamp collar about halfway up (height adjust), T-bar with black foam grips. No wheelie bar is visible behind the rear wheel and the front has no suspension, which fits the classic Razor A (or A2, which adds a wheelie bar). The brand is printed and certain; the model is not printed, so A vs A2 vs a later Razor A-series variant is a judgement from the shape (0.7). Confirmed by the coordinator brief (a Razor A-style kick scooter)."
+}

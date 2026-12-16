@@ -1,0 +1,17 @@
+{
+ "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Stalen_Stanley_blokschaaf_no.4_met_schaafbeitel_en_keerbeitel_voor_het_plat_en_glad_schaven_van_vlak_hout%2C_objectnr_76512-19.JPG/1280px-Stalen_Stanley_blokschaaf_no.4_met_schaafbeitel_en_keerbeitel_voor_het_plat_en_glad_schaven_van_vlak_hout%2C_objectnr_76512-19.JPG",
+ "photo_credit": "Museum Rotterdam (object 76512-19), CC BY-SA 3.0, Wikimedia Commons",
+ "category": "bench plane",
+ "brand": "Stanley",
+ "model": "No. 4",
+ "model_candidates": [
+  "1-12-004",
+  "No. 4 Bailey"
+ ],
+ "visible_text": [
+  "STANLEY"
+ ],
+ "confidence": 0.9,
+ "confirmed": false,
+ "notes": "STANLEY is on the lever cap; the museum record names it a No. 4. Bailey pattern (frog, Y-lever, depth wheel, lateral lever all visible). Exact type/year unknown; sizes taken from the current 1-12-004, which has the same Bailey pattern."
+}

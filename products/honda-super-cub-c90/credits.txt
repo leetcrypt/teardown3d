@@ -1,0 +1,5 @@
+Photo: File:Honda C90.jpg
+URL: https://commons.wikimedia.org/wiki/File:Honda_C90.jpg
+Author: The Otaku Ben 64 (Commons user)
+Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+Used as: input photo for stage 01 (the original is 500 x 375 px, so no thumbnail exists; fetched as the original)

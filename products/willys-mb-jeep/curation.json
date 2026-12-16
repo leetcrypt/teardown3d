@@ -1,0 +1,719 @@
+{
+ "product": {
+  "brand": "Willys",
+  "model": "MB",
+  "name": "Willys MB / Ford GPW 1/4-ton 4x4 truck (WWII jeep), subassembly level",
+  "order": []
+ },
+ "defaults": {
+  "material": "steel",
+  "color": "#4b5320"
+ },
+ "table_source": [
+  "S4"
+ ],
+ "table_fit": [
+  "Willys"
+ ],
+ "search_order": true,
+ "notes": "Vehicle at subassembly level: one solid per major assembly. Part numbers are Willys (WO-) numbers read from page renders of ORD 9 SNL G-503 (S4, archive.org; its text layer holds the item names but not the number columns), Ford (FM-GPW-) equivalents in notes. Overall dims from TM 9-803 data (S1 p11: wheelbase 80 in, width 62 in, height top down 52 in, track 49 in, tires 6.00-16, wheels 16 x 4.50, ground clearance 8 3/4 in) and Wikipedia (S6: length 132 in; the TM's length figure is garbled in the S1 OCR). Spring data from TM 9-1803B (S3 p99). Model coordinates: x forward, y left, z up, rear axle at x=0, ground z=0.",
+ "parts": [
+  {
+   "id": "A01",
+   "name": "Frame assembly (side rails, crossmembers, brackets)",
+   "part_number": "WO-A-1142",
+   "qty": 1,
+   "sources": [
+    "S4#p158",
+    "S4#p157"
+   ],
+   "material": "steel",
+   "color": "#2f3424",
+   "basis": "estimated",
+   "basis_note": "Frame layout from SNL G-503 fig. 15-1 (S4 p157); rail spacing and section estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-5005 (same SNL G-503 row). SNL: 'FRAME assembly (Willys only)'; includes braces, brackets, cups, reinforcements, retainers, tubes, attaching parts.",
+   "kind": "assembly"
+  },
+  {
+   "id": "P001",
+   "name": "Frame side rail (channel)",
+   "part_number": null,
+   "qty": 2,
+   "sources": [
+    "S4#p157",
+    "S1#p11"
+   ],
+   "material": "steel",
+   "color": "#2f3424",
+   "basis": "scaled",
+   "basis_note": "Length set by wheelbase 80 in and the spring eye positions (S1 p11, S3 p99); 2 x 4.5 in channel, 30 in between centre lines: estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "No separate number: the rails are only supplied inside the frame assembly.",
+   "parent": "A01"
+  },
+  {
+   "id": "P002",
+   "name": "Front cross tube (Willys tubular front crossmember)",
+   "part_number": "WO-1203",
+   "qty": 1,
+   "sources": [
+    "S4#p159",
+    "S4#p158"
+   ],
+   "material": "steel",
+   "color": "#2f3424",
+   "basis": "estimated",
+   "basis_note": "Ø3 in tube estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-5019 (same SNL G-503 row). SNL lists 'TUBE, cross, frame, front (Willys only)'; Ford used a channel 'MEMBER, cross, frame, front (Ford only)' FM-GPW-5019 (p158). The photo does not show which; modelled as the Willys tube.",
+   "parent": "A01"
+  },
+  {
+   "id": "P003",
+   "name": "Intermediate front crossmember (engine front support)",
+   "part_number": "WO-A-5127",
+   "qty": 1,
+   "sources": [
+    "S4#p158"
+   ],
+   "material": "steel",
+   "color": "#2f3424",
+   "basis": "estimated",
+   "basis_note": "Box section and position estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-5025 (same SNL G-503 row).",
+   "parent": "A01"
+  },
+  {
+   "id": "P004",
+   "name": "Centre crossmember (transfer case skid)",
+   "part_number": "WO-A-1150",
+   "qty": 1,
+   "sources": [
+    "S4#p158"
+   ],
+   "material": "steel",
+   "color": "#2f3424",
+   "basis": "estimated",
+   "basis_note": "Dropped centre under the transfer case estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-5028 (same SNL G-503 row).",
+   "parent": "A01"
+  },
+  {
+   "id": "P005",
+   "name": "Rear crossmember",
+   "part_number": "WO-A-547",
+   "qty": 1,
+   "sources": [
+    "S4#p159"
+   ],
+   "material": "steel",
+   "color": "#2f3424",
+   "basis": "estimated",
+   "basis_note": "Channel size estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-5035 (same SNL G-503 row).",
+   "parent": "A01"
+  },
+  {
+   "id": "P006",
+   "name": "Front axle w/brakes, drums and hubs (Spicer 25, closed knuckles)",
+   "part_number": "WO-A-6029",
+   "qty": 1,
+   "sources": [
+    "S4#p122",
+    "S3",
+    "S1#p11"
+   ],
+   "material": "steel",
+   "color": "#3a3f2c",
+   "basis": "scaled",
+   "basis_note": "Track 49 in and ground clearance 8 3/4 in (S1 p11) set the hub positions and the diff bottom; housing sizes estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-3001 (same SNL G-503 row). Willys number for the axle with brakes, drums and hubs when Tracta or Bendix joints are supplied; Rzeppa/Bendix/Tracta variants have their own numbers (WO-A-5498/5499/6470). Differential offset to the right, as on the real axle; offset amount estimated."
+  },
+  {
+   "id": "P007",
+   "name": "Rear axle w/brakes, drums and hubs (Spicer 23-2)",
+   "part_number": "WO-A-5500",
+   "qty": 1,
+   "sources": [
+    "S4#p131",
+    "S1#p11"
+   ],
+   "material": "steel",
+   "color": "#3a3f2c",
+   "basis": "scaled",
+   "basis_note": "Track 49 in, ground clearance 8 3/4 in (S1 p11); housing sizes estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-4001 (same SNL G-503 row). SNL: 'AXLE, rear, w/BRAKES, DRUMS and HUBS, assembly (issue until stock exhausted)'. Bare axle (4.88 ratio, Willys only) is WO-A-445."
+  },
+  {
+   "id": "P008",
+   "name": "Front spring, left (8 leaves)",
+   "part_number": "WO-A-612",
+   "qty": 1,
+   "sources": [
+    "S4#p161",
+    "S3#p99"
+   ],
+   "material": "steel",
+   "color": "#2a2a2a",
+   "basis": "documented",
+   "basis_note": "36 1/4 in eye centres, 1 3/4 in wide, 8 leaves, rear eye 18 1/8 in from the centre bolt (S3 p99); leaf lengths 36 1/4, 36 1/4, 30, 26, 23, 18, 14, 10 in (S4 p161). Leaf thickness 1/4 in estimated; drawn flat (no camber)",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-5311 (same SNL G-503 row).",
+   "dims": {
+    "x": 921,
+    "y": 44.5,
+    "z": 70,
+    "source": "S3#p99",
+    "confidence": 0.8
+   }
+  },
+  {
+   "id": "P009",
+   "name": "Front spring, right (8 leaves)",
+   "part_number": "WO-A-613",
+   "qty": 1,
+   "sources": [
+    "S4#p161",
+    "S3#p99"
+   ],
+   "material": "steel",
+   "color": "#2a2a2a",
+   "basis": "documented",
+   "basis_note": "Same geometry as the left spring (S3 p99, S4 p161); the right one carries a lighter load",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-5310 (same SNL G-503 row).",
+   "dims": {
+    "x": 921,
+    "y": 44.5,
+    "z": 70,
+    "source": "S3#p99",
+    "confidence": 0.8
+   }
+  },
+  {
+   "id": "P010",
+   "name": "Rear spring (9 leaves)",
+   "part_number": "WO-A-614",
+   "qty": 2,
+   "sources": [
+    "S4#p163",
+    "S4#p161",
+    "S3#p99"
+   ],
+   "material": "steel",
+   "color": "#2a2a2a",
+   "basis": "documented",
+   "basis_note": "42 in, 1 3/4 in wide, 9 leaves, eye to centre bolt 21 in (S3 p99); leaf lengths 42, 42, 36, 32, 28, 23, 19, 15, 11 in (S4 p161, p163). Leaf thickness 1/4 in estimated; drawn flat",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-5560 (same SNL G-503 row).",
+   "dims": {
+    "x": 1067,
+    "y": 44.5,
+    "z": 76,
+    "source": "S3#p99",
+    "confidence": 0.8
+   }
+  },
+  {
+   "id": "P011",
+   "name": "Wheel, combat split rim 16 x 4.50",
+   "part_number": "WO-A-5467",
+   "qty": 5,
+   "sources": [
+    "S4#p148",
+    "S1#p11"
+   ],
+   "material": "steel",
+   "color": "#4b5320",
+   "basis": "documented",
+   "basis_note": "16 x 4.50 E combat wheel (S1 p11, S4 p148); disc offset and rim section estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-1015 (same SNL G-503 row). Five per vehicle: four road wheels plus the spare on the rear panel. The split-rim halves (WO-A-5468 / WO-A-5549) are not modelled separately.",
+   "dims": {
+    "x": 406,
+    "y": 114,
+    "z": 406,
+    "source": "S1#p11",
+    "confidence": 0.7
+   }
+  },
+  {
+   "id": "P012",
+   "name": "Tire 6.00-16 mud and snow, 6 ply",
+   "part_number": null,
+   "qty": 5,
+   "sources": [
+    "S1#p11"
+   ],
+   "material": "rubber",
+   "color": "#1c1c1c",
+   "basis": "documented",
+   "basis_note": "Nominal 6.00-16: 16 in bead + 2 x 6 in section = 28 in OD, 6 in wide (size from S1 p11); tread pattern not modelled",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Tires are not in the SNL G-503 parts list (supplied under separate tire nomenclature), so no number.",
+   "dims": {
+    "x": 711,
+    "y": 152,
+    "z": 711,
+    "source": "S1#p11",
+    "confidence": 0.6
+   }
+  },
+  {
+   "id": "P013",
+   "name": "Engine assembly, Willys 'Go Devil' L134 (with clutch, flywheel housing, accessories)",
+   "part_number": "WO-A-5497",
+   "qty": 1,
+   "sources": [
+    "S4#p19",
+    "S2",
+    "S6"
+   ],
+   "material": "steel",
+   "color": "#556b2f",
+   "basis": "estimated",
+   "basis_note": "Block, head, oil pan, bell housing, fan, manifold and generator as simple solids sized to fit the bay; sizes estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-6005 (same SNL G-503 row). SNL: 'ENGINE assembly (includes CLUTCH, FLYWHEEL HOUSING, and all units ready to run)'. The power plant incl. transmission and transfer is WO-A-5338 / FM-GPW-6002."
+  },
+  {
+   "id": "P014",
+   "name": "Transmission w/gearshift lever, 3-speed (Warner T-84)",
+   "part_number": "WO-A-1145",
+   "qty": 1,
+   "sources": [
+    "S4#p108",
+    "S3"
+   ],
+   "material": "steel",
+   "color": "#5a5a4f",
+   "basis": "estimated",
+   "basis_note": "Case sized to fit; gearshift lever omitted (it would pass through the floor); sizes estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-7000 (same SNL G-503 row). SNL: 'TRANSMISSION, w/gearshift LEVER, assembly (WG-ASI-T-84-J) (issue until stock exhausted)'; the Willys-only WO-A-7596 replaced it."
+  },
+  {
+   "id": "P015",
+   "name": "Transfer case assembly, 2-speed (Spicer 18)",
+   "part_number": "WO-A-1195",
+   "qty": 1,
+   "sources": [
+    "S4#p114",
+    "S3"
+   ],
+   "material": "steel",
+   "color": "#5a5a4f",
+   "basis": "estimated",
+   "basis_note": "Offset to the right so both outputs line up with the offset differentials; sizes estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-7700 (same SNL G-503 row)."
+  },
+  {
+   "id": "P016",
+   "name": "Front propeller shaft (tube assembly)",
+   "part_number": "WO-A-1428",
+   "qty": 1,
+   "sources": [
+    "S4#p122"
+   ],
+   "material": "steel",
+   "color": "#2f3424",
+   "basis": "estimated",
+   "basis_note": "Straight shaft between the transfer front output and the front pinion; Ø2 in and joints simplified (estimated)",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-3370 (same SNL G-503 row). SNL item is 'TUBE, front, propeller shaft, assembly'; universal joints not modelled."
+  },
+  {
+   "id": "P017",
+   "name": "Rear propeller shaft (tube assembly)",
+   "part_number": "WO-A-1429",
+   "qty": 1,
+   "sources": [
+    "S4#p122"
+   ],
+   "material": "steel",
+   "color": "#2f3424",
+   "basis": "estimated",
+   "basis_note": "Straight shaft; Ø2 in estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-4605 (same SNL G-503 row). SNL: 'TUBE, rear, propeller shaft, assembly (issue until stock exhausted)'."
+  },
+  {
+   "id": "P018",
+   "name": "Radiator core w/tank and shroud",
+   "part_number": "WO-A-1214",
+   "qty": 1,
+   "sources": [
+    "S4#p72"
+   ],
+   "material": "steel",
+   "color": "#3b3b33",
+   "basis": "estimated",
+   "basis_note": "Core size estimated (fits behind the grille)",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-8005 (same SNL G-503 row)."
+  },
+  {
+   "id": "P019",
+   "name": "Radiator guard (9-slot stamped grille)",
+   "part_number": "WO-A-3615",
+   "qty": 1,
+   "sources": [
+    "S4#p180",
+    "S4#p181"
+   ],
+   "material": "steel",
+   "color": "#4b5320",
+   "basis": "scaled",
+   "basis_note": "Nine vertical slots and two headlamp openings as in S4 fig. 21-1 (p181) and the photo; outline scaled from the photo",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-8307 (same SNL G-503 row). SNL: 'GUARD, radiator, assembly (after Willys serial 125809)'. Earlier Willys trucks used the welded slat 'FRAME, radiator guard' WO-A-2858."
+  },
+  {
+   "id": "P020",
+   "name": "Headlight (sealed beam, in the grille)",
+   "part_number": null,
+   "qty": 2,
+   "sources": [
+    "S4#p181"
+   ],
+   "material": "steel",
+   "color": "#d9d9cf",
+   "basis": "estimated",
+   "basis_note": "Ø7 in lamp estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "No number taken: the legend reading 'LAMP assembly WO-A-6142' (S4 fig. A) was only seen in OCR text, not checked on the page."
+  },
+  {
+   "id": "P021",
+   "name": "Hood assembly",
+   "part_number": "WO-A-3225",
+   "qty": 1,
+   "sources": [
+    "S4#p168",
+    "S1#p11"
+   ],
+   "material": "steel",
+   "color": "#4b5320",
+   "basis": "scaled",
+   "basis_note": "Flat hood with side skirts; length from cowl to grille fitted to the bay, width scaled from the photo",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-16610 (same SNL G-503 row). SNL: 'HOOD assembly (after Willys serial 103545)'; earlier hood WO-A-2836. Star and 'U.S.A. 20120544' are stencils on the real one (not modelled)."
+  },
+  {
+   "id": "P022",
+   "name": "Front fender, left, w/splasher",
+   "part_number": "WO-A-2942",
+   "qty": 1,
+   "sources": [
+    "S4#p167",
+    "S1#p11"
+   ],
+   "material": "steel",
+   "color": "#4b5320",
+   "basis": "scaled",
+   "basis_note": "Flat-top fender; outer edge at the 62 in overall width (S1 p11), the rest scaled from the photo",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-16006 (same SNL G-503 row)."
+  },
+  {
+   "id": "P023",
+   "name": "Front fender, right, w/splasher",
+   "part_number": "WO-A-2943",
+   "qty": 1,
+   "sources": [
+    "S4#p167",
+    "S1#p11"
+   ],
+   "material": "steel",
+   "color": "#4b5320",
+   "basis": "scaled",
+   "basis_note": "Mirror of the left fender (62 in overall width, S1 p11)",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FN-GPW-16005 (same SNL G-503 row). The SNL prints the Ford number as 'FN-GPW-16005' (sic)."
+  },
+  {
+   "id": "P024",
+   "name": "Front bumper bar (channel)",
+   "part_number": "WO-A-1117",
+   "qty": 1,
+   "sources": [
+    "S4#p180"
+   ],
+   "material": "steel",
+   "color": "#4b5320",
+   "basis": "scaled",
+   "basis_note": "Width scaled from the photo; channel section estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-17750 (same SNL G-503 row). Unit markings '5A-X' / 'HQ-3' on the photo's bumper are stencils."
+  },
+  {
+   "id": "P025",
+   "name": "Rear bumperette",
+   "part_number": "WO-A-1157",
+   "qty": 2,
+   "sources": [
+    "S4#p180"
+   ],
+   "material": "steel",
+   "color": "#4b5320",
+   "basis": "estimated",
+   "basis_note": "Size estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-17775 (same SNL G-503 row)."
+  },
+  {
+   "id": "P026",
+   "name": "Body assembly (tub: floor, sides, rear panel, dash, cowl, wheel houses)",
+   "part_number": "WO-A-12237",
+   "qty": 1,
+   "sources": [
+    "S4#p168",
+    "S1#p11",
+    "S6"
+   ],
+   "material": "steel",
+   "color": "#4b5320",
+   "basis": "scaled",
+   "basis_note": "Beltline and width scaled from the photo and the 62 in overall width (S1 p11); one sheet-metal shell, 3 mm panels",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "SNL 'BODY assembly' includes bows, braces, brackets, clamps, glove compartment, floors, panels, seats etc.; here the seats, tank and windshield are separate parts. The Ford number on that row is not legible enough in S4 to record."
+  },
+  {
+   "id": "A02",
+   "name": "Windshield assembly",
+   "part_number": "WO-A-3210",
+   "qty": 1,
+   "sources": [
+    "S4#p178"
+   ],
+   "material": "steel",
+   "color": "#4b5320",
+   "basis": "estimated",
+   "basis_note": "Height set by the 52 in top-down overall height (S1 p11)",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-1103010 (same SNL G-503 row). SNL: 'WINDSHIELD assembly (after Willys serial 103545)', includes arms, brackets, clamps, glass, attaching parts.",
+   "kind": "assembly"
+  },
+  {
+   "id": "P027",
+   "name": "Windshield frame, lower",
+   "part_number": "WO-A-2246",
+   "qty": 1,
+   "sources": [
+    "S4#p178"
+   ],
+   "material": "steel",
+   "color": "#4b5320",
+   "basis": "scaled",
+   "basis_note": "Width scaled from the photo; section estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-1103030 (same SNL G-503 row).",
+   "parent": "A02"
+  },
+  {
+   "id": "P028",
+   "name": "Windshield frame w/glass (upper, two panes)",
+   "part_number": "WO-A-2226",
+   "qty": 1,
+   "sources": [
+    "S4#p178",
+    "S1#p11"
+   ],
+   "material": "steel",
+   "color": "#4b5320",
+   "basis": "scaled",
+   "basis_note": "Top at 52 in above ground (S1 p11 'Height, over-all - top down 52 in'); pane split scaled from the photo",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GP-1103014 (same SNL G-503 row). Glass (WO-A-2478, 2 per vehicle) is merged into this solid.",
+   "parent": "A02"
+  },
+  {
+   "id": "P029",
+   "name": "Steering wheel",
+   "part_number": "WO-A-6858",
+   "qty": 1,
+   "sources": [
+    "S4#p155"
+   ],
+   "material": "hard rubber over steel",
+   "color": "#1f1f1f",
+   "basis": "estimated",
+   "basis_note": "17 in diameter, 3 spokes: estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-3600-A3 (same SNL G-503 row)."
+  },
+  {
+   "id": "P030",
+   "name": "Steering column and gear (Ross cam and lever)",
+   "part_number": "WO-A-1239",
+   "qty": 1,
+   "sources": [
+    "S4#p155",
+    "S3"
+   ],
+   "material": "steel",
+   "color": "#2f3424",
+   "basis": "estimated",
+   "basis_note": "Column Ø2 in and gear housing estimated; gear sits outside the left frame rail",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Number read from the OCR text of the SNL top-view legend (fig. E 'GEAR, steering WO-A-1239'); not checked against the group 14 list page. Column runs through a hole in the dash, so it comes out along its own axis (TM 9-1803B slides the gear down through the floorboard)."
+  },
+  {
+   "id": "P031",
+   "name": "Driver seat (trimmed, front)",
+   "part_number": "WO-A-3107",
+   "qty": 1,
+   "sources": [
+    "S4#p174"
+   ],
+   "material": "canvas over steel frame",
+   "color": "#55583c",
+   "basis": "estimated",
+   "basis_note": "Size estimated; sits on the fuel tank as on the real truck",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-1160016-B (same SNL G-503 row)."
+  },
+  {
+   "id": "P032",
+   "name": "Passenger seat (front, with frame)",
+   "part_number": null,
+   "qty": 1,
+   "sources": [
+    "S4#p174"
+   ],
+   "material": "canvas over steel frame",
+   "color": "#55583c",
+   "basis": "estimated",
+   "basis_note": "Size estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "SNL p174 lists one 'SEAT, trimmed, front' row; the passenger seat number was not found, so none is given."
+  },
+  {
+   "id": "P033",
+   "name": "Rear seat (trimmed)",
+   "part_number": "WO-A-3108",
+   "qty": 1,
+   "sources": [
+    "S4#p174"
+   ],
+   "material": "canvas over steel frame",
+   "color": "#55583c",
+   "basis": "estimated",
+   "basis_note": "Spans the wheel houses; size estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-1160026 (same SNL G-503 row)."
+  },
+  {
+   "id": "P034",
+   "name": "Fuel tank (under the driver seat)",
+   "part_number": "WO-A-6618",
+   "qty": 1,
+   "sources": [
+    "S4#p52",
+    "S1#p13"
+   ],
+   "material": "steel",
+   "color": "#4b5320",
+   "basis": "scaled",
+   "basis_note": "Volume = 15 gal (S1 p13 'Fuel tank capacity 15 gal'); 600 x 460 x 200 mm footprint estimated to hold it",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-9002-B (same SNL G-503 row).",
+   "dims": {
+    "x": 600,
+    "y": 460,
+    "z": 200,
+    "source": "S1#p13",
+    "confidence": 0.4
+   }
+  },
+  {
+   "id": "P035",
+   "name": "Spare gasoline can bracket",
+   "part_number": "WO-A-4123",
+   "qty": 1,
+   "sources": [
+    "S4#p179"
+   ],
+   "material": "steel",
+   "color": "#4b5320",
+   "basis": "estimated",
+   "basis_note": "Shelf + back plate; size estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-1140330 (same SNL G-503 row). SNL 1817A: 'BRACKET, spare gas line can assembly'; the straps WO-A-4127 / WO-A-4128 are not modelled."
+  },
+  {
+   "id": "P036",
+   "name": "Jerrycan, 5 US gal (20 L)",
+   "part_number": null,
+   "qty": 1,
+   "sources": [],
+   "material": "steel",
+   "color": "#4b5320",
+   "basis": "estimated",
+   "basis_note": "Capacity 20 L; 470 x 350 x 158 mm outline estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "A Quartermaster item, not in the vehicle's SNL, so no number."
+  },
+  {
+   "id": "P037",
+   "name": "Pintle hook",
+   "part_number": "WO-A-593",
+   "qty": 1,
+   "sources": [
+    "S4#p159"
+   ],
+   "material": "steel",
+   "color": "#2f3424",
+   "basis": "estimated",
+   "basis_note": "Size estimated",
+   "shape_hint": "custom",
+   "order": [],
+   "notes": "Ford GPW equivalent FM-GPW-5182 (same SNL G-503 row). SNL: 'HOOK, pintle (HLH-T-60-B)'."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Weber_bbq_in_HDR_%283757801996%29.jpg/1280px-Weber_bbq_in_HDR_%283757801996%29.jpg",
+ "photo_credit": "Sander van der Wel, \"Weber bbq in HDR\", CC BY-SA 2.0, Wikimedia Commons",
+ "category": "charcoal kettle grill",
+ "brand": "Weber",
+ "model": "Original Kettle",
+ "model_candidates": [
+  "741001",
+  "One-Touch Silver",
+  "Original Kettle 57cm"
+ ],
+ "visible_text": [
+  "WEBER"
+ ],
+ "confidence": 0.85,
+ "confirmed": false,
+ "notes": "Kettle shape, One-Touch ash pan, triangle leg support and two wheels identify a Weber 22\" (57 cm) Original Kettle / One-Touch Silver. The lid handle is the pre-2015 bar type, so the pre-2015 handle parts are used. The size is not printed; 22\" assumed from the leg and wheel proportions (the 18\" model has the same layout). Modelled on US model 741001's parts list."
+}

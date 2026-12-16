@@ -1,0 +1,12 @@
+{
+ "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/SHIMANO_Acera_RD-M360-SGS.jpg/1280px-SHIMANO_Acera_RD-M360-SGS.jpg",
+ "photo_credit": "Petar Milošević, CC BY-SA 4.0, Wikimedia Commons (File:SHIMANO Acera RD-M360-SGS.jpg)",
+ "category": "bicycle rear derailleur",
+ "brand": "Shimano",
+ "model": "RD-M360",
+ "model_candidates": ["RD-M360-SGS", "RD-M360-L", "RD-M390", "RD-M3000"],
+ "visible_text": ["SHIMANO", "Acera", "SIS INDEX"],
+ "confidence": 0.75,
+ "confirmed": true,
+ "notes": "From the photo: 'SHIMANO Acera' on the silver knuckle cover and 'SIS INDEX' on the outer cage plate; long (SGS) cage, non-Shadow top-normal design with exposed parallelogram and barrel adjuster at the B-knuckle. That narrows it to the Acera RD-M360 (7/8-speed) or the look-alike RD-M390 (9-speed); the photo alone can't tell them apart (0.75). The Commons file title states RD-M360-SGS (3x7/8 speed, 2018), so the user-hint step confirms RD-M360-SGS."
+}

@@ -1,0 +1,654 @@
+{
+ "product": {
+  "brand": "Weber",
+  "model": "Original Kettle 22\"",
+  "name": "Original Kettle 22\" (57 cm) charcoal grill, pre-2015 (parts per US model 741001)",
+  "order": [
+   {
+    "type": "direct",
+    "vendor": "Weber (official)",
+    "sku": "741001",
+    "url": "https://weber.com/US/en/grills/charcoal-grills/original-kettle/original-kettle-charcoal-grill-22/741001.html",
+    "fit": "Original Kettle",
+    "note": "complete grill (current model)"
+   }
+  ]
+ },
+ "defaults": {
+  "material": "steel",
+  "color": "#a9adb1"
+ },
+ "table_source": "S1",
+ "parts": [
+  {
+   "id": "P002",
+   "name": "Lid damper",
+   "callout": "2",
+   "part_number": "63070",
+   "sources": [
+    "S2"
+   ],
+   "basis": "scaled",
+   "basis_note": "Size and position scaled from the exploded view (S2); sold with rivet, washer and nut (callouts 1, 3, 4)",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Weber 63070 damper kit",
+     "url": "https://www.google.com/search?q=Weber+63070+damper+kit"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "63070"
+    }
+   ],
+   "material": "aluminium",
+   "color": "#c9ccd0"
+  },
+  {
+   "id": "P005",
+   "name": "Lid",
+   "callout": "5",
+   "part_number": "65174",
+   "sources": [
+    "S2",
+    "S5"
+   ],
+   "basis": "scaled",
+   "basis_note": "22.5 in width from S5; dome height = 39.5 in overall height minus bowl and handle (scaled)",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Weber 65174 lid 22.5",
+     "url": "https://www.google.com/search?q=Weber+65174+lid+22.5"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "65174"
+    }
+   ],
+   "dims": {
+    "x": 574,
+    "y": 574,
+    "z": 238,
+    "source": "S5",
+    "confidence": 0.6
+   },
+   "material": "porcelain-enamelled steel",
+   "color": "#1c1e21",
+   "notes": "65174 is the black lid; the photo's lid colour is hard to judge because of the HDR processing."
+  },
+  {
+   "id": "P006",
+   "name": "Cooking grate",
+   "callout": "6",
+   "part_number": "62889",
+   "sources": [
+    "S1",
+    "S6"
+   ],
+   "basis": "documented",
+   "basis_note": "21.5 in x 2 in (with handles) from S6",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Weber (official)",
+     "sku": "7435",
+     "url": "https://www.weber.com/US/en/parts/charcoal-parts/cooking-grate/7435.html",
+     "fit": "compatible with 22\" charcoal grills",
+     "note": "current replacement for 62889"
+    },
+    {
+     "type": "direct",
+     "vendor": "Abt",
+     "sku": "7435",
+     "url": "https://www.abt.com/Weber-Cooking-Grate-For-22.5-Grills-7435/p/62428.html",
+     "fit": "22.5\""
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "62889"
+    }
+   ],
+   "dims": {
+    "x": 546,
+    "y": 546,
+    "z": 51,
+    "source": "S6",
+    "confidence": 0.8
+   },
+   "material": "plated steel",
+   "color": "#a9adb1"
+  },
+  {
+   "id": "P007",
+   "name": "Charcoal grate",
+   "callout": "7",
+   "part_number": "65947",
+   "sources": [
+    "S1",
+    "S7"
+   ],
+   "basis": "documented",
+   "basis_note": "17 in x 0.4 in from S7",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Weber (official)",
+     "sku": "7441",
+     "url": "https://www.weber.com/US/en/parts--et--support/replacement-parts/charcoal-parts/7441.html",
+     "fit": "compatible with 22\" charcoal grills",
+     "note": "current replacement for 65947"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "65947"
+    }
+   ],
+   "dims": {
+    "x": 432,
+    "y": 432,
+    "z": 10.2,
+    "source": "S7",
+    "confidence": 0.8
+   },
+   "material": "steel",
+   "color": "#55585c"
+  },
+  {
+   "id": "P008",
+   "name": "One-Touch blades + shaft",
+   "callout": "8~11",
+   "part_number": "90993",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "basis": "estimated",
+   "basis_note": "Shape from the exploded view; sizes estimated",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Weber (official)",
+     "sku": "7444",
+     "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/7444.html",
+     "fit": "compatible with 22\" one-touch charcoal grills",
+     "note": "blades, control rod and hardware; replaces 90993"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "90993"
+    }
+   ],
+   "material": "aluminised steel",
+   "color": "#a9adb1"
+  },
+  {
+   "id": "P012",
+   "name": "Bowl",
+   "callout": "12",
+   "part_number": "65200",
+   "sources": [
+    "S2",
+    "S5"
+   ],
+   "basis": "scaled",
+   "basis_note": "22.5 in diameter from S5; depth and leg sockets scaled from the photo",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Weber 65200 bowl 22.5",
+     "url": "https://www.google.com/search?q=Weber+65200+bowl+22.5"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "65200"
+    }
+   ],
+   "material": "porcelain-enamelled steel",
+   "color": "#1c1e21",
+   "notes": "Includes the grate supports and leg sockets. 65200 is the black bowl."
+  },
+  {
+   "id": "P013",
+   "name": "Handle (lid and bowl)",
+   "callout": "13, 22",
+   "part_number": "80671",
+   "sources": [
+    "S1",
+    "S12"
+   ],
+   "basis": "documented",
+   "basis_note": "5.8 x 1.2 x 1.5 in from S12",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Weber (official)",
+     "sku": "80671",
+     "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/80671.html",
+     "fit": "compatible with charcoal models prior to 2015",
+     "note": "one handle + screws"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "80671"
+    }
+   ],
+   "dims": {
+    "x": 147,
+    "y": 30,
+    "z": 38,
+    "source": "S12",
+    "confidence": 0.8
+   },
+   "qty": 2,
+   "material": "glass-reinforced nylon",
+   "color": "#141414",
+   "notes": "Pre-2015 bar handle, as in the photo. Lids made after 2014 use 80672."
+  },
+  {
+   "id": "P014",
+   "name": "Bowl handle bracket",
+   "callout": "13",
+   "part_number": null,
+   "sources": [
+    "S2"
+   ],
+   "basis": "estimated",
+   "basis_note": "Heat-shield bracket; shape from the exploded view, size estimated",
+   "order": [],
+   "material": "steel",
+   "color": "#8d9196",
+   "notes": "No separate listing found."
+  },
+  {
+   "id": "P015",
+   "name": "One-Touch hub + control rod",
+   "callout": "14, 15",
+   "part_number": "90993",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "basis": "scaled",
+   "basis_note": "Rod length scaled from the exploded view",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Weber (official)",
+     "sku": "7444",
+     "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/7444.html",
+     "fit": "compatible with 22\" one-touch charcoal grills",
+     "note": "blades, control rod and hardware; replaces 90993"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "90993"
+    }
+   ],
+   "material": "steel",
+   "color": "#a9adb1"
+  },
+  {
+   "id": "P016",
+   "name": "Ash catcher",
+   "callout": "16",
+   "part_number": "80681",
+   "sources": [
+    "S1",
+    "S8"
+   ],
+   "basis": "documented",
+   "basis_note": "13.4 in x 2.5 in from S8",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Weber (official)",
+     "sku": "7407",
+     "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/7407.html",
+     "fit": "22 inch original kettle charcoal grill",
+     "note": "ash catcher + 3 clips; replaces 80681"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "80681"
+    }
+   ],
+   "dims": {
+    "x": 340,
+    "y": 340,
+    "z": 64,
+    "source": "S8",
+    "confidence": 0.8
+   },
+   "material": "aluminium",
+   "color": "#c9ccd0"
+  },
+  {
+   "id": "P017",
+   "name": "Ash catcher clip",
+   "callout": "17",
+   "part_number": "60701",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "basis": "estimated",
+   "basis_note": "Size estimated",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Weber (official)",
+     "sku": "7407",
+     "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/7407.html",
+     "fit": "22 inch original kettle charcoal grill",
+     "note": "ash catcher + 3 clips; replaces 80681"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "60701"
+    }
+   ],
+   "qty": 3,
+   "material": "steel",
+   "color": "#a9adb1"
+  },
+  {
+   "id": "P018",
+   "name": "Wheel leg",
+   "callout": "18",
+   "part_number": "65130",
+   "sources": [
+    "S1",
+    "S11"
+   ],
+   "basis": "scaled",
+   "basis_note": "1 in tube (S11); length scaled to the wheel axle",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Weber (official)",
+     "sku": "65130",
+     "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/65130.html",
+     "fit": "compatible with 18\" and 22\" kettles",
+     "note": "set of 3 legs + hardware"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "65130"
+    }
+   ],
+   "qty": 2,
+   "material": "aluminium",
+   "color": "#c9ccd0",
+   "notes": "Modelled at its mounting angle, so the bounding box is not checked against the tube size."
+  },
+  {
+   "id": "P019",
+   "name": "Front leg",
+   "callout": "19",
+   "part_number": "65130",
+   "sources": [
+    "S1",
+    "S11"
+   ],
+   "basis": "documented",
+   "basis_note": "1 in x 19.5 in from S11",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Weber (official)",
+     "sku": "65130",
+     "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/65130.html",
+     "fit": "compatible with 18\" and 22\" kettles",
+     "note": "set of 3 legs + hardware"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "65130"
+    }
+   ],
+   "material": "aluminium",
+   "color": "#c9ccd0",
+   "notes": "Modelled at its mounting angle, so the bounding box is not checked against the tube size."
+  },
+  {
+   "id": "P020",
+   "name": "Leg cap",
+   "callout": "20",
+   "part_number": "91732",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "basis": "estimated",
+   "basis_note": "Size estimated",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Weber (official)",
+     "sku": "91732",
+     "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/91732.html",
+     "fit": "compatible with 18\" and 22\" kettles",
+     "note": "3 hub caps, 1 leg cap, 3 spring clips"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "91732"
+    }
+   ],
+   "material": "plastic",
+   "color": "#141414"
+  },
+  {
+   "id": "P023",
+   "name": "Lid handle bracket",
+   "callout": "23",
+   "part_number": null,
+   "sources": [
+    "S2"
+   ],
+   "basis": "estimated",
+   "basis_note": "Heat-shield bracket; shape from the exploded view, size estimated",
+   "order": [],
+   "material": "steel",
+   "color": "#8d9196",
+   "notes": "No separate listing found."
+  },
+  {
+   "id": "P024",
+   "name": "Wheel",
+   "callout": "24",
+   "part_number": "65930",
+   "sources": [
+    "S1",
+    "S9"
+   ],
+   "basis": "documented",
+   "basis_note": "6 in x 1.5 in from S9",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Weber (official)",
+     "sku": "65930",
+     "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/65930.html",
+     "fit": "compatible with 18\" and 22\" kettles",
+     "note": "one wheel + two hub caps"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "65930"
+    }
+   ],
+   "dims": {
+    "x": 38,
+    "y": 152,
+    "z": 152,
+    "source": "S9",
+    "confidence": 0.8
+   },
+   "qty": 2,
+   "material": "plastic",
+   "color": "#202224"
+  },
+  {
+   "id": "P025",
+   "name": "Hub cap",
+   "callout": "25",
+   "part_number": "987101",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "basis": "estimated",
+   "basis_note": "Size estimated",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Weber (official)",
+     "sku": "91732",
+     "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/91732.html",
+     "fit": "compatible with 18\" and 22\" kettles",
+     "note": "3 hub caps, 1 leg cap, 3 spring clips"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "987101"
+    }
+   ],
+   "qty": 2,
+   "material": "plastic",
+   "color": "#2c2e31"
+  },
+  {
+   "id": "P026",
+   "name": "Triangle leg support",
+   "callout": "26",
+   "part_number": "80695",
+   "sources": [
+    "S1",
+    "S10"
+   ],
+   "basis": "documented",
+   "basis_note": "22.5 x 17.8 x 1 in from S10",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Weber (official)",
+     "sku": "80695",
+     "url": "https://www.weber.com/US/en/accessories/accessories-by-grill-type/charcoal-replacement-parts/80695.html",
+     "fit": "compatible with 22\" kettles"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "80695"
+    }
+   ],
+   "dims": {
+    "x": 572,
+    "y": 452,
+    "z": 25,
+    "source": "S10",
+    "confidence": 0.7
+   },
+   "material": "zinc-plated steel",
+   "color": "#b8bcc0"
+  },
+  {
+   "id": "P030",
+   "name": "Wheel axle",
+   "callout": "W",
+   "part_number": "91739",
+   "sources": [
+    "S1"
+   ],
+   "basis": "estimated",
+   "basis_note": "Size estimated; part of the hardware kit",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "Weber 91739 hardware Original Kettle",
+     "url": "https://www.google.com/search?q=Weber+91739+hardware+Original+Kettle"
+    },
+    {
+     "type": "phone",
+     "vendor": "Weber Customer Service (US)",
+     "tel": "+18004461071",
+     "source": "S3#p3",
+     "note": "number from the owner's guide; quote the part number",
+     "sku": "91739"
+    }
+   ],
+   "qty": 2,
+   "material": "steel",
+   "color": "#a9adb1"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+[
+ {
+  "sid": "S1",
+  "url": "https://pdf.lowes.com/productdocuments/99259e15-23c1-4e90-be87-beb421fe3502/61035194.pdf",
+  "title": "Wilton 28824 550P replacement parts and instructions (M-28824)",
+  "intent": "parts_diagram",
+  "query_id": "Q002"
+ },
+ {
+  "sid": "S2",
+  "url": "https://default.assets-generalfactory-prod.roccommercecloud.com/assets%2F315ff47877bcdca65d16e9d9e58de48d/Wilton_28824_Specification_Sheet.pdf",
+  "title": "Wilton 28824 550P spec sheet",
+  "intent": "datasheet",
+  "query_id": "Q005"
+ },
+ {
+  "sid": "S9",
+  "url": "https://wiltontools.com/media/akeneo_connector/asset_files/2/8/28806a_man_en_2b88.pdf",
+  "title": "Wilton 28806A manual (dead link, kept to exercise the 404 path)",
+  "intent": "service_manual",
+  "query_id": "Q001"
+ }
+]

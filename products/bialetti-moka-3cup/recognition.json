@@ -1,0 +1,15 @@
+{
+ "photo_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Moka_Express_Bialetti.png",
+ "photo_credit": "Bialetti Industrie, CC BY-SA 4.0, Wikimedia Commons",
+ "category": "moka pot",
+ "brand": "Bialetti",
+ "model": "Moka Express",
+ "visible_text": [
+  "BIALETTI",
+  "Moka Express",
+  "MADE IN ITALY"
+ ],
+ "confidence": 0.97,
+ "confirmed": false,
+ "notes": "Brand and model are printed on the body. The cup size is NOT printed; 3-cup assumed (the most common size, and the one with the fullest parts data)."
+}

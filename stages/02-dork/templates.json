@@ -1,0 +1,21 @@
+{"_doc": "{m} = model subject: distinctive codes alone, or '\"Brand\" (names) category' for generic names. {bm} = same with the brand added. {b} brand, {c} category. Intents schematic/fcc are gated in dork.py (power_class).",
+"model": [
+ ["service_manual", 1, "{m} filetype:pdf (\"service manual\" OR \"repair manual\" OR \"instruction manual\")"],
+ ["parts_diagram", 1, "{m} (\"parts list\" OR \"exploded view\" OR \"parts diagram\" OR \"replacement parts\")"],
+ ["parts_diagram", 2, "{bm} \"replacement parts\" \"part no\" filetype:pdf"],
+ ["cad", 2, "{m} (filetype:step OR filetype:stp OR filetype:igs OR filetype:stl)"],
+ ["cad", 3, "{m} (site:grabcad.com OR site:traceparts.com OR site:3dcontentcentral.com)"],
+ ["datasheet", 2, "{bm} (datasheet OR \"spec sheet\" OR dimensions OR drawing) filetype:pdf"],
+ ["schematic", 3, "{bm} (schematic OR \"wiring diagram\") filetype:pdf"],
+ ["teardown", 3, "{bm} (teardown OR disassembly OR rebuild)"],
+ ["fcc", 5, "site:fccid.io {bm}"],
+ ["patent", 4, "site:patents.google.com {b} {c}"]],
+"fallback": [
+ ["service_manual", 4, "{b} {c} filetype:pdf (\"service manual\" OR \"instruction manual\")"],
+ ["parts_diagram", 4, "{b} {c} (\"parts list\" OR \"exploded view\" OR \"replacement parts\")"],
+ ["datasheet", 4, "{b} {c} (datasheet OR dimensions OR drawing) filetype:pdf"],
+ ["cad", 4, "{b} {c} (filetype:step OR filetype:stp OR filetype:igs)"],
+ ["teardown", 4, "{b} {c} (teardown OR disassembly)"],
+ ["schematic", 5, "{b} {c} (schematic OR \"wiring diagram\") filetype:pdf"],
+ ["patent", 5, "site:patents.google.com {b} {c}"],
+ ["fcc", 5, "site:fccid.io {b} {c}"]]}

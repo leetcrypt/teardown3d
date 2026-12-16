@@ -1,0 +1,39 @@
+[
+ {
+  "sid": "S1",
+  "url": "https://www.sjscycles.com/Drawings/Shimano/Shimano_Acera_RD-M360_Tech_Doc.pdf",
+  "title": "Shimano EV-RD-M360-2808 exploded view + parts list (RD-M360-S/L SGS), mirrored by SJS Cycles",
+  "intent": "parts_diagram",
+  "query_id": "Q002"
+ },
+ {
+  "sid": "S2",
+  "url": "https://www.sjscycles.co.uk/derailleurs-rear/shimano-acera-rdm360-megarange-smart-cage-8-speed-rear-derailleur-black/",
+  "title": "SJS Cycles: Shimano Acera RD-M360 (spares table with Y-codes, weight 302 g)",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S3",
+  "url": "https://www.bike-discount.de/en/shimano-alivio-rd-m410-acera-rd-m360-pully-set",
+  "title": "Bike-Discount: Shimano Y5VP98050 pulley set for ALIVIO RD-M410 / ACERA RD-M360",
+  "intent": "datasheet",
+  "query_id": "Q002",
+  "as": "page"
+ },
+ {
+  "sid": "S4",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/SHIMANO_Acera_RD-M360-SGS.jpg/1280px-SHIMANO_Acera_RD-M360-SGS.jpg",
+  "title": "Photo: SHIMANO Acera RD-M360-SGS (Petar Milošević, CC BY-SA 4.0)",
+  "intent": "teardown",
+  "query_id": "Q008"
+ },
+ {
+  "sid": "S9",
+  "url": "https://velosiped.com/pdf/shimano_tech_docs/rd/ev-rd-m360-2808.pdf",
+  "title": "velosiped.com copy of EV-RD-M360-2808 (search hit; answers 403 to scripts)",
+  "intent": "parts_diagram",
+  "query_id": "Q002"
+ }
+]

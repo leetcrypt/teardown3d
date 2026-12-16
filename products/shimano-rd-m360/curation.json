@@ -1,0 +1,529 @@
+{
+ "product": {
+  "brand": "Shimano",
+  "model": "RD-M360-SGS",
+  "name": "Acera RD-M360 SGS 7/8-speed rear derailleur",
+  "order": [
+   {
+    "type": "direct",
+    "vendor": "SJS Cycles (UK)",
+    "sku": "RDM360L",
+    "url": "https://www.sjscycles.co.uk/derailleurs-rear/shimano-acera-rdm360-megarange-smart-cage-8-speed-rear-derailleur-black/",
+    "note": "black version (RD-M360-L); the photo shows the silver RD-M360-S",
+    "fit": "Shimano Acera RD-M360"
+   }
+  ]
+ },
+ "defaults": {
+  "material": "steel",
+  "color": "#9a9da1"
+ },
+ "table_source": "S1",
+ "search_order": true,
+ "parts": [
+  {
+   "id": "A01",
+   "name": "B-axle assembly",
+   "kind": "assembly",
+   "callout": "1",
+   "part_number": "Y5WP98010",
+   "sources": [
+    "S1#p1",
+    "S2"
+   ],
+   "basis": "estimated",
+   "basis_note": "Contents (axle, spring, stopper plate, seal, E-ring) read off the S1 drawing; sizes estimated",
+   "notes": "Shimano prints the code as 'Y-5WP 98010' in S1; written here without spaces/dash as retailers list it. Discontinued at S2."
+  },
+  {
+   "id": "P011",
+   "name": "B-axle (mounting bolt, M10x1)",
+   "parent": "A01",
+   "sources": [
+    "S1#p1",
+    "S4"
+   ],
+   "material": "steel",
+   "color": "#c4c6c8",
+   "sold_in": [
+    "A01"
+   ],
+   "basis": "estimated",
+   "basis_note": "M10x1 is the standard derailleur-hanger thread; length and 5 mm hex estimated",
+   "order": []
+  },
+  {
+   "id": "P012",
+   "name": "B-axle spring",
+   "parent": "A01",
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "spring steel",
+   "color": "#8e9196",
+   "sold_in": [
+    "A01"
+   ],
+   "basis": "estimated",
+   "basis_note": "Hidden inside the B-knuckle; coil count and size estimated",
+   "order": []
+  },
+  {
+   "id": "P013",
+   "name": "B-axle stopper plate",
+   "parent": "A01",
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "steel",
+   "color": "#9fa2a5",
+   "sold_in": [
+    "A01"
+   ],
+   "basis": "estimated",
+   "basis_note": "Shape from the S1 drawing; sizes estimated; tab layout simplified",
+   "order": []
+  },
+  {
+   "id": "P014",
+   "name": "B-axle E-ring",
+   "parent": "A01",
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "spring steel",
+   "color": "#7c7f84",
+   "sold_in": [
+    "A01"
+   ],
+   "basis": "estimated",
+   "basis_note": "From the S1 drawing; sized to the axle",
+   "order": []
+  },
+  {
+   "id": "P015",
+   "name": "B-axle seal ring",
+   "parent": "A01",
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "rubber",
+   "color": "#2b2b2b",
+   "sold_in": [
+    "A01"
+   ],
+   "basis": "estimated",
+   "basis_note": "From the S1 drawing; sized to the axle",
+   "order": []
+  },
+  {
+   "id": "P002",
+   "name": "B-tension adjusting screw (M4 x 12)",
+   "kind": "fastener",
+   "callout": "2",
+   "part_number": "Y5T822000",
+   "sources": [
+    "S1#p1",
+    "S2"
+   ],
+   "material": "steel",
+   "color": "#c4c6c8",
+   "shape_hint": "fastener:M4x12",
+   "dims": {
+    "x": 8,
+    "y": 8,
+    "z": 14.4,
+    "source": "S1",
+    "confidence": 0.6
+   },
+   "basis": "documented",
+   "basis_note": "M4 x 12 from S1; ISO 1580 pan head assumed",
+   "notes": "Shimano prints the code as 'Y-5T8 22000' in S1; written here without spaces/dash as retailers list it."
+  },
+  {
+   "id": "A03",
+   "name": "Stroke adjusting screws (M4 x 14.5) & plate",
+   "kind": "assembly",
+   "callout": "3",
+   "part_number": "Y5VP98020",
+   "sources": [
+    "S1#p1",
+    "S2"
+   ],
+   "basis": "documented",
+   "basis_note": "Screw size from S1",
+   "notes": "Shimano prints the code as 'Y-5VP 98020' in S1; written here without spaces/dash as retailers list it."
+  },
+  {
+   "id": "P031",
+   "name": "Stroke (limit) adjusting screw M4 x 14.5",
+   "kind": "fastener",
+   "qty": 2,
+   "parent": "A03",
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "steel",
+   "color": "#c4c6c8",
+   "shape_hint": "fastener:M4x14.5",
+   "dims": {
+    "x": 8,
+    "y": 8,
+    "z": 16.9,
+    "source": "S1",
+    "confidence": 0.6
+   },
+   "sold_in": [
+    "A03"
+   ],
+   "basis": "documented",
+   "basis_note": "M4 x 14.5 from S1; ISO 1580 pan head assumed; real screws are spring-loaded H/L screws",
+   "order": []
+  },
+  {
+   "id": "P032",
+   "name": "Stroke adjusting screw plate",
+   "parent": "A03",
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "steel",
+   "color": "#9fa2a5",
+   "sold_in": [
+    "A03"
+   ],
+   "basis": "estimated",
+   "basis_note": "Thin plate under the screw heads per S1; size estimated",
+   "order": []
+  },
+  {
+   "id": "A04",
+   "name": "Cable adjusting bolt unit",
+   "kind": "assembly",
+   "callout": "4",
+   "part_number": "Y5VP98030",
+   "sources": [
+    "S1#p1",
+    "S2"
+   ],
+   "basis": "scaled",
+   "basis_note": "Barrel length scaled from the photo (S4)",
+   "notes": "Shimano prints the code as 'Y-5VP 98030' in S1; written here without spaces/dash as retailers list it."
+  },
+  {
+   "id": "P041",
+   "name": "Cable adjusting barrel",
+   "parent": "A04",
+   "sources": [
+    "S1#p1",
+    "S4"
+   ],
+   "material": "plastic + steel",
+   "color": "#26272a",
+   "sold_in": [
+    "A04"
+   ],
+   "basis": "scaled",
+   "basis_note": "Scaled from the photo (chain pitch 12.7 mm as ruler)",
+   "order": []
+  },
+  {
+   "id": "P042",
+   "name": "Cable adjusting barrel spring",
+   "parent": "A04",
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "spring steel",
+   "color": "#8e9196",
+   "sold_in": [
+    "A04"
+   ],
+   "basis": "estimated",
+   "basis_note": "Small spring between barrel and knuckle per S1; size estimated",
+   "order": []
+  },
+  {
+   "id": "A05",
+   "name": "Cable fixing bolt unit",
+   "kind": "assembly",
+   "callout": "5",
+   "part_number": "Y5WG98010",
+   "sources": [
+    "S1#p1",
+    "S2"
+   ],
+   "basis": "estimated",
+   "basis_note": "M5 assumed (usual for Shimano cable anchors); not stated in S1",
+   "notes": "Shimano prints the code as 'Y-5WG 98010' in S1; written here without spaces/dash as retailers list it."
+  },
+  {
+   "id": "P051",
+   "name": "Cable fixing bolt",
+   "kind": "fastener",
+   "parent": "A05",
+   "sources": [
+    "S1#p1",
+    "S4"
+   ],
+   "material": "steel",
+   "color": "#c9cbcd",
+   "sold_in": [
+    "A05"
+   ],
+   "basis": "estimated",
+   "basis_note": "M5 assumed; seen end-on in the photo",
+   "order": []
+  },
+  {
+   "id": "P052",
+   "name": "Cable fixing plate",
+   "parent": "A05",
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "steel",
+   "color": "#b1b4b7",
+   "sold_in": [
+    "A05"
+   ],
+   "basis": "estimated",
+   "basis_note": "Grooved plate under the bolt per S1; simplified to a washer with a tab",
+   "order": []
+  },
+  {
+   "id": "P006",
+   "name": "Pulley bolt (M5 x 13.95)",
+   "kind": "fastener",
+   "qty": 2,
+   "callout": "6",
+   "part_number": "Y5WP98020",
+   "sources": [
+    "S1#p1",
+    "S2"
+   ],
+   "material": "steel",
+   "color": "#c9cbcd",
+   "shape_hint": "fastener:M5x13.95",
+   "dims": {
+    "x": 9,
+    "y": 9,
+    "z": 16.75,
+    "source": "S1",
+    "confidence": 0.6
+   },
+   "basis": "documented",
+   "basis_note": "M5 x 13.95 from S1 (sold as a pair); head estimated",
+   "notes": "Shimano prints the code as 'Y-5WP 98020' in S1; written here without spaces/dash as retailers list it."
+  },
+  {
+   "id": "A07",
+   "name": "Tension & guide pulley set",
+   "kind": "assembly",
+   "callout": "7",
+   "part_number": "Y5VP98050",
+   "sources": [
+    "S1#p1",
+    "S2",
+    "S3"
+   ],
+   "basis": "estimated",
+   "basis_note": "11-tooth pulleys assumed (usual for Acera); diameter from 11T x 12.7 mm pitch",
+   "notes": "Shimano prints the code as 'Y-5VP 98050' in S1; written here without spaces/dash as retailers list it. Still stocked; S2/S3 list it as identical to the RD-M410 set.",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "SJS Cycles (UK)",
+     "sku": "Y5VP98050",
+     "url": "https://www.sjscycles.co.uk/gear-spares/shimano-alivio-rdm410-tension-guide-pulley-unit-y5vp98050/",
+     "note": "listed under RD-M410; page lists the RD-M360 as an 'A' (identical part) match",
+     "fit": "Shimano Acera RD-M360"
+    },
+    {
+     "type": "direct",
+     "vendor": "Bike-Discount (DE)",
+     "sku": "Y5VP98050",
+     "url": "https://www.bike-discount.de/en/shimano-alivio-rd-m410-acera-rd-m360-pully-set",
+     "fit": "ACERA RD-M360"
+    }
+   ]
+  },
+  {
+   "id": "P071",
+   "name": "Guide pulley (upper)",
+   "parent": "A07",
+   "sources": [
+    "S1#p1",
+    "S4"
+   ],
+   "material": "plastic",
+   "color": "#232427",
+   "sold_in": [
+    "A07"
+   ],
+   "basis": "estimated",
+   "basis_note": "11T assumed; pitch diameter 45.1 mm follows from 12.7 mm chain pitch",
+   "order": []
+  },
+  {
+   "id": "P072",
+   "name": "Tension pulley (lower)",
+   "parent": "A07",
+   "sources": [
+    "S1#p1",
+    "S4"
+   ],
+   "material": "plastic",
+   "color": "#232427",
+   "sold_in": [
+    "A07"
+   ],
+   "basis": "estimated",
+   "basis_note": "11T assumed; matches the ~11 teeth visible in the photo",
+   "order": []
+  },
+  {
+   "id": "P073",
+   "name": "Pulley bushing",
+   "qty": 2,
+   "parent": "A07",
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "steel",
+   "color": "#b9bcbf",
+   "sold_in": [
+    "A07"
+   ],
+   "basis": "estimated",
+   "basis_note": "Bore fits the M5 pulley bolt; size estimated",
+   "order": []
+  },
+  {
+   "id": "P074",
+   "name": "Pulley dust cap",
+   "qty": 4,
+   "parent": "A07",
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "plastic",
+   "color": "#3a3b3e",
+   "sold_in": [
+    "A07"
+   ],
+   "basis": "estimated",
+   "basis_note": "Two per pulley per S1; size estimated",
+   "order": []
+  },
+  {
+   "id": "P008",
+   "name": "Inner (cage) plate",
+   "callout": "8",
+   "part_number": "Y5WP10000",
+   "sources": [
+    "S1#p1",
+    "S2"
+   ],
+   "material": "steel",
+   "color": "#a3a6a9",
+   "basis": "scaled",
+   "basis_note": "Pulley centres scaled from the photo; outline follows the S1 drawing",
+   "notes": "Shimano prints the code as 'Y-5WP 10000' in S1; written here without spaces/dash as retailers list it. Discontinued at S2."
+  },
+  {
+   "id": "P021",
+   "name": "B-knuckle (body)",
+   "sources": [
+    "S1#p1",
+    "S4"
+   ],
+   "material": "aluminium",
+   "color": "#1f2022",
+   "basis": "scaled",
+   "basis_note": "Scaled from the photo; internal shape guessed",
+   "notes": "Not sold separately; order the complete derailleur. Clevis shelves and barrel boss simplified.",
+   "order": []
+  },
+  {
+   "id": "P022",
+   "name": "Outer link",
+   "sources": [
+    "S4"
+   ],
+   "material": "steel",
+   "color": "#b48a3c",
+   "basis": "scaled",
+   "basis_note": "Gold-coloured link seen in the photo; length scaled",
+   "notes": "Not sold separately; order the complete derailleur. Modelled straight (real link is slanted).",
+   "order": []
+  },
+  {
+   "id": "P023",
+   "name": "Inner link",
+   "sources": [
+    "S4"
+   ],
+   "material": "steel",
+   "color": "#2a2b2d",
+   "basis": "estimated",
+   "basis_note": "Hidden behind the outer link; mirrors it",
+   "notes": "Not sold separately; order the complete derailleur.",
+   "order": []
+  },
+  {
+   "id": "P024",
+   "name": "Link pin",
+   "qty": 4,
+   "sources": [
+    "S4"
+   ],
+   "material": "steel",
+   "color": "#c4c6c8",
+   "basis": "estimated",
+   "basis_note": "Pin ends visible on the B-knuckle in the photo; diameter estimated",
+   "notes": "Not sold separately; order the complete derailleur.",
+   "order": []
+  },
+  {
+   "id": "P025",
+   "name": "P-knuckle with ACERA cover",
+   "sources": [
+    "S1#p1",
+    "S4"
+   ],
+   "material": "aluminium",
+   "color": "#b9bcbf",
+   "basis": "scaled",
+   "basis_note": "Cover outline scaled from the photo",
+   "notes": "Not sold separately; order the complete derailleur. Cage return spring inside it is not modelled.",
+   "order": []
+  },
+  {
+   "id": "P026",
+   "name": "Outer cage plate (SIS INDEX)",
+   "sources": [
+    "S4"
+   ],
+   "material": "steel",
+   "color": "#1b1c1e",
+   "basis": "scaled",
+   "basis_note": "Outline and pulley centres scaled from the photo (chain pitch as ruler)",
+   "notes": "Not sold separately; order the complete derailleur.",
+   "order": []
+  },
+  {
+   "id": "P027",
+   "name": "P-axle (cage pivot)",
+   "sources": [
+    "S4"
+   ],
+   "material": "steel",
+   "color": "#b9bcbf",
+   "basis": "estimated",
+   "basis_note": "Hidden under the cover; position inferred from the cage",
+   "notes": "Not sold separately; order the complete derailleur.",
+   "order": []
+  }
+ ]
+}

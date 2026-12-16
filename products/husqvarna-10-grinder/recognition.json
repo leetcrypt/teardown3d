@@ -1,0 +1,18 @@
+{
+ "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/1902_meat_grinder_number_10_by_Husqvarna_Vapenfabriks_AB_Sweden.jpg/1280px-1902_meat_grinder_number_10_by_Husqvarna_Vapenfabriks_AB_Sweden.jpg",
+ "photo_credit": "R. Henrik Nilsson, CC BY 4.0, Wikimedia Commons (File:1902 meat grinder number 10 by Husqvarna Vapenfabriks AB Sweden.jpg)",
+ "category": "meat grinder",
+ "brand": "HUSQVARNA",
+ "model": "No. 10",
+ "model_candidates": [
+  "nr 10",
+  "#10"
+ ],
+ "visible_text": [
+  "HUSQVARNA",
+  "10"
+ ],
+ "confidence": 0.85,
+ "confirmed": false,
+ "notes": "Vision: HUSQVARNA is cast along the barrel and 10 on the hopper neck, so brand and size are read, not guessed. #10 is a generic size class (about 2-1/8 in / 54 mm plate) shared by many makers; the number is a size, not a catalogue part number. Era/variant is NOT readable from the photo: the Commons uploader dates it 1902 (Husqvarna Vapenfabriks AB) and gives 34x32x12 cm and 4 kg, which is metadata, not vision. Hidden parts (auger, knife, plate) are assumed from the standard #10 pattern; the plate hole size is unknown. Ring nut, hopper, C-clamp foot with wing-screw clamp, crank with wooden handle and a crank nut are visible."
+}

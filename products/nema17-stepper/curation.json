@@ -1,0 +1,233 @@
+{
+ "product": {
+  "brand": "SOYO (representative)",
+  "model": "SY42STH47-1206A",
+  "name": "NEMA 17 hybrid stepper motor",
+  "order": [
+   {
+    "type": "direct",
+    "vendor": "Pololu",
+    "sku": "1200",
+    "url": "https://www.pololu.com/product/1200",
+    "note": "complete motor (the datasheet used here)",
+    "fit": "42×48mm"
+   }
+  ]
+ },
+ "defaults": {
+  "material": "steel",
+  "color": "#9a9da1"
+ },
+ "table_source": "S1",
+ "parts": [
+  {
+   "id": "P001",
+   "name": "Front end cap",
+   "callout": "1",
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "aluminium",
+   "color": "#c9ccce",
+   "dims": {
+    "x": 42.3,
+    "y": 42.3,
+    "z": 12,
+    "source": "S1",
+    "confidence": 0.8
+   },
+   "basis": "documented",
+   "basis_note": "42.3 square, 22 mm pilot, 31 mm hole spacing from S1; cap depth estimated",
+   "notes": "Not sold separately; order the complete motor."
+  },
+  {
+   "id": "P002",
+   "name": "Rear end cap",
+   "callout": "2",
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "aluminium",
+   "color": "#c9ccce",
+   "dims": {
+    "x": 42.3,
+    "y": 42.3,
+    "z": 10,
+    "source": "S1",
+    "confidence": 0.7
+   },
+   "basis": "documented",
+   "basis_note": "42.3 square from S1; depth estimated",
+   "notes": "Not sold separately; order the complete motor."
+  },
+  {
+   "id": "P003",
+   "name": "Stator lamination stack",
+   "callout": "3",
+   "sources": [
+    "S1#p1"
+   ],
+   "color": "#26282b",
+   "basis": "estimated",
+   "basis_note": "Outside from S1; poles and teeth typical",
+   "notes": "Not sold separately; order the complete motor."
+  },
+  {
+   "id": "P004",
+   "name": "Winding coil",
+   "callout": "4",
+   "sources": [
+    "S1#p1"
+   ],
+   "qty": 8,
+   "material": "copper",
+   "color": "#b8713a",
+   "basis": "estimated",
+   "basis_note": "Internal part; typical hybrid-stepper layout, not measured",
+   "notes": "Not sold separately; order the complete motor."
+  },
+  {
+   "id": "P005",
+   "name": "Rotor cup (50 teeth)",
+   "callout": "5",
+   "sources": [
+    "S1#p1"
+   ],
+   "qty": 2,
+   "color": "#7d8186",
+   "basis": "estimated",
+   "basis_note": "50 teeth follows from the 1.8 degree step in S1; diameter typical",
+   "notes": "Not sold separately; order the complete motor."
+  },
+  {
+   "id": "P006",
+   "name": "Rotor magnet",
+   "callout": "6",
+   "sources": [
+    "S1#p1"
+   ],
+   "material": "magnet",
+   "color": "#3a3c44",
+   "basis": "estimated",
+   "basis_note": "Internal part; typical hybrid-stepper layout, not measured",
+   "notes": "Not sold separately; order the complete motor."
+  },
+  {
+   "id": "P007",
+   "name": "Shaft",
+   "callout": "7",
+   "sources": [
+    "S1#p1"
+   ],
+   "color": "#d4d6d8",
+   "dims": {
+    "x": 5,
+    "y": 5,
+    "z": 68.8,
+    "source": "S1",
+    "confidence": 0.7
+   },
+   "basis": "documented",
+   "basis_note": "5 mm diameter, 24 mm out from S1; inner length estimated",
+   "notes": "Not sold separately; order the complete motor."
+  },
+  {
+   "id": "P008",
+   "name": "Ball bearing 625ZZ",
+   "callout": "8",
+   "sources": [
+    "S1#p1"
+   ],
+   "qty": 2,
+   "kind": "fastener",
+   "part_number": "625ZZ",
+   "color": "#c2c5c8",
+   "dims": {
+    "x": 16,
+    "y": 16,
+    "z": 5,
+    "source": "standard 625",
+    "confidence": 0.6
+   },
+   "basis": "estimated",
+   "basis_note": "625 (5x16x5) is the usual bearing for a 5 mm shaft; check yours",
+   "order": [
+    {
+     "type": "direct",
+     "vendor": "Olimex",
+     "sku": "625ZZ",
+     "url": "https://www.olimex.com/Products/Robot-CNC-Parts/Bearings/625ZZ/",
+     "fit": "ball bearing"
+    },
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "625ZZ bearing 5x16x5",
+     "url": "https://www.google.com/search?q=625ZZ+bearing+5x16x5"
+    }
+   ]
+  },
+  {
+   "id": "P009",
+   "name": "Wave washer",
+   "callout": "9",
+   "sources": [
+    "S1#p1"
+   ],
+   "basis": "estimated",
+   "basis_note": "Internal part; typical hybrid-stepper layout, not measured",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "wave washer 16mm bearing preload",
+     "url": "https://www.google.com/search?q=wave+washer+16mm+bearing+preload"
+    }
+   ]
+  },
+  {
+   "id": "P010",
+   "name": "Case screw M3x40",
+   "callout": "10",
+   "sources": [
+    "S1#p1"
+   ],
+   "qty": 4,
+   "kind": "fastener",
+   "part_number": null,
+   "shape_hint": "fastener:M3x40",
+   "color": "#8b8e92",
+   "dims": {
+    "x": 5.6,
+    "y": 5.6,
+    "z": 41.8,
+    "source": "ISO 1580",
+    "confidence": 0.5
+   },
+   "basis": "estimated",
+   "basis_note": "M3 from S1; length chosen to fit the 47 mm body",
+   "order": [
+    {
+     "type": "search",
+     "vendor": "Web search",
+     "sku": "M3x40 pan head machine screw",
+     "url": "https://www.google.com/search?q=M3x40+pan+head+machine+screw"
+    }
+   ]
+  },
+  {
+   "id": "P011",
+   "name": "Lead wires with grommet",
+   "callout": "11",
+   "sources": [
+    "S1#p1",
+    "S2"
+   ],
+   "material": "plastic",
+   "color": "#a33232",
+   "basis": "scaled",
+   "basis_note": "Shortened: S1 says 300 mm",
+   "notes": "Not sold separately; order the complete motor."
+  }
+ ]
+}

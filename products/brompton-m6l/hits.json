@@ -1,0 +1,265 @@
+[
+ {
+  "sid": "S1",
+  "url": "https://cdn.shopify.com/s/files/1/0678/1023/files/Brompton-Owners-Manual-English.pdf",
+  "title": "Brompton Owner's Manual (English, 2012 print, 16 pp; folding steps, torques, seat pillar options)",
+  "intent": "service_manual",
+  "query_id": "Q003",
+  "query_text": "Brompton owner's manual pdf dimensions"
+ },
+ {
+  "sid": "S2",
+  "url": "https://cdn.shopify.com/s/files/1/0678/1023/files/Brompton-Chain-Length-Chart-Data-Sheet.pdf",
+  "title": "Brompton Chain Length Chart data sheet (rev 25/10/2016): chain/sprocket/chainring/crankset/BB part numbers",
+  "intent": "parts_diagram",
+  "query_id": "Q005",
+  "query_text": "Brompton chainset 50T 170mm part number"
+ },
+ {
+  "sid": "S3",
+  "url": "https://cdn.shopify.com/s/files/1/0678/1023/files/Brompton-Hinge-Clamp-Plate-Data-Sheet-Curbside-Cycle.pdf",
+  "title": "Brompton data sheet ds-hcpl: hinge clamp plate",
+  "intent": "datasheet",
+  "query_id": "Q007",
+  "query_text": "Brompton hinge clamp plate part number"
+ },
+ {
+  "sid": "S4",
+  "url": "https://cdn.shopify.com/s/files/1/0678/1023/files/Brompton-Brake-Caliper-2018-Data-Sheet.pdf",
+  "title": "Brompton data sheet ds-brcal: 2018 brake caliper (fitting order, fork crown barrel nut)",
+  "intent": "datasheet",
+  "query_id": "Q007",
+  "query_text": "Brompton brake caliper part number"
+ },
+ {
+  "sid": "S5",
+  "url": "https://trade.brompton.com/Uploads/QPart/QPart-Datasheets/ds-ped.pdf",
+  "title": "Brompton trade data sheet ds-ped: folding pedal",
+  "intent": "datasheet",
+  "query_id": "Q007",
+  "query_text": "Brompton folding pedal left part number"
+ },
+ {
+  "sid": "S6",
+  "url": "https://www.brompton.com/p/678/hinge-clamp-plate-in-black",
+  "title": "Brompton shop: Hinge Clamp Plate in Black",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton hinge clamp plate part number"
+ },
+ {
+  "sid": "S7",
+  "url": "https://www.condorcycles.com/products/brompton-suspension-block",
+  "title": "Condor Cycles: Brompton suspension block (QSUSPB / 9040100 per search snippet)",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton suspension block part number"
+ },
+ {
+  "sid": "S8",
+  "url": "https://www.condorcycles.com/products/brompton-chain-tensioner-assembly",
+  "title": "Condor Cycles: Brompton chain tensioner assembly (QCTADR / 9023011 for 2/6-speed per search snippet)",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton chain tensioner assembly part number 2-speed 6-speed"
+ },
+ {
+  "sid": "S9",
+  "url": "https://www.condorcycles.com/products/brompton-telescopic-seat-post",
+  "title": "Condor Cycles: Brompton telescopic seat post (QSPTA[2] per search snippet)",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton seat pillar telescopic part number"
+ },
+ {
+  "sid": "S10",
+  "url": "https://www.perennialcycle.com/brompton-m-h-type-handlebar-2017.html",
+  "title": "Perennial Cycle: Brompton M/H Type Handlebar [2017 & newer] (QHB-M/H[2], 9003181/9003198 per snippet)",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton M type handlebar part number"
+ },
+ {
+  "sid": "S11",
+  "url": "https://www.condorcycles.com/products/brompton-complete-crankset-spider-type",
+  "title": "Condor Cycles: Brompton complete crankset, spider type",
+  "intent": "parts_diagram",
+  "query_id": "Q005",
+  "as": "page",
+  "query_text": "Brompton chainset 50T 170mm part number"
+ },
+ {
+  "sid": "S12",
+  "url": "https://condorcycles.com/products/brompton-rear-wheel-for-6-speed-including-fittings",
+  "title": "Condor Cycles: Brompton rear wheel for 6 speed incl. fittings (QRW3SS-BWR / 9025053 per snippet)",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page",
+  "query_text": "Brompton 6 speed rear wheel BWR hub part number"
+ },
+ {
+  "sid": "S13",
+  "url": "https://us.brompton.com/p/1617/brompton-bwr-hub-rear-for-6-speed",
+  "title": "Brompton US shop: BWR hub rear for 6 speed (Q101155 per snippet)",
+  "intent": "parts_diagram",
+  "query_id": "Q002",
+  "as": "page",
+  "query_text": "Brompton 6 speed rear wheel BWR hub part number"
+ },
+ {
+  "sid": "S14",
+  "url": "https://www.brompton.com/p/1558/rear-mudguard-stay-set-incl-roller-fittings-l-version",
+  "title": "Brompton shop: Rear mudguard stay set incl. roller + fittings, L version",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton mudguard part number"
+ },
+ {
+  "sid": "S15",
+  "url": "https://condorcycles.com/products/brompton-front-mudguard-blade-and-flap-2018-onwards",
+  "title": "Condor Cycles: Brompton front mudguard blade and flap 2018 onwards (QMGBL-F[2] per snippet)",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton mudguard part number"
+ },
+ {
+  "sid": "S16",
+  "url": "https://www.brompton.com/p/700/left-folding-pedal-in-black",
+  "title": "Brompton shop: Left folding pedal in black",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton folding pedal left part number"
+ },
+ {
+  "sid": "S17",
+  "url": "https://www.perennialcycle.com/brompton-hinge-clamp-plate-2961.html",
+  "title": "Perennial Cycle: Brompton hinge clamp plate",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton hinge clamp plate part number"
+ },
+ {
+  "sid": "S18",
+  "url": "https://be.brompton.com/support/knowledge/what-are-the-folded-dimensions-of-a-brompton",
+  "title": "Brompton support: folded dimensions (585 x 565 x 270 mm)",
+  "intent": "datasheet",
+  "query_id": "Q010",
+  "as": "page",
+  "query_text": "Brompton folded dimensions"
+ },
+ {
+  "sid": "S19",
+  "url": "https://www-4.collection.cooperhewitt.org/objects/823332049",
+  "title": "Cooper Hewitt collection record: Brompton folding bicycle (open L 147.3 cm per snippet)",
+  "intent": "datasheet",
+  "query_id": "Q010",
+  "as": "page",
+  "query_text": "Brompton classic unfolded dimensions length"
+ },
+ {
+  "sid": "S20",
+  "url": "https://www.cyclinguk.org/cycle/bike-test-compact-folding-bikes",
+  "title": "Cycling UK test Birdy vs Brompton S2L (170 mm 54T chainset, 32-349 tyres, 600x32 extended seatpost, S bar 540 mm)",
+  "intent": "teardown",
+  "query_id": "Q014",
+  "as": "page",
+  "query_text": "Brompton wheelbase folding bike"
+ },
+ {
+  "sid": "S21",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/0x-brompton-re.jpg/1280px-0x-brompton-re.jpg",
+  "title": "Photo: Brompton, drive side (Oxensepp, CC BY-SA 4.0), used for scaling (tyre OD 35-349 = reference)",
+  "intent": "teardown",
+  "query_id": "Q014"
+ },
+ {
+  "sid": "S22",
+  "url": "https://www.condorcycles.com/products/brompton-hinge-clamp-lever",
+  "title": "Condor Cycles: Brompton hinge clamp lever (QHCLEVA / 9040032 per snippet)",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton hinge clamp plate part number"
+ },
+ {
+  "sid": "S23",
+  "url": "https://dev.perennialcycle.com/brompton-brake-caliper-2018.html",
+  "title": "Perennial Cycle: Brompton brake caliper [2018+] (QBRCAL / 9006960 per snippet)",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton brake caliper part number"
+ },
+ {
+  "sid": "S24",
+  "url": "https://us.brompton.com/p/716/handlebar---m-and-h-type",
+  "title": "Brompton US shop: Handlebar - M and H Type",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton M type handlebar part number"
+ },
+ {
+  "sid": "S25",
+  "url": "https://www.brompton.com/p/1133/brompton-standard-suspension-block",
+  "title": "Brompton shop: Standard suspension block",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton suspension block part number"
+ },
+ {
+  "sid": "S26",
+  "url": "https://www.brompton.com/p/1016/chain-tensioner-complete-for-2-and-6-speed",
+  "title": "Brompton shop: Chain tensioner complete for 2 and 6 speed",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton chain tensioner assembly part number 2-speed 6-speed"
+ },
+ {
+  "sid": "S27",
+  "url": "https://us.brompton.com/p/640/rear-wheel-for-6-speed-in-silver",
+  "title": "Brompton US shop: Rear wheel for 6 speed in silver",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton 6 speed rear wheel BWR hub part number"
+ },
+ {
+  "sid": "S28",
+  "url": "https://www.brompton.com/p/731/crankset-50t-in-silver-spider-type",
+  "title": "Brompton shop: Crankset 50T in silver, spider type",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton chainset 50T 170mm part number"
+ },
+ {
+  "sid": "S29",
+  "url": "https://us.brompton.com/p/625/brake-caliper---front-or-rear-black-with-swiss-stop",
+  "title": "Brompton US shop: Brake caliper front or rear (black) with Swiss Stop",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton brake caliper part number"
+ },
+ {
+  "sid": "S30",
+  "url": "https://www.brompton.com/p/1040/handlebar-grips-100mm-m-h-type-pre-17-black",
+  "title": "Brompton shop: Handlebar grips 100mm M/H type pre-17 black",
+  "intent": "parts_diagram",
+  "query_id": "Q004",
+  "as": "page",
+  "query_text": "Brompton M type handlebar part number"
+ }
+]

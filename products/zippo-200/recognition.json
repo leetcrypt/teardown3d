@@ -1,0 +1,15 @@
+{
+ "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Zippo_%C3%A7akmak_%28kapa%C4%9F%C4%B1_a%C3%A7%C4%B1k%29.jpg/1280px-Zippo_%C3%A7akmak_%28kapa%C4%9F%C4%B1_a%C3%A7%C4%B1k%29.jpg",
+ "photo_credit": "Flanoz, CC BY-SA 4.0, Wikimedia Commons (\"Zippo çakmak (kapağı açık)\")",
+ "category": "windproof pocket lighter",
+ "brand": "Zippo",
+ "model": "Regular windproof lighter",
+ "model_candidates": [
+  "218 Classic Black Matte",
+  "200 Classic Brushed Chrome"
+ ],
+ "visible_text": [],
+ "confidence": 0.85,
+ "confirmed": false,
+ "notes": "No logo is visible, but the shape is unmistakable: regular-size case with a hinged lid, chimney with 8 draft holes, knurled flint wheel and the lid cam. Black matte finish, so most likely the 218; the 200 brushed chrome is the same case and insert in a different finish."
+}

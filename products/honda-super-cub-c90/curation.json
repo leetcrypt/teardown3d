@@ -1,0 +1,1037 @@
+{
+ "product": {
+  "brand": "Honda",
+  "model": "C90",
+  "name": "Honda C90 Cub (C90E, 12 V square headlight, PB121 blue)",
+  "order": []
+ },
+ "defaults": {
+  "material": "steel",
+  "color": "#9fa3a7"
+ },
+ "table_source": [
+  {
+   "id": "S3",
+   "prefix": "FRM",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S4",
+   "prefix": "TLL",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S5",
+   "prefix": "WNK",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S6",
+   "prefix": "RSH",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S7",
+   "prefix": "RARM",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S8",
+   "prefix": "STD",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S9",
+   "prefix": "PDL",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S10",
+   "prefix": "EXH",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S11",
+   "prefix": "TBX",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S12",
+   "prefix": "FTK",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S13",
+   "prefix": "SEAT",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S14",
+   "prefix": "RWH",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S15",
+   "prefix": "RBP",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S16",
+   "prefix": "FWH",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S17",
+   "prefix": "FCV",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S18",
+   "prefix": "FSH",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S19",
+   "prefix": "FFK",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S20",
+   "prefix": "FFR",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S21",
+   "prefix": "HDL",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S22",
+   "prefix": "LVR",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S23",
+   "prefix": "HLT",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S24",
+   "prefix": "CARB",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S25",
+   "prefix": "GSH",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S26",
+   "prefix": "KST",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S27",
+   "prefix": "CRK",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S28",
+   "prefix": "LCC",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S29",
+   "prefix": "RCC",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S30",
+   "prefix": "CYL",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  },
+  {
+   "id": "S31",
+   "prefix": "HCV",
+   "fit": [
+    "Honda",
+    "C90"
+   ]
+  }
+ ],
+ "table_variant": "PB121",
+ "search_order": true,
+ "notes": "Part numbers: bike-parts-honda.com diagram pages for the 1984 UK C90E (S3-S31, one page per diagram; the PB121 metallic-blue variant matches the photo's blue frame and the white NH111 leg shield). Callouts are prefixed per diagram (FRM4 = frame diagram callout 4). Where one callout has several numbers by engine-number range the earlier one is typed and the other is in notes, because the photo does not show the engine number. Sizes: overall length 1821, width 640, height 980, wheelbase 1181, seat height 780, ground clearance 130 mm and 2.50-17 tyres are documented (S1, Honda UK brochure, inches converted). Part sizes are estimated from those and the 500 px photo (S2); no exploded drawing image was used.",
+ "parts": [
+  {
+   "id": "P001",
+   "name": "Frame body (BODY COMP., FRAME, pressed-steel backbone)",
+   "sources": [
+    "S3"
+   ],
+   "material": "steel",
+   "color": "#3d6fb8",
+   "basis": "estimated",
+   "basis_note": "position from the documented wheelbase 1181 / seat height 780 / length 1821 / width 640 / height 980 (S1); section sizes estimated; drawn as one solid backbone + under-seat body with the tank well",
+   "order": [],
+   "callout": "FRM4",
+   "part_number": "50100-GB5-950ZA",
+   "notes": "S3 lists 50100-GB5-950ZA up to engine 1372749 and 50100-GB5-951ZA from 1372750 (both PB121 blue); the photo does not show the engine number, so the earlier one is given"
+  },
+  {
+   "id": "P002",
+   "name": "Rear fender (FENDER, RR.)",
+   "sources": [
+    "S3"
+   ],
+   "material": "steel",
+   "color": "#3d6fb8",
+   "basis": "estimated",
+   "basis_note": "radius 300 over the 559 mm tyre (estimated)",
+   "order": [],
+   "callout": "FRM9"
+  },
+  {
+   "id": "P003",
+   "name": "Leg shield (COVER, FR., white)",
+   "sources": [
+    "S17"
+   ],
+   "material": "plastic",
+   "color": "#ecebe6",
+   "basis": "estimated",
+   "basis_note": "outline scaled from the photo (S2), white NH111 per S17; thickness estimated",
+   "order": [],
+   "callout": "FCV9"
+  },
+  {
+   "id": "P004",
+   "name": "Front fork (FORK COMP., FR., pressed legs + stem)",
+   "sources": [
+    "S19"
+   ],
+   "material": "steel",
+   "color": "#3d6fb8",
+   "basis": "estimated",
+   "basis_note": "steering axis 27 deg / trail ~80 mm estimated; legs reach the bottom-link pivots",
+   "order": [],
+   "callout": "FFK4",
+   "part_number": "51100-GB4-000ZR",
+   "notes": "S19 lists 51100-GB4-000ZR (to engine 1337278) and 51100-GK4-600ZB (later), both PB121; earlier one given"
+  },
+  {
+   "id": "P005",
+   "name": "Front fender (FENDER, FR.)",
+   "sources": [
+    "S19"
+   ],
+   "material": "steel",
+   "color": "#3d6fb8",
+   "basis": "estimated",
+   "basis_note": "radius 300 over the tyre (estimated)",
+   "order": [],
+   "callout": "FFK13"
+  },
+  {
+   "id": "P006",
+   "name": "Front suspension arm, right (ARM SET, R. FR. SUSPENSION)",
+   "sources": [
+    "S18"
+   ],
+   "material": "steel",
+   "color": "#9fa3a7",
+   "basis": "estimated",
+   "basis_note": "bottom-link arm pivot to axle, length estimated",
+   "order": [],
+   "callout": "FSH1"
+  },
+  {
+   "id": "P007",
+   "name": "Front suspension arm, left (ARM SET, L. FR. SUSPENSION)",
+   "sources": [
+    "S18"
+   ],
+   "material": "steel",
+   "color": "#9fa3a7",
+   "basis": "estimated",
+   "basis_note": "mirror of P006 (estimated)",
+   "order": [],
+   "callout": "FSH9"
+  },
+  {
+   "id": "P008",
+   "name": "Front cushion (CUSHION ASSY., FR.)",
+   "sources": [
+    "S18"
+   ],
+   "material": "steel",
+   "color": "#9fa3a7",
+   "basis": "estimated",
+   "basis_note": "drawn beside the fork leg for visibility (on the bike it sits inside the pressed leg); size estimated",
+   "order": [],
+   "qty": 2,
+   "callout": "FSH21",
+   "notes": "S18 lists 51400-GB4-681 (SHOWA) and 51400-GB4-682 for different engine ranges; not filled"
+  },
+  {
+   "id": "P009",
+   "name": "Handlebar pipe",
+   "sources": [
+    "S21"
+   ],
+   "material": "steel",
+   "color": "#cfd3d6",
+   "basis": "estimated",
+   "basis_note": "640 mm overall over the grips = documented width (S1); tube 22 mm estimated",
+   "order": [],
+   "notes": "S21 callout 2 (53100-GB4-680) is listed only as 'OBSOLETE' without a description, so no number is given here"
+  },
+  {
+   "id": "P010",
+   "name": "Handlebar cover / headlight cowl (COVER, HANDLE UPPER)",
+   "sources": [
+    "S21"
+   ],
+   "material": "steel",
+   "color": "#3d6fb8",
+   "basis": "estimated",
+   "basis_note": "scaled from the photo (S2)",
+   "order": [],
+   "callout": "HDL4",
+   "part_number": "53110-GB0-931ZE",
+   "notes": "S21 shows this PB121 number with the description 'OBSOLETE / COVER, HANDLE UPPER'"
+  },
+  {
+   "id": "P011",
+   "name": "Headlight assembly (square, 12 V)",
+   "sources": [
+    "S23"
+   ],
+   "material": "plastic",
+   "color": "#cfd3d6",
+   "basis": "estimated",
+   "basis_note": "rectangular unit scaled from the photo (S2)",
+   "order": [],
+   "callout": "HLT1"
+  },
+  {
+   "id": "P012",
+   "name": "Speedometer assembly (MPH)",
+   "sources": [
+    "S23"
+   ],
+   "material": "plastic",
+   "color": "#1d1d1f",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "callout": "HLT16"
+  },
+  {
+   "id": "P013",
+   "name": "Right grip (throttle side)",
+   "sources": [
+    "S22"
+   ],
+   "material": "rubber",
+   "color": "#222222",
+   "basis": "estimated",
+   "basis_note": "110 mm grip estimated; outer end at the documented 640 mm width (S1)",
+   "order": [],
+   "callout": "LVR12"
+  },
+  {
+   "id": "P014",
+   "name": "Left grip",
+   "sources": [
+    "S22"
+   ],
+   "material": "rubber",
+   "color": "#222222",
+   "basis": "estimated",
+   "basis_note": "as P013",
+   "order": [],
+   "callout": "LVR13"
+  },
+  {
+   "id": "P015",
+   "name": "Front brake lever (LEVER, R. STEERING HANDLE)",
+   "sources": [
+    "S22"
+   ],
+   "material": "aluminium",
+   "color": "#b9bcbf",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "callout": "LVR14"
+  },
+  {
+   "id": "P016",
+   "name": "Rear-view mirror (MIRROR ASSY., BACK)",
+   "sources": [
+    "S22"
+   ],
+   "material": "steel",
+   "color": "#cfd3d6",
+   "basis": "estimated",
+   "basis_note": "tops at the documented 980 mm height (S1); head size estimated",
+   "order": [],
+   "qty": 2,
+   "part_number": "88110-GB4-600",
+   "notes": "S22 has two callouts for the mirror: 16 = 88110-GB4-600 (to engine 1335425), 17 = 88110-GE8-600 (from 1335426); the earlier one is given"
+  },
+  {
+   "id": "P017",
+   "name": "Front winker, right (WINKER ASSY., R. FR.)",
+   "sources": [
+    "S5"
+   ],
+   "material": "plastic",
+   "color": "#e98a1d",
+   "basis": "estimated",
+   "basis_note": "scaled from the photo (S2): amber lens on a stalk",
+   "order": [],
+   "callout": "WNK1"
+  },
+  {
+   "id": "P018",
+   "name": "Front winker, left (WINKER ASSY., L. FR.)",
+   "sources": [
+    "S5"
+   ],
+   "material": "plastic",
+   "color": "#e98a1d",
+   "basis": "estimated",
+   "basis_note": "as P017",
+   "order": [],
+   "callout": "WNK8"
+  },
+  {
+   "id": "P019",
+   "name": "Rear winker, right (WINKER ASSY., R. RR.)",
+   "sources": [
+    "S5"
+   ],
+   "material": "plastic",
+   "color": "#e98a1d",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "callout": "WNK12"
+  },
+  {
+   "id": "P020",
+   "name": "Rear winker, left (WINKER ASSY., L. RR.)",
+   "sources": [
+    "S5"
+   ],
+   "material": "plastic",
+   "color": "#e98a1d",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "callout": "WNK18"
+  },
+  {
+   "id": "P021",
+   "name": "Taillight unit",
+   "sources": [
+    "S4"
+   ],
+   "material": "plastic",
+   "color": "#b3261e",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "callout": "TLL1"
+  },
+  {
+   "id": "P022",
+   "name": "Double seat (SEAT COMP., DOUBLE)",
+   "sources": [
+    "S13"
+   ],
+   "material": "vinyl/foam",
+   "color": "#1d1d1f",
+   "basis": "estimated",
+   "basis_note": "top at the documented 780 mm seat height (S1); 520 x 220 estimated",
+   "order": [],
+   "callout": "SEAT3",
+   "part_number": "77200-GB5-630",
+   "notes": "S13 lists 77200-GB5-630 (to engine 1372749) and 77200-GN8-600 (later, 'OBSOLETE'); earlier one given"
+  },
+  {
+   "id": "P023",
+   "name": "Fuel tank (TANK COMP., FUEL, under the seat)",
+   "sources": [
+    "S12"
+   ],
+   "material": "steel",
+   "color": "#3d6fb8",
+   "basis": "estimated",
+   "basis_note": "box sized for the documented 5.5 l (S1): 280 x 130 x 135 mm = 4.9 l gross, estimated",
+   "order": [],
+   "callout": "FTK2",
+   "part_number": "17510-GB4-680ZB",
+   "notes": "S12 lists 17510-GB4-680ZB (to engine 1368534) and 17510-GN8-600ZB (later), both PB121; earlier one given"
+  },
+  {
+   "id": "P024",
+   "name": "Fuel filler cap (CAP, FUEL FILLER)",
+   "sources": [
+    "S12"
+   ],
+   "material": "steel",
+   "color": "#9fa3a7",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "callout": "FTK3",
+   "part_number": "17620-GA7-013",
+   "notes": "S12 callout 3 also lists 17620-GE7-013 ('OBSOLETE'); 17620-GA7-013 given"
+  },
+  {
+   "id": "P025",
+   "name": "Right side cover (COVER, R. SIDE)",
+   "sources": [
+    "S11"
+   ],
+   "material": "plastic",
+   "color": "#3d6fb8",
+   "basis": "estimated",
+   "basis_note": "scaled from the photo (S2)",
+   "order": [],
+   "callout": "TBX1"
+  },
+  {
+   "id": "P026",
+   "name": "Left side cover (COVER, L. SIDE)",
+   "sources": [
+    "S11"
+   ],
+   "material": "plastic",
+   "color": "#3d6fb8",
+   "basis": "estimated",
+   "basis_note": "as P025",
+   "order": [],
+   "callout": "TBX3"
+  },
+  {
+   "id": "P027",
+   "name": "Exhaust pipe and muffler (MUFFLER COMP., EX.)",
+   "sources": [
+    "S10"
+   ],
+   "material": "steel",
+   "color": "#cfd3d6",
+   "basis": "estimated",
+   "basis_note": "pipe route and Ø84 silencer scaled from the photo (S2)",
+   "order": [],
+   "callout": "EXH6",
+   "part_number": "18350-GB6-880",
+   "notes": "S10 lists 18350-GB6-000 (to engine 1337278, OBSOLETE) and 18350-GB6-880 (later); the current one is given"
+  },
+  {
+   "id": "P028",
+   "name": "Footrest bar (BAR COMP., STEP)",
+   "sources": [
+    "S9"
+   ],
+   "material": "steel",
+   "color": "#9fa3a7",
+   "basis": "estimated",
+   "basis_note": "estimated; rubbers not modelled",
+   "order": [],
+   "callout": "PDL8"
+  },
+  {
+   "id": "P029",
+   "name": "Gear change pedal (heel-toe)",
+   "sources": [
+    "S9"
+   ],
+   "material": "steel",
+   "color": "#9fa3a7",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "callout": "PDL1"
+  },
+  {
+   "id": "P030",
+   "name": "Kick starter arm (ARM ASSY., KICK STARTER)",
+   "sources": [
+    "S9"
+   ],
+   "material": "steel",
+   "color": "#9fa3a7",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "callout": "PDL2"
+  },
+  {
+   "id": "P031",
+   "name": "Main stand",
+   "sources": [
+    "S8"
+   ],
+   "material": "steel",
+   "color": "#1d1d1f",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "notes": "S8 callout 7 (50500-GB6-760) is listed only as 'OBSOLETE' with no description, so no number is given"
+  },
+  {
+   "id": "P032",
+   "name": "Rear brake pedal (PEDAL COMP., BRAKE)",
+   "sources": [
+    "S8"
+   ],
+   "material": "steel",
+   "color": "#1d1d1f",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "callout": "STD5"
+  },
+  {
+   "id": "P033",
+   "name": "Side stand (BAR ASSY., SIDE STAND)",
+   "sources": [
+    "S9"
+   ],
+   "material": "steel",
+   "color": "#1d1d1f",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "callout": "PDL4"
+  },
+  {
+   "id": "P034",
+   "name": "Rear fork / swing arm (FORK ASSY., RR.)",
+   "sources": [
+    "S7"
+   ],
+   "material": "steel",
+   "color": "#3d6fb8",
+   "basis": "estimated",
+   "basis_note": "pivot and leg sizes estimated",
+   "order": [],
+   "callout": "RARM10",
+   "part_number": "52000-GB6-760ZA",
+   "notes": "S7 lists 52000-GB6-760ZA (to engine 1337278) and 52000-GB6-880ZB (later), both PB121; earlier one given"
+  },
+  {
+   "id": "P035",
+   "name": "Chain case, upper half",
+   "sources": [
+    "S7"
+   ],
+   "material": "steel",
+   "color": "#2b2d30",
+   "basis": "estimated",
+   "basis_note": "estimated, closed pressed case round the chain",
+   "order": [],
+   "callout": "RARM1",
+   "part_number": "40510-040-000ZJ",
+   "notes": "S7 callout 1: 40510-040-000ZJ (to engine 1337278) and 40510-GK4-600ZF ('OBSOLETE', later); earlier one given"
+  },
+  {
+   "id": "P036",
+   "name": "Chain case, lower half",
+   "sources": [
+    "S7"
+   ],
+   "material": "steel",
+   "color": "#2b2d30",
+   "basis": "estimated",
+   "basis_note": "as P035",
+   "order": [],
+   "callout": "RARM2",
+   "part_number": "40520-040-000ZM",
+   "notes": "S7 callout 2: 40520-040-000ZM (to engine 1337278) and 40520-GK4-600ZF ('OBSOLETE', later); earlier one given"
+  },
+  {
+   "id": "P037",
+   "name": "Rear cushion (CUSHION ASSY., RR.)",
+   "sources": [
+    "S6"
+   ],
+   "material": "steel",
+   "color": "#cfd3d6",
+   "basis": "estimated",
+   "basis_note": "length 330 estimated",
+   "order": [],
+   "qty": 2,
+   "callout": "RSH1",
+   "part_number": "52400-GB4-772ZL",
+   "notes": "S6 callout 1 also lists 52400-GB4-773ZL (SHOWA, 'OBSOLETE'); 772ZL given"
+  },
+  {
+   "id": "P038",
+   "name": "Drive chain (CHAIN, DRIVE)",
+   "sources": [
+    "S14"
+   ],
+   "material": "steel",
+   "color": "#55585c",
+   "basis": "estimated",
+   "basis_note": "drawn as a band round both sprockets; 428 pitch not modelled",
+   "order": [],
+   "callout": "RWH1",
+   "part_number": "40530-179-701",
+   "notes": "S14 callout 1 lists 40530-179-701 and 40530-179-702; the first given"
+  },
+  {
+   "id": "P039",
+   "name": "Rear tyre 2.50-17 (TIRE, RR.)",
+   "sources": [
+    "S14"
+   ],
+   "material": "rubber",
+   "color": "#222222",
+   "basis": "documented",
+   "basis_note": "2.50-17 printed in S14 and in the brochure (S1): Ø 17 in rim + 2 x 2.50 in section = 559 x 64 mm",
+   "order": [],
+   "notes": "S14 lists four tyres (Nitto, Yokohama x2, Inoue) for callout 15; no single number",
+   "dims": {
+    "x": 559,
+    "y": 64,
+    "z": 559,
+    "source": "S14",
+    "confidence": 0.7
+   }
+  },
+  {
+   "id": "P040",
+   "name": "Rear rim (RIM, RR. WHEEL)",
+   "sources": [
+    "S14"
+   ],
+   "material": "steel",
+   "color": "#cfd3d6",
+   "basis": "documented",
+   "basis_note": "17 in bead seat (S1/S14); channel section estimated",
+   "order": [],
+   "callout": "RWH14"
+  },
+  {
+   "id": "P041",
+   "name": "Rear spokes (SPOKE SETS A/B, 36)",
+   "sources": [
+    "S14"
+   ],
+   "material": "steel",
+   "color": "#cfd3d6",
+   "basis": "estimated",
+   "basis_note": "36 spokes estimated; drawn straight and radial",
+   "order": [],
+   "notes": "S14 callouts 8/9 (42605-171-305, 42606-171-305) are half sets, both 'OBSOLETE'; not given"
+  },
+  {
+   "id": "P042",
+   "name": "Rear hub (HUB COMP., RR. WHEEL)",
+   "sources": [
+    "S14"
+   ],
+   "material": "steel",
+   "color": "#9fa3a7",
+   "basis": "estimated",
+   "basis_note": "drum Ø110 estimated",
+   "order": [],
+   "callout": "RWH7"
+  },
+  {
+   "id": "P043",
+   "name": "Rear sprocket (SPROCKET, FINAL DRIVEN)",
+   "sources": [
+    "S14"
+   ],
+   "material": "steel",
+   "color": "#6b6e72",
+   "basis": "estimated",
+   "basis_note": "Ø140 estimated; tooth count not shown",
+   "order": [],
+   "callout": "RWH3"
+  },
+  {
+   "id": "P044",
+   "name": "Rear brake panel (PANEL COMP., RR. BRAKE)",
+   "sources": [
+    "S15"
+   ],
+   "material": "steel",
+   "color": "#9fa3a7",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "callout": "RBP4"
+  },
+  {
+   "id": "P045",
+   "name": "Front tyre 2.50-17 (TIRE, FR.)",
+   "sources": [
+    "S16"
+   ],
+   "material": "rubber",
+   "color": "#222222",
+   "basis": "documented",
+   "basis_note": "2.50-17 printed in S16 and S1: 559 x 64 mm",
+   "order": [],
+   "notes": "S16 lists four front tyres for callout 9; no single number",
+   "dims": {
+    "x": 559,
+    "y": 64,
+    "z": 559,
+    "source": "S16",
+    "confidence": 0.7
+   }
+  },
+  {
+   "id": "P046",
+   "name": "Front rim",
+   "sources": [
+    "S16"
+   ],
+   "material": "steel",
+   "color": "#cfd3d6",
+   "basis": "documented",
+   "basis_note": "17 in (S1/S16)",
+   "order": [],
+   "part_number": "44701-102-791",
+   "notes": "S16 callout 8 lists 44701-102-791 and 44701-102-792 (named 'RIM, RR.WHEEL' on the front-wheel page); the first given"
+  },
+  {
+   "id": "P047",
+   "name": "Front spokes (36)",
+   "sources": [
+    "S16"
+   ],
+   "material": "steel",
+   "color": "#cfd3d6",
+   "basis": "estimated",
+   "basis_note": "as P041",
+   "order": []
+  },
+  {
+   "id": "P048",
+   "name": "Front hub (HUB COMP., FR. WHEEL)",
+   "sources": [
+    "S16"
+   ],
+   "material": "steel",
+   "color": "#9fa3a7",
+   "basis": "estimated",
+   "basis_note": "drum Ø110 estimated",
+   "order": [],
+   "callout": "FWH6"
+  },
+  {
+   "id": "P049",
+   "name": "Front brake panel (PANEL COMP., FR. SUB)",
+   "sources": [
+    "S16"
+   ],
+   "material": "steel",
+   "color": "#9fa3a7",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "callout": "FWH13"
+  },
+  {
+   "id": "P050",
+   "name": "Right crankcase (CRANKCASE COMP., R.)",
+   "sources": [
+    "S27"
+   ],
+   "material": "aluminium",
+   "color": "#b9bcbf",
+   "basis": "estimated",
+   "basis_note": "engine block 200 x 160 estimated from the photo",
+   "order": [],
+   "callout": "CRK1"
+  },
+  {
+   "id": "P051",
+   "name": "Left crankcase (CRANKCASE COMP., L.)",
+   "sources": [
+    "S27"
+   ],
+   "material": "aluminium",
+   "color": "#b9bcbf",
+   "basis": "estimated",
+   "basis_note": "as P050",
+   "order": [],
+   "callout": "CRK3"
+  },
+  {
+   "id": "P052",
+   "name": "Cylinder",
+   "sources": [
+    "S30"
+   ],
+   "material": "cast iron/aluminium",
+   "color": "#8d9194",
+   "basis": "estimated",
+   "basis_note": "bore 50 mm (S1); finned outside estimated",
+   "order": [],
+   "callout": "CYL2"
+  },
+  {
+   "id": "P053",
+   "name": "Cylinder head (HEAD COMP., CYLINDER)",
+   "sources": [
+    "S30"
+   ],
+   "material": "aluminium",
+   "color": "#b9bcbf",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "callout": "CYL4",
+   "part_number": "12200-GB1-901",
+   "notes": "S30 lists 12200-GB1-901 (to engine 1365270) and 12200-GB1-902 (later); earlier one given"
+  },
+  {
+   "id": "P054",
+   "name": "Cylinder head cover",
+   "sources": [
+    "S31"
+   ],
+   "material": "aluminium",
+   "color": "#b9bcbf",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "callout": "HCV1"
+  },
+  {
+   "id": "P055",
+   "name": "Left crankcase cover (flywheel)",
+   "sources": [
+    "S28"
+   ],
+   "material": "aluminium",
+   "color": "#b9bcbf",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "callout": "LCC1"
+  },
+  {
+   "id": "P056",
+   "name": "Right crankcase cover (clutch)",
+   "sources": [
+    "S29"
+   ],
+   "material": "aluminium",
+   "color": "#b9bcbf",
+   "basis": "estimated",
+   "basis_note": "estimated",
+   "order": [],
+   "notes": "S29 callout 1 (11330-045-010) is listed only as 'OBSOLETE' with no description; no number given"
+  },
+  {
+   "id": "P057",
+   "name": "Carburettor (CARBURETOR ASSY.)",
+   "sources": [
+    "S24"
+   ],
+   "material": "aluminium",
+   "color": "#b9bcbf",
+   "basis": "estimated",
+   "basis_note": "piston-valve carb (S1); size estimated",
+   "order": [],
+   "callout": "CARB10"
+  }
+ ]
+}

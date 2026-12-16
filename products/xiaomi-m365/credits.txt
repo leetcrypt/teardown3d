@@ -1,0 +1,5 @@
+Photo: File:Xiaomi M365.jpg
+URL: https://commons.wikimedia.org/wiki/File:Xiaomi_M365.jpg
+Author: Baldesteinemanuel326 (Commons user Baldesteinemanuel326)
+Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+Used as: input photo for stage 01 (fetched as the 1280 px thumbnail)
